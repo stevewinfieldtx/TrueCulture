@@ -1,0 +1,209 @@
+{
+  "tier": 3,
+  "country": "Brazil",
+  "inherits_from_region": "Latin America",
+  "inherits_from_tier1": "Western with significant Eastern influence in relationship dynamics",
+  "tier3_overrides": [
+    {
+      "dimension": "communication_style",
+      "country_norm": "Warm, expressive, and relationship-focused. Communication is often indirect on sensitive topics to maintain harmony. Physical proximity, touch, and eye contact are closer and more frequent than in North America or Northern Europe. Brazilians are animated and expressive—discussions may sound like arguments but are normal engagement .",
+      "business_implication": "Be warm and expressive. Use physical proximity comfortably—Brazilians stand close. Do not back away. Engage in animated discussion; it is not conflict. Read indirect cues for sensitive topics. Direct criticism should be private and gentle.",
+      "wrong_example": "A German manager, accustomed to personal space, physically backs away when a Brazilian colleague stands close during conversation. The Brazilian perceives this as coldness and rejection, damaging rapport."
+    },
+    {
+      "dimension": "hierarchy_and_authority",
+      "country_norm": "Hierarchical with power concentration at the top. Respect for authority and seniority is important. Decision-making authority is concentrated. Subordinates defer to superiors. However, relationships can sometimes bypass formal hierarchy (jeitinho) .",
+      "business_implication": "Show respect for titles and seniority. Identify the ultimate decision-maker. Do not expect junior staff to make commitments. Understand that relationships (networks) can influence outcomes beyond formal hierarchy.",
+      "wrong_example": "A US consultant addresses a junior Brazilian analyst directly for a decision, bypassing the senior director. The analyst is uncomfortable, unable to answer, and the senior director feels disrespected."
+    },
+    {
+      "dimension": "trust_architecture",
+      "country_norm": "Deeply relationship-based. Trust is built through personal connection, shared time, and genuine interest. Family and personal relationships are central. 'Jeitinho brasileiro' (finding creative ways around obstacles) is a cultural concept—not corruption, but creative problem-solving within relationships .",
+      "business_implication": "Invest heavily in relationship-building before business. Multiple meetings, shared meals, and genuine personal interest are essential. Trust precedes the deal. Understand that 'jeitinho' is flexibility, not rule-breaking.",
+      "wrong_example": "A Dutch firm sends a detailed contract to a potential Brazilian partner with a request for a quick decision. The Brazilian partner feels the approach is impersonal and transactional. The deal stalls because the relationship foundation was never built."
+    }
+  ],
+  "digital_communication": {
+    "email_tone": {
+      "norm": "Formal and polite, with warm greetings. Emails often begin with 'Prezado(a)' or 'Caro(a)' and end with warm closings. Personal context matters. Direct requests without preamble can feel abrupt .",
+      "business_implication": "Use formal openings and closings. Include pleasantries. Be warm. Follow the lead of your counterpart on formality. Portuguese language efforts are highly appreciated.",
+      "example": "Prezado Senhor Carlos, Espero que esta mensagem o encontre bem. Gostaria de saber se podemos agendar uma reunião para discutir..."
+    },
+    "preferred_channels": {
+      "norm": "Email for formal communication. WhatsApp is dominant for business—essential for quick responses and relationship maintenance. Telephone for urgent matters. LinkedIn for professional networking .",
+      "business_implication": "After initial contact, ask to connect on WhatsApp. It is the primary channel for day-to-day business. Do not expect quick email replies; follow up via WhatsApp for urgent matters.",
+      "example": "After a meeting, a WhatsApp message: 'Oi Carlos, foi um prazer conhecê-lo hoje. Estou à disposição.'"
+    },
+    "response_time_expectations": {
+      "norm": "Email responses may take 1-2 days. WhatsApp responses are expected much faster—within hours during work hours. During Carnival and major holidays, response times slow significantly. December-January (summer) also slower .",
+      "business_implication": "For urgent matters, use WhatsApp after email. Be patient during Carnival (February/March) and December-January holidays. Understand that 'amanhã' (tomorrow) may mean 'soon,' not literally the next day.",
+      "example": "A US partner emails in late December and receives no response for two weeks, assuming disinterest. In reality, the Brazilian contact is on summer holiday with family."
+    },
+    "formality_level": {
+      "norm": "Formal in initial contact, warming quickly. Use of titles (Sr., Dr., Eng.) is expected initially. First names are used after relationship develops. Portuguese has formal ('você') and informal ('tu' in some regions) forms .",
+      "business_implication": "Err on the side of formality initially. Use titles. Follow your counterpart's lead on when to shift to first names. Be warm and friendly as relationship develops.",
+      "example": "Addressing a contact as 'Carlos' in a first email when they have signed 'Dr. Carlos Silva' would be perceived as presumptuous."
+    },
+    "marketing_copy_style": {
+      "norm": "Warm, emotional, and relationship-focused. Family, friendship, and joy are powerful themes. Humor and warmth resonate. Direct, aggressive sales language is less effective. Trust signals (partnerships, endorsements, longevity) matter .",
+      "business_implication": "Use warm, emotional language. Frame benefits in terms of family, relationships, and quality of life. Avoid hard-sell tactics. Be authentic and relatable. Samba, football, and cultural references work if authentic.",
+      "example": "A bank ad: 'Com a gente, seu dinheiro trabalha pelos seus sonhos.' (With us, your money works for your dreams.)"
+    },
+    "visual_preferences": {
+      "norm": "Warm, colorful, and joyful. Imagery of smiling people, families, friends, and beach lifestyle resonates. Diversity is valued. Bright colors are common. Avoid overly staged or corporate stock photos .",
+      "business_implication": "Use warm, authentic imagery showing people in relationship contexts—family, friends, celebrations. Color is good. Brazil is visually vibrant—match that energy.",
+      "example": "A company website featuring team photos with warm, genuine smiles and images of employees together at social events."
+    },
+    "call_to_action_style": {
+      "norm": "Softer, relationship-oriented CTAs work well. 'Fale conosco,' 'Saiba mais,' 'Solicite uma consultoria' are common. Aggressive 'Compre agora' is less effective for high-consideration products .",
+      "business_implication": "Avoid aggressive direct commands. Frame next steps as invitations to dialogue. Educational content and free consultations work well. Build trust before asking for the transaction.",
+      "example": "Button: 'Fale com um especialista' (Talk to an expert) rather than 'Compre já' (Buy now)."
+    }
+  },
+  "offline_behavioral": {
+    "greetings_and_titles": {
+      "norm": "Warm and physical. Handshakes are common, often lingering. Men may pat each other on the back. Women (and men-women) often kiss on both cheeks (starting with left). Titles are important initially. Close friends hug (abraço) .",
+      "business_implication": "Greet everyone individually. Use titles initially. Be warm and allow physical proximity. Follow the woman's lead on cheek kisses. A firm handshake shows confidence. Be prepared for warmth.",
+      "specific_protocols": [
+        "Shake hands with everyone upon arrival and departure",
+        "Women (and men-women) often exchange cheek kisses",
+        "Use titles (Sr., Dr., Eng.) until invited otherwise",
+        "Maintain warm eye contact"
+      ],
+      "taboos": [
+        "Rushing greetings or ignoring anyone",
+        "Backing away from close proximity",
+        "Weak handshake",
+        "Using first names too soon"
+      ]
+    },
+    "business_meetings": {
+      "norm": "Relationship-focused and warm. Meetings begin with extensive social conversation—family, weekend, football, health—before business. Punctuality is appreciated but flexibility is expected. Decisions are rarely made in first meetings .",
+      "business_implication": "Arrive on time, but expect your counterpart may be late. Be prepared for 15-30 minutes of social conversation. Accept coffee or water—declining is slightly odd. Do not rush to agenda. Multiple meetings are normal.",
+      "specific_protocols": [
+        "Arrive on time (visitors held to standard)",
+        "Accept refreshments",
+        "Engage in social conversation first",
+        "Bring business cards (Portuguese on one side ideal)",
+        "Follow up with thank-you"
+      ],
+      "taboos": [
+        "Rushing to agenda without social preamble",
+        "Showing impatience if meetings start late",
+        "Declining coffee or water",
+        "Being cold or distant"
+      ]
+    },
+    "negotiations": {
+      "norm": "Relationship-dependent, patient, and flexible. Bargaining is expected. Decisions involve top leadership and may take time. 'Jeitinho' may appear as creative problem-solving. Direct pressure is counterproductive .",
+      "business_implication": "Invest in relationship before negotiating. Be patient—decisions take time. Avoid high-pressure tactics. Frame proposals as mutually beneficial. Leave room for flexibility. Engage senior leadership.",
+      "specific_protocols": [
+        "Build relationship first",
+        "Be patient and avoid rushing",
+        "Allow for creative solutions (jeitinho)",
+        "Engage senior leadership"
+      ],
+      "taboos": [
+        "Aggressive or confrontational tactics",
+        "Pushing for quick decisions",
+        "Publicly embarrassing the other party",
+        "Being rigid and inflexible"
+      ]
+    },
+    "dining_and_entertainment": {
+      "norm": "Central to relationship-building. Long, leisurely lunches (12-3 PM) are common. Dinner also social. Churrasco (barbecue) is a cultural institution. Host typically pays. Caipirinhas are common. Food is shared and generous .",
+      "business_implication": "Accept meal invitations—they are essential for trust. If hosting, choose a good restaurant and plan to pay. Participate in conversation. Do not rush. Compliment the food. Be prepared for warmth and laughter.",
+      "specific_protocols": [
+        "Wait for host to indicate seating",
+        "Compliment the food and hospitality",
+        "Participate in conversation",
+        "Host pays; offer to pay if you invited",
+        "Enjoy the moment—don't rush"
+      ],
+      "taboos": [
+        "Rushing through the meal",
+        "Dominating conversation with business only",
+        "Refusing food or drink without gracious explanation",
+        "Leaving immediately after eating"
+      ]
+    },
+    "gift_giving": {
+      "norm": "Common and appreciated. Small, thoughtful gifts from your home country are well-received. Quality items (wine, whiskey, regional specialties) are safe. Gifts are opened immediately. Avoid expensive gifts .",
+      "business_implication": "A small gift strengthens relationships. For Natal (Christmas) or after a successful deal, gifts are appropriate. Present with warmth. Do not expect elaborate ceremony.",
+      "specific_protocols": [
+        "Present gift warmly",
+        "Recipient will likely open immediately",
+        "Wine or regional specialties are safe",
+        "Reciprocate hospitality when appropriate"
+      ],
+      "taboos": [
+        "Gifts that are too expensive (creates obligation)",
+        "Purple (associated with mourning—avoid for gifts)",
+        "Black (also mourning—avoid for celebrations)",
+        "Knives (symbolize cutting the relationship)"
+      ],
+      "color_and_number_symbolism": [
+        "Purple: mourning—avoid for gifts",
+        "Black: mourning—avoid for celebrations",
+        "White: peace, good for some contexts",
+        "Green: hope, nature—positive",
+        "Yellow: wealth, gold—positive"
+      ]
+    },
+    "relationship_building": {
+      "norm": "The foundation of all business. Trust is built through personal connection, shared time, meals, and genuine interest. Brazilians do business with people they like. Relationships are long-term commitments .",
+      "business_implication": "Show genuine interest in your counterpart. Ask about family, weekend, football, interests. Share personal details. Accept social invitations. Be warm and patient. Relationships are for life, not transactions.",
+      "specific_protocols": [
+        "Show genuine personal interest",
+        "Be warm and expressive",
+        "Accept social invitations",
+        "Stay in touch between visits via WhatsApp"
+      ],
+      "long_term_maintenance": "Regular check-ins via WhatsApp, holiday greetings (Natal, Ano Novo), and occasional personal messages maintain relationships. Visits must include social time. Relationships require ongoing warmth."
+    }
+  },
+  "generational_variation": "Younger Brazilians (Millennials, Gen Z) in urban centers (São Paulo, Rio) are more globally connected, digitally native, and somewhat less formal. They use English more freely and may adopt flatter hierarchies in tech and startups. However, warmth, relationship-building, and family remain important. The youth are highly educated, entrepreneurial, and value work-life balance .",
+  "urban_rural_variation": "Significant. São Paulo is the financial hub—fast-paced, corporate, and somewhat more formal. Rio is more relaxed, beach lifestyle, relationship-focused. Brasília is government-centric and formal. The Northeast is warmer, more traditional, and relationship-dependent. The South (Porto Alegre, Curitiba) has European influence and is somewhat more reserved .",
+  "religion_impact_on_business": "Moderate. Brazil is predominantly Catholic, with growing Evangelical population. Religious holidays (Carnival, Easter, Christmas) are observed. Business is largely secular, but religious references may appear. Respect for religious observance is expected. Candomblé and other African-influenced religions are present but not typically discussed in business .",
+  "common_western_mistakes": [
+    "Rushing to business without relationship-building",
+    "Being cold or distant (Brazilians are warm)",
+    "Backing away from close physical proximity",
+    "Using first names too soon or ignoring titles",
+    "Expecting fast decisions without patience",
+    "Scheduling critical meetings during Carnival",
+    "Declining social invitations or hospitality",
+    "Not greeting everyone individually",
+    "Assuming Brazilian business culture is identical to Spanish Latin America",
+    "Not understanding 'jeitinho' as creative flexibility, not corruption"
+  ],
+  "hofstede_scores": {
+    "power_distance": 69,
+    "individualism": 38,
+    "masculinity": 49,
+    "uncertainty_avoidance": 76,
+    "long_term_orientation": 44,
+    "indulgence": 59
+  },
+  "priority_applications": [
+    "AppLaunch Pro",
+    "SalesStack AI",
+    "TrueConnect",
+    "NYN Golf",
+    "LifeStages AI"
+  ],
+  "sources": [
+    "Cambridge University Press - Brazilian Cultural Patterns ",
+    "Hofstede Insights Country Comparison Tool",
+    "Cultural Atlas - Brazilian Culture ",
+    "Commisceo Global - Brazil Guide "
+  ],
+  "confidence": "high",
+  "flags": [
+    "Carnival (February/March) significantly impacts business—many close for the week",
+    "Regional differences are pronounced—São Paulo vs. Rio vs. Northeast vs. South",
+    "WhatsApp is essential for business communication",
+    "'Jeitinho' is creative problem-solving, not corruption—understand the distinction"
+  ],
+  "last_updated": "2026-02"
+}

@@ -1,0 +1,27 @@
+{
+  "purpose": "These supplement files contain alternative or additional content for profiles that already exist in canonical TC_ files. Review each supplement against the canonical file and merge any useful content manually. Delete supplement files after review.",
+  "supplements": {
+    "TC_T1_Eastern.json": [
+      "TC_T1_Eastern_supplement_DeepSeek_TrueCulture_Eastern.json"
+    ],
+    "TC_T1_Western.json": [
+      "TC_T1_Western_supplement_DeepSeek_TrueCulture_Western.json"
+    ],
+    "TC_T3_USA.json": [
+      "TC_T3_USA_supplement_DeepSeek_TrueCulture_US.json",
+      "TC_T3_USA_supplement_deepseek_US.json"
+    ],
+    "TC_T3_Vietnam.json": [
+      "TC_T3_Vietnam_supplement_deepseek_TrueCulture_Vietnam.json"
+    ],
+    "TC_T2_Asia.json": [
+      "TC_T2_Asia_supplement_deepseek_Asia.json"
+    ],
+    "TC_T2_MENA.json": [
+      "TC_T2_MENA_supplement_deepseek_MENA.json"
+    ],
+    "TC_T2_NorthAmerica.json": [
+      "TC_T2_NorthAmerica_supplement_deepseek_NorthAmerica.json"
+    ]
+  }
+}

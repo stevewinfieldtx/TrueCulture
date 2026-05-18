@@ -1,0 +1,208 @@
+{
+  "tier": 3,
+  "country": "Costa Rica",
+  "inherits_from_region": "Latin America",
+  "inherits_from_tier1": "Western with significant Eastern influence in relationship dynamics",
+  "tier3_overrides": [
+    {
+      "dimension": "communication_style",
+      "country_norm": "Warm, friendly, and relationship-focused. Communication is often indirect on sensitive topics to maintain harmony. Direct confrontation is avoided. 'Pura vida' (simple life/good vibes) reflects the national ethos—positivity, warmth, and a relaxed approach. Politeness is paramount .",
+      "business_implication": "Be warm and friendly. Use 'pura vida' appropriately—it's a greeting, farewell, and expression of general positivity. Avoid public criticism. Deliver feedback privately and gently. Build rapport through personal connection.",
+      "wrong_example": "A German manager gives direct, blunt feedback to a Costa Rican employee in a team meeting: 'This report is not acceptable. You need to redo it.' The employee feels publicly shamed and humiliated. The manager's relationship with the team is damaged."
+    },
+    {
+      "dimension": "time_orientation",
+      "country_norm": "Polychronic and flexible—'Tico time' is a recognized concept. Punctuality is less rigid than in Northern Europe or North America. Being 15-30 minutes late for social events is normal; for business meetings, punctuality is appreciated but flexibility is expected. Relationships take precedence over schedules .",
+      "business_implication": "Be on time yourself, but do not show frustration if your counterpart is slightly late. Build buffers into schedules. Understand that relationship time is not wasted time. Patience is essential.",
+      "wrong_example": "A US manager schedules a meeting for 10 AM and becomes visibly frustrated when the Costa Rican counterpart arrives at 10:20. The Costa Rican perceives this as coldness and inflexibility, damaging the budding relationship."
+    },
+    {
+      "dimension": "trust_architecture",
+      "country_norm": "Deeply relationship-based. Trust is built through personal connection, shared time, and genuine interest. 'Pura vida' reflects a philosophy of building meaningful connections, not just completing transactions. Business is personal .",
+      "business_implication": "Invest heavily in relationship-building before business. Show genuine interest in your counterpart as a person. Ask about family, weekend, interests. Accept social invitations. Trust precedes the deal.",
+      "wrong_example": "A Canadian firm sends a detailed contract to a potential Costa Rican partner with a request for a quick decision. The Costa Rican partner feels the approach is impersonal and transactional. The deal stalls because the relationship foundation was never built."
+    }
+  ],
+  "digital_communication": {
+    "email_tone": {
+      "norm": "Polite and warm. Emails begin with greetings like 'Estimado/a' and end with warm closings. Formality is appreciated initially, but warmth is valued. Spanish is primary; English is used in international business .",
+      "business_implication": "Use polite openings and closings. Be warm and friendly. Spanish language efforts are highly appreciated. Include pleasantries before business. Follow the lead of your counterpart.",
+      "example": "Estimado Sr. Rodríguez, espero que este mensaje le encuentre bien. Me pongo en contacto con usted para darle seguimiento a nuestra conversación. ¡Pura vida! Saludos cordiales, María"
+    },
+    "preferred_channels": {
+      "norm": "Email for formal communication. WhatsApp is dominant for business—essential for quick follow-ups and relationship maintenance. Phone calls are common. Facebook Messenger may be used in some contexts .",
+      "business_implication": "After initial contact, ask to connect on WhatsApp. It is the primary channel for day-to-day business. Do not expect quick email replies; use WhatsApp for urgent matters. Be responsive.",
+      "example": "After a meeting, a WhatsApp message: 'Hola Carlos, ¡pura vida! Gracias por la reunión. Te envío los documentos por correo. Saludos!'"
+    },
+    "response_time_expectations": {
+      "norm": "Email responses may take 1-2 days. WhatsApp responses are expected faster—within hours during work hours, though 'Tico time' applies here too. During Easter Week (Semana Santa) and Christmas, response times slow significantly .",
+      "business_implication": "For urgent matters, use WhatsApp after email. Be patient during Semana Santa (Holy Week) and Christmas holidays. Understand that flexibility extends to response times—do not interpret delays as disinterest.",
+      "example": "A US partner emails during Semana Santa and receives no response for several days, assuming disinterest. In reality, it is a major holiday week when many businesses close."
+    },
+    "formality_level": {
+      "norm": "Formal in initial contact, warming quickly. Use of titles (Sr., Sra., Dr.) is expected initially. First names may be used after relationship develops, often with 'Don' or 'Doña' for older individuals as a sign of respect. 'Usted' (formal 'you') is common .",
+      "business_implication": "Err on the side of formality initially. Use titles. 'Don'/'Doña' + first name shows respect for older individuals. Follow your counterpart's lead on when to reduce formality.",
+      "example": "Addressing an older contact as 'Don Carlos' shows respect even after moving to first-name basis."
+    },
+    "marketing_copy_style": {
+      "norm": "Warm, positive, and relationship-focused. 'Pura vida' is a powerful cultural touchstone. Family, nature, and community are resonant themes. Direct, aggressive sales language is off-putting. Trust signals (local presence, partnerships) matter .",
+      "business_implication": "Use warm, positive language. Reference 'pura vida' authentically. Frame benefits in terms of family, quality of life, and community. Avoid hype. Feature local connections.",
+      "example": "A tourism ad: 'Viví la pura vida en Costa Rica. Naturaleza, familia y aventura.' (Live the pura vida in Costa Rica. Nature, family, and adventure.)"
+    },
+    "visual_preferences": {
+      "norm": "Warm, natural, and joyful. Imagery of lush nature, families, and smiling people in relaxed settings resonates. Costa Rica's biodiversity is a source of national pride. Bright, vibrant colors are common .",
+      "business_implication": "Use warm, authentic imagery featuring Costa Rica's natural beauty and warm, smiling people. Green (nature) resonates. Avoid overly staged or corporate stock photos.",
+      "example": "A company website featuring team photos in natural settings, with lush greenery in background, and warm, genuine smiles."
+    },
+    "call_to_action_style": {
+      "norm": "Softer, relationship-oriented CTAs perform better than aggressive direct commands. 'Contáctenos,' 'Más información,' 'Solicite una consultoría' are common. Aggressive 'Compre ahora' is less effective .",
+      "business_implication": "Avoid aggressive direct commands. Frame next steps as invitations to dialogue. Educational content and free consultations work well. Build trust before asking for transaction.",
+      "example": "Button: 'Solicite una consultoría gratuita' (Request a free consultation) rather than 'Compre ahora' (Buy now)."
+    }
+  },
+  "offline_behavioral": {
+    "greetings_and_titles": {
+      "norm": "Handshake with smile and eye contact. Close friends may hug (abrazo) or kiss on the cheek (women, and men-women after familiarity). 'Pura vida' is used as greeting and farewell. Titles are important initially. 'Don'/'Doña' + first name shows respect for elders .",
+      "business_implication": "Greet with a handshake and warm smile. Use 'pura vida' freely. Use titles initially. For older individuals, 'Don'/'Doña' + first name is respectful. Follow lead on cheek kisses.",
+      "specific_protocols": [
+        "Handshake with smile",
+        "Use 'pura vida' as greeting",
+        "Use titles initially",
+        "'Don'/'Doña' for older individuals"
+      ],
+      "taboos": [
+        "Rushing greetings",
+        "Being cold or distant",
+        "Not using 'pura vida' (missing cultural touchstone)",
+        "Overly aggressive handshake"
+      ]
+    },
+    "business_meetings": {
+      "norm": "Relationship-focused. Meetings begin with extensive social conversation—family, weekend, pura vida—before business. Punctuality is appreciated but flexibility expected (Tico time). Decisions may take time. Harmony is valued .",
+      "business_implication": "Arrive on time, but do not show frustration if locals are late. Engage in social conversation—ask about family, weekend, pura vida. Be patient. Decisions are rarely made in first meetings.",
+      "specific_protocols": [
+        "Arrive on time (visitors held to standard)",
+        "Engage in social conversation first",
+        "Be patient",
+        "Show warmth and friendliness"
+      ],
+      "taboos": [
+        "Rushing to agenda without social preamble",
+        "Showing impatience",
+        "Confrontational behavior",
+        "Public criticism"
+      ]
+    },
+    "negotiations": {
+      "norm": "Relationship-driven and patient. Trust must be established before serious negotiation. Bargaining may be expected. Decisions involve top leadership. Saving face is important—avoid public pressure. 'Pura vida' approach means maintaining positive relationships throughout .",
+      "business_implication": "Invest in relationship before negotiating. Be patient—decisions take time. Avoid high-pressure tactics. Frame proposals as mutually beneficial. Engage senior leadership. Maintain positive, warm tone.",
+      "specific_protocols": [
+        "Build relationship first",
+        "Be patient",
+        "Avoid pressure tactics",
+        "Maintain warmth"
+      ],
+      "taboos": [
+        "Aggressive or confrontational tactics",
+        "Pushing for quick decisions",
+        "Publicly embarrassing the other party",
+        "Losing temper"
+      ]
+    },
+    "dining_and_entertainment": {
+      "norm": "Central to relationship-building. Casado (typical lunch plate) is common. Coffee is central—Costa Rica is known for high-quality coffee. Host typically pays. 'Pura vida' extends to meals—relaxed, warm, and social .",
+      "business_implication": "Accept meal and coffee invitations—they are essential for trust. Compliment the coffee and food. If hosting, plan to pay. Be relaxed and social. Do not rush.",
+      "specific_protocols": [
+        "Accept meal and coffee invitations",
+        "Compliment the coffee",
+        "Host pays; offer to pay if you invited",
+        "Be relaxed and warm"
+      ],
+      "taboos": [
+        "Rushing through the meal",
+        "Dominating conversation with business only",
+        "Refusing coffee (important cultural element)",
+        "Leaving immediately after eating"
+      ]
+    },
+    "gift_giving": {
+      "norm": "Common and appreciated. Small, thoughtful gifts from your home country are well-received. High-quality coffee is always a safe and appreciated gift. Gifts are opened immediately. Avoid expensive gifts .",
+      "business_implication": "A small gift strengthens relationships. Costa Rican coffee is a great gift to bring for hosts; from them, it's a thoughtful gesture. Present warmly. Reciprocate hospitality.",
+      "specific_protocols": [
+        "Present gift warmly",
+        "Modest, thoughtful gifts are best",
+        "Recipient will likely open immediately",
+        "Coffee is always safe"
+      ],
+      "taboos": [
+        "Expensive gifts (creates obligation)",
+        "Gifts before a critical decision (appearance issues)"
+      ],
+      "color_and_number_symbolism": [
+        "No strong taboos; green (nature) resonates positively"
+      ]
+    },
+    "relationship_building": {
+      "norm": "The foundation of business. Trust is built through personal connection, shared time, and genuine warmth. 'Pura vida' reflects a philosophy of meaningful connection and positivity. Relationships are long-term .",
+      "business_implication": "Show genuine interest in your counterpart. Ask about family, weekend, pura vida. Share personal details. Accept social invitations. Be warm, patient, and positive. Relationships are for life.",
+      "specific_protocols": [
+        "Show genuine personal interest",
+        "Be warm and positive",
+        "Accept social invitations",
+        "Embrace 'pura vida' philosophy"
+      ],
+      "long_term_maintenance": "Regular check-ins via WhatsApp, holiday greetings (Christmas, New Year), and occasional personal messages maintain relationships. Visits should include social time. 'Pura vida' means staying in touch warmly."
+    }
+  },
+  "generational_variation": "Younger Costa Ricans (Millennials, Gen Z) in urban centers (San José) are more globally connected, digitally native, and somewhat less formal. They use English more freely and may adopt flatter hierarchies in tech and startups (Costa Rica has a growing tech sector). However, warmth, 'pura vida,' and family orientation remain important. Work-life balance is highly valued .",
+  "urban_rural_variation": "Moderate. San José is the capital and business hub—more formal and faster-paced (though still relaxed by global standards). The Central Valley is more developed. Coastal areas (Guanacaste, Caribbean coast) are more tourism-focused and even more relaxed. Rural areas are more traditional and relationship-dependent .",
+  "religion_impact_on_business": "Moderate. Costa Rica is predominantly Catholic. Religious holidays (Easter Week/Semana Santa, Christmas, Feast of the Virgin of Los Ángeles) are major observances. Many businesses close during Semana Santa. Religious imagery and values may appear, but business is largely secular. Respect for religious observance is expected .",
+  "common_western_mistakes": [
+    "Rushing to business without relationship-building",
+    "Showing impatience with 'Tico time' (flexible punctuality)",
+    "Being too direct or confrontational",
+    "Not embracing 'pura vida'—missing cultural touchstone",
+    "Scheduling critical meetings during Semana Santa",
+    "Declining social invitations or hospitality",
+    "Refusing coffee (important cultural element)",
+    "Losing temper or showing frustration",
+    "Not showing interest in family and personal life",
+    "Assuming Costa Rican business culture is identical to other Latin American countries"
+  ],
+  "hofstede_scores": {
+    "power_distance": 35,
+    "individualism": 15,
+    "masculinity": 21,
+    "uncertainty_avoidance": 86,
+    "long_term_orientation": 30,
+    "indulgence": 50
+  },
+  "commercial_applications": [
+    "digital_marketing",
+    "enterprise_sales",
+    "negotiations",
+    "partnership_outreach",
+    "customer_communications",
+    "content_marketing",
+    "app_store_optimization",
+    "executive_presentations",
+    "in_person_meetings"
+  ],
+  "sources": [
+    "Penn Abroad - Tico Time: Redefining Productivity",
+    "Hofstede Insights Country Comparison Tool",
+    "Cultural Atlas - Costa Rican Culture",
+    "Commisceo Global - Costa Rica Guide"
+  ],
+  "confidence": "high",
+  "flags": [
+    "'Tico time' means flexible punctuality—build buffers and be patient",
+    "'Pura vida' is essential cultural concept—embrace it authentically",
+    "Semana Santa (Holy Week) is a major holiday—business slows significantly",
+    "Coffee is central to culture—accepting and complimenting coffee is relationship-building"
+  ],
+  "last_updated": "2026-02",
+  "consolidated_from": "deepseek_CostaRica.json",
+  "consolidation_date": "2026-02-21",
+  "review_status": "pending_human_review"
+}

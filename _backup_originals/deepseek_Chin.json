@@ -1,0 +1,214 @@
+{
+  "tier": 3,
+  "country": "China",
+  "inherits_from_region": "Asia",
+  "inherits_from_tier1": "Eastern",
+  "tier3_overrides": [
+    {
+      "dimension": "communication_style",
+      "country_norm": "High-context and indirect, especially around sensitive topics. Direct 'no' is avoided; phrases like 'we'll think about it' or 'that may be difficult' signal refusal. Saving face (miànzi) is paramount—public criticism or confrontation causes loss of face. Communication is often relationship-layered .",
+      "business_implication": "Listen for what is not said. Pay attention to tone and body language. Do not push for direct answers. Avoid public criticism or putting anyone on the spot. Praise publicly, criticize privately and gently.",
+      "wrong_example": "A German manager gives direct, blunt feedback to a Chinese employee in a team meeting: 'This report is not acceptable. You need to redo it.' The employee feels publicly shamed and loses face, and the manager's relationship with the team is damaged."
+    },
+    {
+      "dimension": "hierarchy_and_authority",
+      "country_norm": "Strongly hierarchical. Age, seniority, and position command deep respect. Decisions flow from the top down. Subordinates defer to superiors and rarely speak out of turn. However, guanxi (relationship networks) can sometimes bypass formal hierarchy .",
+      "business_implication": "Always show respect to the most senior person. Address by title and last name. Identify the ultimate decision-maker. Do not expect junior staff to voice opinions or make commitments. Build relationships at multiple levels.",
+      "wrong_example": "A US consultant asks a junior Chinese analyst for their opinion on a strategic decision in a group meeting. The analyst is uncomfortable and gives a vague answer, not wanting to overstep. The consultant interprets this as lack of knowledge, not cultural deference."
+    },
+    {
+      "dimension": "trust_architecture",
+      "country_norm": "Deeply relationship-based through guanxi (关系)—networks of personal connections built on reciprocal favors, loyalty, and long-term commitment. Trust is personal, not institutional. A contract is a starting point, not the final safeguard—the relationship governs behavior .",
+      "business_implication": "Invest heavily in building guanxi. Find trusted intermediaries to make introductions. Demonstrate long-term commitment. Be prepared to exchange favors. Understand that legal rights without relationship may offer limited leverage. Nurture relationships continuously.",
+      "wrong_example": "A British firm signs a detailed contract with a Chinese supplier and assumes the deal is secure. When market conditions change, the supplier expects to renegotiate based on relationship, but the British firm insists on the contract terms. The supplier becomes uncooperative, and enforcement is difficult."
+    }
+  ],
+  "digital_communication": {
+    "email_tone": {
+      "norm": "Formal and polite, with appropriate greetings. Emails often begin with '尊敬的' (Respected) and end with formal closings. Direct requests may feel abrupt. Relationship context matters. WeChat is preferred for day-to-day communication .",
+      "business_implication": "Use formal openings and closings in email. However, expect most communication to move to WeChat quickly. Be polite and allow for pleasantries. Follow the lead of your counterpart.",
+      "example": "尊敬的张总，您好！希望您一切都好。关于上次讨论的项目，我想向您请教几个问题。祝好！李明"
+    },
+    "preferred_channels": {
+      "norm": "WeChat (微信) is dominant—essential for business communication in China. Email is used for formal documentation but not for quick responses. QQ may be used in some contexts. WeChat work accounts are common .",
+      "business_implication": "Install WeChat immediately. It is the primary channel for day-to-day business. After initial contact, connect on WeChat. Do not expect quick email replies; use WeChat for urgent matters. Be responsive.",
+      "example": "After a meeting, a WeChat message: '王总，今天见面很愉快。资料我稍后发给您。保持联系！'"
+    },
+    "response_time_expectations": {
+      "norm": "WeChat responses are expected quickly—within hours during work hours. Email responses may be slower (1-2 days). During Chinese New Year (Spring Festival) and Golden Week, response times slow significantly—business effectively stops .",
+      "business_implication": "For urgent matters, use WeChat. Be responsive on WeChat. Plan around major holidays—Chinese New Year is the most important, with weeks of reduced business activity before and after.",
+      "example": "A US partner emails during Chinese New Year week and receives no response for two weeks, assuming disinterest. In reality, the entire country is on holiday."
+    },
+    "formality_level": {
+      "norm": "Formal, with appropriate titles and honorifics. Use of titles (总经理 - General Manager, 王总 - GM Wang) is essential. First names are rarely used without long relationship. Age and seniority are reflected in language .",
+      "business_implication": "Address people by title + last name or appropriate honorific. Err on the side of formality. Do not use first names. Follow your counterpart's lead on any reduction in formality.",
+      "example": "Addressing a contact as 'Wang Wei' when they have been introduced as '王总' (GM Wang) would be perceived as disrespectful."
+    },
+    "marketing_copy_style": {
+      "norm": "Relationship-focused and trust-oriented. Family, harmony, and prosperity are powerful themes. Direct, aggressive sales language is off-putting. Trust signals (partnerships, endorsements, longevity) are essential. WeChat integration is critical .",
+      "business_implication": "Use warm, trustworthy language. Emphasize family, community, and long-term value. Avoid hype. Feature local partnerships and endorsements prominently. Ensure mobile and WeChat optimization.",
+      "example": "A skincare ad on WeChat: '守护您和家人的肌肤健康。十年口碑，百万家庭信赖。' (Protecting the skin health of you and your family. Ten years of reputation, trusted by millions of families.)"
+    },
+    "visual_preferences": {
+      "norm": "Warm, harmonious, and family-oriented. Imagery of groups, families, and smiling people resonates. Red and gold are auspicious colors. QR codes are everywhere. Quality matters. Avoid white/black for celebrations .",
+      "business_implication": "Use warm, authentic imagery showing people in relationship contexts. Red and gold are safe, positive colors. Ensure QR codes are prominent and functional. Avoid funereal imagery (white/black) for celebratory contexts.",
+      "example": "A company website featuring team photos with warm smiles and images of employees together at company events, with red and gold accents."
+    },
+    "call_to_action_style": {
+      "norm": "Softer, relationship-oriented CTAs perform better than aggressive direct commands. '联系我们' (Contact us), '了解更多' (Learn more), '咨询专家' (Consult an expert) are common. WeChat QR code to follow is essential .",
+      "business_implication": "Avoid aggressive '立即购买' (Buy now) for high-consideration products. Frame next steps as invitations to dialogue. Educational content and WeChat follow options work well. QR codes to follow official accounts are standard.",
+      "example": "Button: '扫码咨询专家' (Scan QR code to consult an expert) rather than '立即购买' (Buy now)."
+    }
+  },
+  "offline_behavioral": {
+    "greetings_and_titles": {
+      "norm": "Slight bow or nod with handshake. Handshakes are common but may be lighter than Western handshakes. Use titles and last names. Business cards are exchanged with both hands. Study the card before putting away. Age and seniority determine greeting order .",
+      "business_implication": "Greet the most senior person first. Use title + last name. Exchange business cards with both hands, study them respectfully. A slight bow shows respect. Handshake may be light—do not interpret as weak.",
+      "specific_protocols": [
+        "Greet most senior person first",
+        "Use title + last name",
+        "Exchange cards with both hands, study them",
+        "Slight bow with handshake"
+      ],
+      "taboos": [
+        "Using first names too soon",
+        "Putting business card away without looking",
+        "Writing on someone's card",
+        "Aggressive, pumping handshake"
+      ]
+    },
+    "business_meetings": {
+      "norm": "Formal and hierarchical. Punctuality is essential—being late is disrespectful. Meetings begin with small talk and tea. Seating reflects hierarchy—most senior person faces the door. Decisions are rarely made in first meetings. Silence may indicate disagreement .",
+      "business_implication": "Arrive on time. Wait to be seated. Accept tea. Engage in social conversation before business. Address the most senior person. Do not expect immediate decisions. Read silence carefully.",
+      "specific_protocols": [
+        "Arrive on time",
+        "Wait to be seated",
+        "Accept tea",
+        "Address most senior person",
+        "Be patient"
+      ],
+      "taboos": [
+        "Being late",
+        "Rushing to agenda without social preamble",
+        "Interrupting senior members",
+        "Losing temper"
+      ]
+    },
+    "negotiations": {
+      "norm": "Patient, relationship-driven, and flexible. Guanxi is essential—trust must be established before serious negotiation. Initial positions may be far apart; bargaining is expected. Saving face is critical. Decisions involve multiple levels. Contracts are starting points .",
+      "business_implication": "Invest in relationship before negotiating. Be patient—negotiations take multiple sessions. Leave room for bargaining. Avoid public pressure. Understand that contracts may be renegotiated if circumstances change. Nurture relationships continuously.",
+      "specific_protocols": [
+        "Build guanxi first",
+        "Be patient—multiple sessions expected",
+        "Leave room for bargaining",
+        "Maintain harmony"
+      ],
+      "taboos": [
+        "Aggressive or confrontational tactics",
+        "Pushing for quick decisions",
+        "Publicly embarrassing the other party",
+        "Making ultimatums"
+      ]
+    },
+    "dining_and_entertainment": {
+      "norm": "Central to relationship-building. Lavish banquets are common. Host typically pays. Toasting (gānbēi) is a key ritual—drink with both hands, respect hierarchy in toasting order. Food is shared family-style. Chopsticks are essential .",
+      "business_implication": "Accept banquet invitations—they are essential for guanxi. Pace yourself—toasts are frequent. Do not drink alone; toast others. Compliment the food. Use chopsticks correctly. The host pays—do not offer to split.",
+      "specific_protocols": [
+        "Wait for host to indicate seating",
+        "Toast with gānbēi—drink with both hands",
+        "Pour drinks for others, not yourself",
+        "Compliment the food",
+        "Host pays; offer graciously but expect host to insist"
+      ],
+      "taboos": [
+        "Sticking chopsticks upright in rice (funeral association)",
+        "Pointing chopsticks at others",
+        "Turning fish over (bad luck for fishermen)",
+        "Refusing food without gracious explanation",
+        "Getting intoxicated"
+      ]
+    },
+    "gift_giving": {
+      "norm": "Common and expected. Gifts strengthen guanxi. Quality items from your home country are appreciated. Expensive gifts may create obligation but also raise compliance concerns. Gifts are often refused once or twice before accepting, out of politeness .",
+      "business_implication": "Bring a gift to first meeting. Present with both hands. Recipient may initially refuse; insist politely. Do not expect gift to be opened immediately. Avoid taboo items. For Chinese New Year, red envelopes (hóngbāo) with money are common, but foreigners should be cautious.",
+      "specific_protocols": [
+        "Bring gift to first meeting",
+        "Present with both hands",
+        "Insist politely if initially refused",
+        "Gift may be opened later, not immediately"
+      ],
+      "taboos": [
+        "Clocks (送钟 - sounds like funeral ritual)",
+        "Umbrellas (伞 - sounds like separation)",
+        "Green hats (戴绿帽子 - implies infidelity)",
+        "Sharp objects (sever relationship)",
+        "White or black wrapping (mourning colors)",
+        "Sets of four (四 - sounds like death)"
+      ],
+      "color_and_number_symbolism": [
+        "Red: luck, prosperity, joy—best color",
+        "Gold: wealth—auspicious",
+        "White/Black: mourning—avoid for celebrations",
+        "Number 8: prosperity (发)",
+        "Number 4: death (死) —avoid",
+        "Number 9: long-lasting (久)—good for relationships"
+      ]
+    },
+    "relationship_building": {
+      "norm": "Guanxi is everything. Trust is built through long-term reciprocal exchange of favors, shared meals, and demonstrated commitment. Business relationships are personal relationships. Introductions through trusted intermediaries are essential .",
+      "business_implication": "Invest heavily in guanxi. Find trusted intermediaries. Demonstrate long-term commitment. Be prepared to give before receiving. Nurture relationships continuously. Never let a relationship go cold.",
+      "specific_protocols": [
+        "Build guanxi through trusted intermediaries",
+        "Invest in long-term relationship",
+        "Exchange favors reciprocally",
+        "Stay in touch via WeChat"
+      ],
+      "long_term_maintenance": "Regular WeChat check-ins, holiday greetings (Chinese New Year essential), and occasional visits maintain relationships. Never let silence stretch too long. Guanxi requires ongoing nurturing."
+    }
+  },
+  "generational_variation": "Younger Chinese (Millennials, Gen Z) in urban centers are more globally connected, digitally native, and somewhat less formal. Startups may have flatter hierarchies. However, respect for elders, guanxi, and saving face remain important. The youth are highly educated, ambitious, and entrepreneurial. Work-life balance is increasingly valued in Tier 1 cities .",
+  "urban_rural_variation": "Significant. Tier 1 cities (Beijing, Shanghai, Guangzhou, Shenzhen) are fast-paced, international, and modern. Second-tier cities are developing rapidly but may be more traditional. Rural areas are more traditional, relationship-dependent, and slower-paced. Regional cultural differences (North vs. South, coastal vs. inland) are substantial .",
+  "religion_impact_on_business": "Officially low—China is officially atheist. However, traditional values influenced by Confucianism, Buddhism, and Taoism shape business culture (guanxi, hierarchy, face). Religious holidays (Chinese New Year, Qingming, Dragon Boat, Mid-Autumn) are public holidays. Religious practice is private .",
+  "common_western_mistakes": [
+    "Rushing to business without building guanxi",
+    "Being too direct or confrontational",
+    "Ignoring hierarchy and addressing the wrong person",
+    "Not bringing a gift to first meeting",
+    "Giving taboo gifts (clocks, umbrellas, green hats)",
+    "Using first names too soon",
+    "Not using WeChat for communication",
+    "Assuming a contract is final and binding",
+    "Public criticism causing loss of face",
+    "Not understanding the importance of intermediaries"
+  ],
+  "hofstede_scores": {
+    "power_distance": 80,
+    "individualism": 20,
+    "masculinity": 66,
+    "uncertainty_avoidance": 30,
+    "long_term_orientation": 87,
+    "indulgence": 24
+  },
+  "priority_applications": [
+    "AppLaunch Pro",
+    "SalesStack AI",
+    "TrueConnect",
+    "NYN Golf",
+    "LifeStages AI"
+  ],
+  "sources": [
+    "Harvard PON - The Importance of Relationship Building in China ",
+    "Hofstede Insights Country Comparison Tool",
+    "Cultural Atlas - Chinese Culture ",
+    "Commisceo Global - China Guide "
+  ],
+  "confidence": "high",
+  "flags": [
+    "Guanxi is infrastructure—business cannot succeed without it",
+    "WeChat is essential—installing and using it is mandatory",
+    "Chinese New Year is the most important holiday—business effectively stops for 1-2 weeks",
+    "Contracts are starting points, not final safeguards—relationships govern",
+    "Regional differences are significant—do not treat China as monolithic"
+  ],
+  "last_updated": "2026-02"
+}

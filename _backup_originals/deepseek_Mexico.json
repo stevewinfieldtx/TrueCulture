@@ -1,0 +1,199 @@
+{
+  "tier": 3,
+  "country": "Mexico",
+  "inherits_from_region": "Latin America",
+  "inherits_from_tier1": "Western with significant Eastern influence in relationship dynamics",
+  "tier3_overrides": [
+    {
+      "dimension": "communication_style",
+      "country_norm": "Polite, formal, and relationship-focused. Communication is often indirect on sensitive topics to preserve harmony and save face. Direct criticism or refusals are avoided. 'Sí' may mean 'maybe' or 'I hear you,' not necessarily agreement .",
+      "business_implication": "Listen for what is not said. If a counterpart says 'We'll see' or becomes vague, they may mean no. Do not push for direct answers. Read tone and body language. Be polite and avoid confrontation.",
+      "wrong_example": "A US manager asks a Mexican employee directly: 'Do you disagree with this plan?' The employee smiles and says 'It sounds interesting,' meaning they have concerns but cannot say so directly. The manager proceeds, assuming agreement, and is later surprised by lack of follow-through."
+    },
+    {
+      "dimension": "hierarchy_and_authority",
+      "country_norm": "Hierarchical. Senior leaders hold decision-making authority and are shown deference. Subordinates respect authority and may not speak up or challenge decisions. Titles and position matter .",
+      "business_implication": "Always address the most senior person first. Use titles (Licenciado, Ingeniero, Maestro). Do not expect junior staff to make commitments or voice contrary opinions. Decisions flow from the top.",
+      "wrong_example": "A Canadian consultant presents a proposal to a Mexican team and asks the junior members for their opinions. Silence. The consultant assumes disengagement, not realizing that speaking before the senior director would be disrespectful."
+    },
+    {
+      "dimension": "trust_architecture",
+      "country_norm": "Deeply relationship-based. Trust is built through personal connection, shared meals, and demonstrated commitment to the relationship over time. Family connections matter. Business is done with people, not companies .",
+      "business_implication": "Invest heavily in relationship-building before business. Multiple meetings, shared meals, and genuine interest in family and personal life are essential. Find trusted local contacts. Do not expect trust to transfer from credentials alone.",
+      "wrong_example": "A German firm sends a detailed contract to a potential Mexican partner with a request to 'review and sign by next week.' The Mexican partner feels the approach is impersonal and transactional. The deal stalls because the relationship foundation was never built."
+    }
+  ],
+  "digital_communication": {
+    "email_tone": {
+      "norm": "Formal and polite. Emails begin with greetings like 'Estimado/a' and end with courteous sign-offs like 'Atentamente' or 'Saludos.' Professionalism is expected .",
+      "business_implication": "Use formal openings and closings. Do not use overly casual language in first contacts. Follow the lead of your counterpart on when to become less formal.",
+      "example": "Estimado Ingeniero García, espero que este mensaje le encuentre bien. Me permito escribirle para..."
+    },
+    "preferred_channels": {
+      "norm": "Email for formal communication, WhatsApp for quick follow-ups and relationship maintenance. WhatsApp is widely used in business and is expected for informal coordination .",
+      "business_implication": "After initial contact, ask if WhatsApp is acceptable. Many Mexican professionals expect quick responses via WhatsApp. Do not use for first contact.",
+      "example": "After a meeting, a WhatsApp message: 'Muchas gracias por la reunión, Ingeniero. Quedamos en contacto.'"
+    },
+    "response_time_expectations": {
+      "norm": "Within 24-48 hours for email is reasonable. WhatsApp responses are expected faster—within hours during work hours. During holidays (especially Holy Week, Christmas), response times slow .",
+      "business_implication": "For urgent matters, use WhatsApp after email. Be patient during major holidays. December is slow due to Christmas and New Year festivities.",
+      "example": "A US partner emails on Friday afternoon and expects a response Monday morning. When none arrives by Monday afternoon, they follow up via WhatsApp and get an immediate reply."
+    },
+    "formality_level": {
+      "norm": "Formal in initial contact, warming over time. Use of titles (Lic., Ing., Dr.) is expected. First names are used only after relationship develops. 'Usted' (formal 'you') is standard; 'tú' is informal and used only after invitation .",
+      "business_implication": "Err on the side of formality. Use 'Usted' and titles until invited to do otherwise. Watch how your counterpart addresses you and follow their lead.",
+      "example": "Addressing a contact as 'Juan' in a first email when they have signed 'Ing. Juan Pérez' is presumptuous and may offend."
+    },
+    "marketing_copy_style": {
+      "norm": "Relationship-focused, warm, and emotionally resonant. Family, community, and trust are powerful themes. Direct, aggressive sales language is off-putting. Trust signals (partnerships, endorsements, heritage) matter .",
+      "business_implication": "Frame benefits in terms of family and community. Feature local partnerships and endorsements prominently. Use warm, inclusive language. Avoid hard-sell tactics.",
+      "example": "A financial services ad: 'Protegemos lo que más importa: tu familia y tu futuro.' (We protect what matters most: your family and your future.)"
+    },
+    "visual_preferences": {
+      "norm": "Warm, family-oriented, and professional. Images of smiling people in groups, families, and team settings resonate. Bright colors are common and well-received .",
+      "business_implication": "Use imagery showing people in relationship contexts. Avoid overly individualistic or isolating visuals. In B2B, professional team photos build trust.",
+      "example": "A company website featuring team photos with warm smiles and images of employees together at company events."
+    },
+    "call_to_action_style": {
+      "norm": "Softer, relationship-oriented CTAs perform better than aggressive direct commands. 'Contáctenos,' 'Solicite información,' 'Conozca más' are common .",
+      "business_implication": "Avoid 'Compre Ahora' (Buy Now) for high-consideration products. Frame next steps as invitations to dialogue. Educational content and consultations work well.",
+      "example": "Button: 'Solicite una asesoría personalizada' (Request personalized advice) rather than 'Compre ahora' (Buy now)."
+    }
+  },
+  "offline_behavioral": {
+    "greetings_and_titles": {
+      "norm": "Warm and formal. Handshake with eye contact upon meeting and departure. Men may embrace (abrazo) after familiarity. Women may air-kiss on the right cheek. Titles are important .",
+      "business_implication": "Greet everyone individually. Use titles. A firm handshake shows confidence. For women, follow their lead on cheek kisses. Maintain warm eye contact.",
+      "specific_protocols": [
+        "Shake hands with everyone upon arrival and departure",
+        "Use titles (Lic., Ing., Dr.) until invited otherwise",
+        "Maintain eye contact",
+        "After relationship develops, abrazo (hug) among men"
+      ],
+      "taboos": [
+        "Rushing greetings or ignoring anyone",
+        "Using first names too soon",
+        "Weak handshake (seen as lack of confidence)"
+      ]
+    },
+    "business_meetings": {
+      "norm": "Punctuality expected from visitors, though locals may be slightly flexible. Meetings begin with social conversation—family, weekend, interests—before business. Agendas exist but may be followed loosely .",
+      "business_implication": "Arrive on time. Be prepared for 10-15 minutes of social chat. Do not rush to agenda. Decisions are rarely made in first meetings; they are for relationship-building and information exchange.",
+      "specific_protocols": [
+        "Arrive on time (visitors held to higher standard)",
+        "Engage in social conversation first",
+        "Bring business cards (Spanish on one side ideal)",
+        "Follow up with thank-you email"
+      ],
+      "taboos": [
+        "Rushing to agenda without social preamble",
+        "Showing impatience if meetings start late",
+        "Declining hospitality (coffee, water)"
+      ]
+    },
+    "negotiations": {
+      "norm": "Relationship-dependent and patient. Trust must be established before serious negotiation. Bargaining is expected. Decisions involve top leadership. Confrontation is avoided .",
+      "business_implication": "Invest in relationship before negotiating. Be patient—decisions take time. Avoid high-pressure tactics. Frame proposals as mutually beneficial. Identify and engage the ultimate decision-maker.",
+      "specific_protocols": [
+        "Build relationship first",
+        "Be patient and avoid rushing",
+        "Present win-win proposals",
+        "Engage senior leadership"
+      ],
+      "taboos": [
+        "Aggressive or confrontational tactics",
+        "Pushing for quick decisions",
+        "Publicly embarrassing the other party"
+      ]
+    },
+    "dining_and_entertainment": {
+      "norm": "Central to relationship-building. Long business lunches are common. Host typically pays. Tequila, mezcal, and beer are part of celebrations. Food is shared and generous .",
+      "business_implication": "Accept meal invitations—they are essential for trust. If hosting, choose a good restaurant and plan to pay. Participate in toasts. Conversation after the meal is relationship time.",
+      "specific_protocols": [
+        "Wait for host to indicate seating",
+        "Compliment the food and hospitality",
+        "Participate in conversation",
+        "Host pays; offer to pay if you invited"
+      ],
+      "taboos": [
+        "Rushing through the meal",
+        "Dominating conversation with business only",
+        "Refusing food or drink without gracious explanation"
+      ]
+    },
+    "gift_giving": {
+      "norm": "Common and appreciated, especially after a successful meeting or during Christmas. Small, thoughtful gifts from your home country are well-received. Gifts are opened immediately .",
+      "business_implication": "A small gift strengthens relationships. For Christmas, small gifts are common among close business contacts. Avoid expensive gifts that could create obligation.",
+      "specific_protocols": [
+        "Present gift casually",
+        "Recipient will likely open immediately",
+        "Regional specialties or quality items are safe"
+      ],
+      "taboos": [
+        "Gifts that are too expensive",
+        "Knives (symbolize cutting the relationship)",
+        "Gifts before a critical decision (appearance issues)"
+      ],
+      "color_and_number_symbolism": [
+        "Red: associated with energy, love (positive)",
+        "White: purity, but also mourning context—use carefully",
+        "Yellow: associated with death in some contexts—avoid for gifts",
+        "Number 13: unlucky—avoid groups of 13 items"
+      ]
+    },
+    "relationship_building": {
+      "norm": "Personal relationships are the foundation of business. Trust is built through shared time, meals, and genuine personal interest. Family is central; asking about family shows respect and warmth .",
+      "business_implication": "Show genuine interest in your counterpart as a person. Ask about family, weekend plans, interests. Share appropriate personal details. Remember key information for future conversations.",
+      "specific_protocols": [
+        "Engage in personal conversation",
+        "Ask about family respectfully",
+        "Accept social invitations",
+        "Stay in touch between visits"
+      ],
+      "long_term_maintenance": "Regular check-ins via WhatsApp, holiday greetings (Christmas, New Year), and occasional personal notes maintain relationships. Visits should include social time."
+    }
+  },
+  "generational_variation": "Younger Mexicans (Millennials, Gen Z) in urban centers are more informal, digitally native, and globally connected. They may use English more freely and adopt flatter hierarchies, especially in tech and startups. However, respect for elders and relationship-building remains important. They value work-life balance and purpose-driven work .",
+  "urban_rural_variation": "Significant. Mexico City is cosmopolitan, fast-paced, and internationally connected. Monterrey is industrial, business-focused, and somewhat more direct. Guadalajara is tech-focused and entrepreneurial. Northern Mexico is more US-influenced; southern Mexico is more traditional and relationship-dependent .",
+  "religion_impact_on_business": "Moderate to high. Mexico is predominantly Catholic. Religious holidays (Holy Week, Christmas, Day of the Virgin of Guadalupe) are observed. Many businesses close or have reduced hours. Religious imagery and references may appear in workplaces, but business is largely secular. Respect for religious observance is expected .",
+  "common_western_mistakes": [
+    "Rushing to business without relationship-building",
+    "Using first names too soon or ignoring titles",
+    "Being too direct or confrontational in communication",
+    "Expecting fast decisions without patience",
+    "Declining social invitations or hospitality",
+    "Not greeting everyone individually",
+    "Assuming all Latin American countries are the same",
+    "Using 'tú' instead of 'Usted' too soon",
+    "Not understanding the importance of family",
+    "Scheduling critical meetings during Holy Week or Christmas"
+  ],
+  "hofstede_scores": {
+    "power_distance": 81,
+    "individualism": 30,
+    "masculinity": 69,
+    "uncertainty_avoidance": 82,
+    "long_term_orientation": 24,
+    "indulgence": 97
+  },
+  "priority_applications": [
+    "AppLaunch Pro",
+    "SalesStack AI",
+    "TrueConnect",
+    "NYN Golf",
+    "LifeStages AI"
+  ],
+  "sources": [
+    "Safeguard Global - Mexico Culture & Holidays Guide ",
+    "Hofstede Insights Country Comparison Tool",
+    "Cultural Atlas - Mexican Culture ",
+    "Commisceo Global - Mexico Guide "
+  ],
+  "confidence": "high",
+  "flags": [
+    "Northern Mexico (especially near US border) has distinct, more US-influenced business culture",
+    "Holy Week (Semana Santa) and Christmas are major business slowdowns",
+    "Regional differences are significant—do not treat Mexico as monolithic"
+  ],
+  "last_updated": "2026-02"
+}

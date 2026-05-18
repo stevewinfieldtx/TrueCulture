@@ -1,0 +1,208 @@
+{
+  "tier": 3,
+  "country": "Hong Kong",
+  "inherits_from_region": "Asia",
+  "inherits_from_tier1": "Eastern",
+  "tier3_overrides": [
+    {
+      "dimension": "communication_style",
+      "country_norm": "Unique blend of Eastern indirectness and Western directness. Communication is generally direct on facts and figures, but more indirect on sensitive topics to avoid loss of face. English is widely used in business, but Cantonese is local. Direct confrontation is avoided .",
+      "business_implication": "Be clear and direct on business matters, but read between the lines for sensitive feedback. Avoid public criticism. Pay attention to non-verbal cues. English is acceptable, but Cantonese phrases are appreciated.",
+      "wrong_example": "A US manager asks a Hong Kong team member directly in a meeting: 'Do you disagree with this plan?' The team member hesitates and says 'It's an interesting approach,' meaning they have concerns but cannot say so directly. The manager proceeds, assuming agreement."
+    },
+    {
+      "dimension": "hierarchy_and_authority",
+      "country_norm": "Hierarchical, with respect for seniority and position. Decision-making typically flows from the top down. Input from lower levels may be sought, but final decisions rest with senior management. In international firms, hierarchy may be flatter .",
+      "business_implication": "Show respect to senior members. Use titles and last names initially. Identify the ultimate decision-maker. Do not expect junior staff to make commitments without approval. In MNCs, read the room—some are more Westernized.",
+      "wrong_example": "A European consultant asks a junior Hong Kong analyst for their opinion on a strategic decision in a group meeting. The analyst is uncomfortable and gives a vague answer, not wanting to overstep. The consultant interprets this as lack of knowledge."
+    },
+    {
+      "dimension": "trust_architecture",
+      "country_norm": "Relationship-based, but more transactional than mainland China. Guanxi (personal connections) matters, but business is also driven by professionalism and efficiency. Trust is built through reliability and competence, alongside personal connection .",
+      "business_implication": "Invest in relationship-building, but also demonstrate competence and reliability. Networking through trusted contacts helps. Be professional and deliver on promises. Relationships matter, but performance matters too.",
+      "wrong_example": "A German firm assumes that a signed contract is all that matters and does not invest in relationship-building. When issues arise, the Hong Kong partner is less flexible than expected, and the relationship lacks the trust needed to resolve problems smoothly."
+    }
+  ],
+  "digital_communication": {
+    "email_tone": {
+      "norm": "Professional and polite, often in English. Emails are typically clear and to the point, but with appropriate politeness. Formality is appreciated. Chinese (Cantonese or Mandarin) may be used with local counterparts .",
+      "business_implication": "Use professional, clear language. Be polite but direct. Use titles appropriately. English is standard in international business. If corresponding in Chinese, ensure correct language (Cantonese vs. Mandarin).",
+      "example": "Dear Mr. Chan, I hope this email finds you well. Following our meeting, please find attached the proposal for your review. I look forward to your feedback. Best regards, Sarah Wong"
+    },
+    "preferred_channels": {
+      "norm": "Email for formal communication. WhatsApp is widely used for quick business follow-ups. WeChat is increasingly used, especially with mainland connections. LinkedIn for professional networking .",
+      "business_implication": "After initial contact, ask if WhatsApp is acceptable for quick follow-ups. WeChat may be needed for cross-border business with China. Be responsive on the platform if agreed.",
+      "example": "After a meeting, a WhatsApp message: 'Hi David, thanks for the meeting today. I'll send the documents over email shortly. Have a good evening!'"
+    },
+    "response_time_expectations": {
+      "norm": "Fast. Within 24 hours for email is expected. During work hours, quick responses are valued. During Chinese New Year and major holidays, response times slow significantly .",
+      "business_implication": "Respond promptly. If you cannot respond fully, send a brief acknowledgment. Plan around Chinese New Year and other major holidays. Efficiency is highly valued.",
+      "example": "A UK partner emails and receives a response within a few hours, even if just to acknowledge receipt and indicate when a full reply will come."
+    },
+    "formality_level": {
+      "norm": "Formal in initial contact, warming over time. Use of titles (Mr., Ms., Dr.) is expected initially. First names may be used after relationship develops, especially in international firms. In Chinese contexts, family name + honorific is respectful .",
+      "business_implication": "Err on the side of formality initially. Use titles. Watch how your counterpart addresses you and follow their lead. In Chinese-language contexts, use appropriate honorifics.",
+      "example": "First email: 'Dear Mr. Lee.' After several meetings, if he signs 'Peter,' you may switch to 'Dear Peter.'"
+    },
+    "marketing_copy_style": {
+      "norm": "Professional, aspirational, and trust-oriented. Quality, reliability, and status are key themes. English is common, but Cantonese and Mandarin localization matters. Trust signals (awards, partnerships) are important .",
+      "business_implication": "Use professional, aspirational language. Highlight quality, reliability, and status signals. Localize for Hong Kong audience—Cantonese matters. Avoid exaggerated claims.",
+      "example": "A luxury brand ad: 'Since 1920. Trusted by generations. Now in Hong Kong.' (English and Cantonese versions.)"
+    },
+    "visual_preferences": {
+      "norm": "Modern, sophisticated, and professional. High-quality imagery. Hong Kong is visually sophisticated—design matters. Blend of Eastern and Western aesthetics is common. Red and gold are auspicious .",
+      "business_implication": "Use high-quality, professional design. Reflect Hong Kong's sophisticated, international character. Red and gold are safe, positive colors. Avoid amateurish visuals.",
+      "example": "A corporate website featuring sleek, modern design, professional photography of Hong Kong skyline, and a diverse team."
+    },
+    "call_to_action_style": {
+      "norm": "Clear and direct but professional. 'Contact us,' 'Learn more,' 'Get a quote' are common. Urgency can work if genuine. Direct but not aggressive .",
+      "business_implication": "Use clear, professional CTAs. Avoid aggressive 'Buy now' pressure. Provide clear next steps. Trust-building CTAs work well. English and Chinese versions may be needed.",
+      "example": "Button: 'Request a consultation' or '了解更多' (Learn more) rather than aggressive sales language."
+    }
+  },
+  "offline_behavioral": {
+    "greetings_and_titles": {
+      "norm": "Handshake with eye contact is standard. Slight bow may accompany handshake with older or more traditional Chinese counterparts. Use titles and last names initially. Business cards are exchanged with both hands. English names are common .",
+      "business_implication": "Offer a firm handshake. Use titles initially. Exchange business cards with both hands—study the card before putting away. Many Hong Kong professionals use English first names (e.g., 'David Chan').",
+      "specific_protocols": [
+        "Handshake with eye contact",
+        "Use titles initially (Mr./Ms. Last Name)",
+        "Exchange cards with both hands, study them",
+        "English first names are common—use as introduced"
+      ],
+      "taboos": [
+        "Rushing greetings",
+        "Putting business card away without looking",
+        "Using first names too soon without invitation",
+        "Aggressive handshake"
+      ]
+    },
+    "business_meetings": {
+      "norm": "Punctuality is essential. Meetings begin with some small talk before business. Agenda is typically followed. Decisions may involve multiple levels. Senior person leads. Efficiency is valued .",
+      "business_implication": "Arrive on time. Be prepared for brief social chat before agenda. Listen to the most senior person. Be efficient and professional. Follow up with thank-you and summary.",
+      "specific_protocols": [
+        "Arrive on time",
+        "Brief social chat then agenda",
+        "Show respect to senior members",
+        "Be efficient and professional",
+        "Follow up with written summary"
+      ],
+      "taboos": [
+        "Being late",
+        "Rushing to agenda without any preamble",
+        "Interrupting senior members",
+        "Being unprepared"
+      ]
+    },
+    "negotiations": {
+      "norm": "Professional, efficient, and relationship-influenced. Hong Kong is a fast-paced business hub—negotiations can be more direct than in mainland China. Trust and rapport matter, but efficiency is valued. Decisions involve senior levels .",
+      "business_implication": "Be professional and prepared. Build relationship, but also demonstrate efficiency. Be clear and direct on terms. Avoid aggressive pressure. Engage appropriate decision-makers.",
+      "specific_protocols": [
+        "Be professional and prepared",
+        "Build rapport but be efficient",
+        "Be clear on terms",
+        "Engage senior leadership"
+      ],
+      "taboos": [
+        "Aggressive or confrontational tactics",
+        "Being unprepared",
+        "Wasting time",
+        "Publicly embarrassing the other party"
+      ]
+    },
+    "dining_and_entertainment": {
+      "norm": "Central to relationship-building. Business lunches and dinners are common. Dim sum lunches are popular. Host typically pays. Chopsticks for Chinese meals. Toasting may occur. International cuisine is widely available .",
+      "business_implication": "Accept meal invitations—they build trust. Wait for host to indicate seating. Use chopsticks correctly. Compliment the food. If hosting, plan to pay. Be open to local cuisine.",
+      "specific_protocols": [
+        "Wait for host to indicate seating",
+        "Use chopsticks correctly",
+        "Compliment the food",
+        "Host pays; offer to pay if you invited"
+      ],
+      "taboos": [
+        "Sticking chopsticks upright in rice",
+        "Pointing chopsticks at others",
+        "Refusing food without gracious explanation",
+        "Dominating conversation with business only"
+      ]
+    },
+    "gift_giving": {
+      "norm": "Common and appreciated, but less ritualized than Japan. Small, thoughtful gifts from your home country are appropriate after a successful deal or when visiting. Avoid expensive gifts that could create obligation. Gifts are often opened immediately .",
+      "business_implication": "A small gift strengthens relationships. Present with both hands. Avoid taboo items. For Chinese New Year, red envelopes (lai see) with money are common for service staff, but be cautious with business counterparts.",
+      "specific_protocols": [
+        "Present gift with both hands",
+        "Modest, thoughtful gifts are best",
+        "Recipient may open immediately"
+      ],
+      "taboos": [
+        "Clocks (symbolize death)",
+        "Sharp objects (sever relationship)",
+        "Umbrellas (separation)",
+        "Sets of four (sounds like death)",
+        "White flowers (funeral association)"
+      ],
+      "color_and_number_symbolism": [
+        "Red: luck, prosperity—best",
+        "Gold: wealth—auspicious",
+        "White/Black: mourning—avoid for celebrations",
+        "Number 8: lucky (prosperity)",
+        "Number 4: unlucky (death)—avoid"
+      ]
+    },
+    "relationship_building": {
+      "norm": "Built through professionalism, reliability, and personal connection. Guanxi matters, but efficiency and competence are also valued. Relationships are important for long-term business. Networking through introductions helps .",
+      "business_implication": "Be reliable and professional. Show genuine interest. Accept social invitations. Stay in touch between visits. Demonstrate long-term commitment. Relationships plus performance matter.",
+      "specific_protocols": [
+        "Be reliable and professional",
+        "Show genuine interest",
+        "Accept social invitations",
+        "Stay in touch via WhatsApp or LinkedIn"
+      ],
+      "long_term_maintenance": "Regular check-ins via WhatsApp or LinkedIn, holiday greetings (Chinese New Year essential), and occasional visits maintain relationships. Efficiency does not replace relationship nurturing."
+    }
+  },
+  "generational_variation": "Younger Hong Kongers (Millennials, Gen Z) are globally connected, digitally native, and often educated abroad. They may be more informal and adopt flatter hierarchies, especially in international firms and startups. However, respect for elders and saving face remain important. Work-life balance is increasingly valued .",
+  "urban_rural_variation": "Hong Kong is a city-state with minimal urban-rural variation, though differences exist between Hong Kong Island (more international, finance), Kowloon (dense, commercial), and New Territories (more residential, local). Business culture is relatively consistent .",
+  "religion_impact_on_business": "Low to moderate. Hong Kong is multicultural—Buddhism, Taoism, Christianity, and others. Religious holidays (Chinese New Year, Ching Ming, Buddha's Birthday, Christmas) are public holidays. Workplaces are generally secular. Feng shui may influence business decisions (office layout, building selection) .",
+  "common_western_mistakes": [
+    "Assuming Hong Kong business culture is identical to mainland China",
+    "Being too indirect or vague (Hong Kong values efficiency)",
+    "Ignoring hierarchy and addressing the wrong person",
+    "Using first names too soon without invitation",
+    "Not bringing business cards or treating them casually",
+    "Giving taboo gifts (clocks, umbrellas, sets of four)",
+    "Scheduling critical meetings during Chinese New Year",
+    "Not investing in relationship-building",
+    "Assuming all Hong Kongers speak Mandarin (Cantonese is local)",
+    "Being unaware of political sensitivities"
+  ],
+  "hofstede_scores": {
+    "power_distance": 68,
+    "individualism": 25,
+    "masculinity": 57,
+    "uncertainty_avoidance": 29,
+    "long_term_orientation": 96,
+    "indulgence": 17
+  },
+  "priority_applications": [
+    "AppLaunch Pro",
+    "SalesStack AI",
+    "TrueConnect",
+    "NYN Golf",
+    "LifeStages AI"
+  ],
+  "sources": [
+    "Rivermate - Cultural Considerations in Hong Kong ",
+    "Hofstede Insights Country Comparison Tool",
+    "Cultural Atlas - Hong Kongese Culture ",
+    "Commisceo Global - Hong Kong Guide "
+  ],
+  "confidence": "high",
+  "flags": [
+    "Hong Kong is distinct from mainland China—do not apply mainland norms automatically",
+    "Efficiency and professionalism are highly valued alongside relationships",
+    "Chinese New Year is the most important holiday—business effectively stops",
+    "Political sensitivities require awareness and discretion"
+  ],
+  "last_updated": "2026-02"
+}

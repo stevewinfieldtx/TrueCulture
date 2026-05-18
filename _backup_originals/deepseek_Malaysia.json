@@ -1,0 +1,208 @@
+{
+  "tier": 3,
+  "country": "Malaysia",
+  "inherits_from_region": "Asia",
+  "inherits_from_tier1": "Eastern",
+  "tier3_overrides": [
+    {
+      "dimension": "communication_style",
+      "country_norm": "Indirect, especially when conveying negative feedback or disagreement. Direct confrontation is avoided to maintain harmony and save face. Communication styles vary by ethnic group—Malay, Chinese, and Indian—but all value politeness and indirectness. English is widely used in business .",
+      "business_implication": "Be polite and avoid public criticism. Read between the lines for disagreement. Pay attention to non-verbal cues. A 'yes' may mean 'I hear you,' not necessarily agreement. Adapt communication style to your counterpart's background.",
+      "wrong_example": "A German manager gives direct, blunt feedback to a Malay employee in a team meeting: 'This report is wrong. Fix it.' The employee feels publicly shamed and loses face. The manager's relationship with the team is damaged."
+    },
+    {
+      "dimension": "hierarchy_and_authority",
+      "country_norm": "Hierarchical across all ethnic groups. Respect for seniority, age, and position is deeply ingrained. Decisions flow from the top down. Subordinates defer to superiors and may be hesitant to voice contrary opinions. Titles are important .",
+      "business_implication": "Show respect to senior members. Use titles (Datuk, Tan Sri, Dato', Mr., Ms.) appropriately. Identify the ultimate decision-maker. Do not expect junior staff to make commitments without approval. Follow formal channels.",
+      "wrong_example": "A European consultant asks a junior Malaysian analyst for their opinion on a strategic decision in a group meeting. The analyst is uncomfortable and gives a vague answer, not wanting to overstep. The consultant interprets this as lack of knowledge."
+    },
+    {
+      "dimension": "trust_architecture",
+      "country_norm": "Deeply relationship-based. Trust is built through personal connection, shared time, and demonstrated commitment. Ethnic networks matter—Chinese Malaysian business culture emphasizes guanxi; Malay business culture emphasizes personal trust and sincerity; Indian Malaysian business culture emphasizes family and community connections .",
+      "business_implication": "Invest heavily in relationship-building before business. Find trusted intermediaries. Show genuine interest. Be patient. Trust precedes the deal. Adapt approach to your counterpart's ethnic background where appropriate.",
+      "wrong_example": "A British firm sends a detailed contract to a potential Malaysian partner with a request for a quick decision. The Malaysian partner feels the approach is impersonal and transactional. The deal stalls because the relationship foundation was never built."
+    }
+  ],
+  "digital_communication": {
+    "email_tone": {
+      "norm": "Polite and professional. Emails begin with greetings and end with formal closings. English is widely used in business. Formality is appreciated. Titles are used appropriately .",
+      "business_implication": "Use polite openings and closings. Be courteous and professional. Use titles correctly. Avoid overly casual language in first contacts. Follow the lead of your counterpart.",
+      "example": "Dear Dato' Ahmad, I hope this email finds you well. Thank you for your time during our meeting. As discussed, please find attached the proposal for your review. Best regards, Sarah Chen"
+    },
+    "preferred_channels": {
+      "norm": "Email for formal communication. WhatsApp is dominant for business—essential for quick follow-ups and relationship maintenance. WeChat may be used with Chinese Malaysian counterparts. LINE is less common .",
+      "business_implication": "After initial contact, ask to connect on WhatsApp. It is the primary channel for day-to-day business. Do not expect quick email replies; use WhatsApp for urgent matters. Be responsive.",
+      "example": "After a meeting, a WhatsApp message: 'Hi Encik Razak, thank you for the meeting today. I'll send the documents over email shortly. Selamat petang!'"
+    },
+    "response_time_expectations": {
+      "norm": "Email responses may take 1-2 days. WhatsApp responses are expected faster—within hours during work hours. During major holidays (Hari Raya, Chinese New Year, Deepavali), response times slow significantly .",
+      "business_implication": "For urgent matters, use WhatsApp after email. Be patient during major religious holidays. Plan around Hari Raya (Eid), Chinese New Year, and Deepavali—business slows significantly.",
+      "example": "A US partner emails during Hari Raya week and receives no response for several days, assuming disinterest. In reality, it is a major holiday period."
+    },
+    "formality_level": {
+      "norm": "Formal in initial contact, with use of titles (Datuk, Dato', Tan Sri, Tun, Mr., Ms., Dr.). Titles are very important, especially in Malay business culture. First names may be used after relationship develops, but titles often retained .",
+      "business_implication": "Err on the side of formality. Use titles correctly—Malay titles (Datuk, Dato') are specific honors. Ask if unsure. Follow your counterpart's lead on when to reduce formality.",
+      "example": "Addressing a Malay contact as 'Encik Razak' (Mr. Razak) initially. If they have a title like 'Dato'', use it—'Dato' Razak' shows respect."
+    },
+    "marketing_copy_style": {
+      "norm": "Warm, respectful, and culturally sensitive. Family, community, and trust are powerful themes. Malaysia's multicultural population requires sensitivity—avoid stereotypes. Halal certification is essential for Muslim-market products. English is common .",
+      "business_implication": "Use warm, inclusive language. Be culturally sensitive to Malay, Chinese, and Indian audiences. Halal certification matters for relevant products. Trust signals (partnerships, endorsements) are important.",
+      "example": "A brand ad: 'Untuk keluarga Malaysia. Dipercayai sejak 1980.' (For Malaysian families. Trusted since 1980.)"
+    },
+    "visual_preferences": {
+      "norm": "Warm, family-oriented, and culturally diverse. Imagery reflecting Malaysia's multicultural society (Malay, Chinese, Indian) is appreciated. Modesty in dress is important, especially for Malay audience. Bright colors are common .",
+      "business_implication": "Use warm, authentic imagery showing Malaysia's diverse population. Ensure modesty in visuals for Malay market. Avoid stereotypes. Represent all communities appropriately.",
+      "example": "A corporate website featuring a diverse team of Malay, Chinese, and Indian professionals in modern but modest attire."
+    },
+    "call_to_action_style": {
+      "norm": "Softer, relationship-oriented CTAs perform well. 'Hubungi kami' (Contact us), 'Ketahui lebih lanjut' (Learn more), 'Dapatkan konsultasi' (Get a consultation) are common. Aggressive 'Beli sekarang' (Buy now) is less effective for high-consideration products .",
+      "business_implication": "Avoid aggressive direct commands. Frame next steps as invitations to dialogue. Educational content and consultations work well. Build trust before asking for transaction.",
+      "example": "Button: 'Dapatkan konsultasi percuma' (Get a free consultation) rather than 'Beli sekarang' (Buy now)."
+    }
+  },
+  "offline_behavioral": {
+    "greetings_and_titles": {
+      "norm": "Varies by ethnic group. For Malays, handshake with both hands and slight bow, often touching heart afterward. For Chinese Malaysians, handshake with slight bow. For Indian Malaysians, handshake or namaste. Titles are very important, especially Malay titles. Use right hand for everything .",
+      "business_implication": "Follow your counterpart's lead. For Malays, salam (handshake with both hands, touch heart) shows respect. Use titles correctly. Always use right hand for handshake, giving/receiving. Be warm and respectful.",
+      "specific_protocols": [
+        "Follow counterpart's lead on greeting style",
+        "Use titles correctly",
+        "Always use right hand",
+        "For Malays, salam with both hands and touch heart"
+      ],
+      "taboos": [
+        "Using left hand for anything",
+        "Ignoring titles",
+        "Men offering handshake to Malay women without waiting for her lead",
+        "Rushing greetings"
+      ]
+    },
+    "business_meetings": {
+      "norm": "Relationship-focused. Meetings begin with small talk—family, health, general well-being—before business. Punctuality is appreciated but flexibility expected (rubber time). Decisions may take time and involve senior approval. Harmony is valued .",
+      "business_implication": "Arrive on time, but do not be offended if locals are slightly late. Engage in social conversation first. Be patient—decisions may not be immediate. Show respect to senior members.",
+      "specific_protocols": [
+        "Arrive on time (visitors held to standard)",
+        "Engage in social conversation first",
+        "Be patient",
+        "Show respect to senior members"
+      ],
+      "taboos": [
+        "Rushing to agenda without social preamble",
+        "Showing impatience",
+        "Confrontational behavior",
+        "Public criticism"
+      ]
+    },
+    "negotiations": {
+      "norm": "Relationship-driven and patient. Trust must be established before serious negotiation. Bargaining may be expected. Decisions involve top leadership. Saving face is important—avoid public pressure. Multicultural awareness matters .",
+      "business_implication": "Invest in relationship before negotiating. Be patient—decisions take time. Avoid high-pressure tactics. Frame proposals as mutually beneficial. Engage senior leadership. Be aware of ethnic background influences.",
+      "specific_protocols": [
+        "Build relationship first",
+        "Be patient",
+        "Avoid pressure tactics",
+        "Engage senior leadership"
+      ],
+      "taboos": [
+        "Aggressive or confrontational tactics",
+        "Pushing for quick decisions",
+        "Publicly embarrassing the other party",
+        "Losing temper"
+      ]
+    },
+    "dining_and_entertainment": {
+      "norm": "Central to relationship-building. Food is central to Malaysian culture. Halal is essential for Malay hosts—do not bring or expect alcohol/pork. For Chinese Malaysian hosts, alcohol may be present. For Indian Malaysian hosts, vegetarian options may be important. Host typically pays .",
+      "business_implication": "Accept meal invitations—they are essential for trust. Be aware of dietary restrictions based on host's background. For Malay hosts, do not ask for alcohol/pork. Compliment the food. Use right hand for eating.",
+      "specific_protocols": [
+        "Wait for host to indicate seating",
+        "Use right hand for eating",
+        "Compliment the food",
+        "Host pays; offer to pay if you invited"
+      ],
+      "taboos": [
+        "Offering alcohol to Malay hosts",
+        "Using left hand to eat or pass food",
+        "Refusing food without gracious explanation",
+        "Rushing through the meal"
+      ]
+    },
+    "gift_giving": {
+      "norm": "Common and appreciated. Small, thoughtful gifts from your home country are well-received. Gifts should be culturally appropriate—avoid alcohol for Muslims, avoid pork products. For Chinese Malaysians, avoid clocks, umbrellas. Gifts are often opened immediately .",
+      "business_implication": "A small gift strengthens relationships. Ensure gift is culturally appropriate for recipient's background. Present with right hand or both hands. Avoid expensive gifts that could create obligation.",
+      "specific_protocols": [
+        "Present gift with right hand or both hands",
+        "Ensure cultural appropriateness",
+        "Modest, thoughtful gifts are best",
+        "Recipient may open immediately"
+      ],
+      "taboos": [
+        "Alcohol or pork for Muslims",
+        "Clocks, umbrellas, sharp objects for Chinese",
+        "Leather products for Hindus (may be offensive to some)",
+        "Gifts before a critical decision (appearance issues)"
+      ],
+      "color_and_number_symbolism": [
+        "Red: auspicious for Chinese",
+        "Green: associated with Islam, positive",
+        "Yellow: royal color in Malay culture",
+        "White: mourning for some cultures—use carefully",
+        "Number 4: unlucky for Chinese",
+        "Number 8: lucky for Chinese"
+      ]
+    },
+    "relationship_building": {
+      "norm": "The foundation of business across all ethnic groups. Trust is built through personal connection, shared time, and genuine interest. Showing respect for cultural and religious practices builds trust. Relationships are long-term .",
+      "business_implication": "Show genuine interest in your counterpart. Ask about family, well-being. Be aware of and respect cultural differences. Accept social invitations. Be patient and warm. Relationships are for life.",
+      "specific_protocols": [
+        "Show genuine personal interest",
+        "Respect cultural and religious practices",
+        "Accept social invitations",
+        "Be patient and warm"
+      ],
+      "long_term_maintenance": "Regular check-ins via WhatsApp, holiday greetings (Hari Raya, Chinese New Year, Deepavali, Christmas), and occasional visits maintain relationships. Acknowledging all major festivals shows respect."
+    }
+  },
+  "generational_variation": "Younger Malaysians (Millennials, Gen Z) in urban centers (KL, Penang, Johor Bahru) are more globally connected, digitally native, and somewhat less formal. They use English fluently and may adopt flatter hierarchies in startups and multinationals. However, respect for elders, cultural sensitivity, and family orientation remain important across all ethnic groups .",
+  "urban_rural_variation": "Significant. Kuala Lumpur is the cosmopolitan capital—fast-paced, multicultural, and international. Penang has a strong Chinese Malaysian business culture and is known for entrepreneurship. Johor Bahru is influenced by proximity to Singapore. East Malaysia (Sabah, Sarawak) has distinct indigenous cultures and is more relationship-dependent. Rural areas are more traditional .",
+  "religion_impact_on_business": "High. Malaysia is multi-religious—Islam (official), Buddhism, Hinduism, Christianity. Religious holidays (Hari Raya, Chinese New Year, Deepavali, Christmas) are public holidays. Halal compliance is essential for Muslim market. Friday prayers affect Malay Muslim schedules (12-2:30 PM). Religious sensitivity is paramount .",
+  "common_western_mistakes": [
+    "Treating Malaysia as culturally homogeneous (Malay, Chinese, Indian differences matter)",
+    "Offering alcohol or pork to Malay Muslims",
+    "Ignoring titles and hierarchy",
+    "Using left hand for handshake or giving/receiving",
+    "Men offering handshake to Malay women without waiting for her lead",
+    "Scheduling critical meetings during Hari Raya, Chinese New Year, or Deepavali",
+    "Being too direct or confrontational",
+    "Rushing to business without relationship-building",
+    "Not understanding halal requirements",
+    "Assuming English fluency means cultural sameness"
+  ],
+  "hofstede_scores": {
+    "power_distance": 100,
+    "individualism": 26,
+    "masculinity": 50,
+    "uncertainty_avoidance": 36,
+    "long_term_orientation": 41,
+    "indulgence": 57
+  },
+  "priority_applications": [
+    "AppLaunch Pro",
+    "SalesStack AI",
+    "TrueConnect",
+    "NYN Golf",
+    "LifeStages AI"
+  ],
+  "sources": [
+    "Rivermate - Cultural Considerations in Malaysia ",
+    "Hofstede Insights Country Comparison Tool",
+    "Cultural Atlas - Malaysian Culture ",
+    "Commisceo Global - Malaysia Guide "
+  ],
+  "confidence": "high",
+  "flags": [
+    "Multicultural awareness is essential—Malay, Chinese, Indian business cultures have distinct norms",
+    "Religious holidays vary by ethnicity; plan around major observances",
+    "Halal compliance is essential for Malay market",
+    "Titles (Datuk, Dato', Tan Sri) are important in Malay business culture"
+  ],
+  "last_updated": "2026-02"
+}

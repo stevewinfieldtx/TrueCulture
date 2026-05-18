@@ -1,0 +1,72 @@
+{
+  "database_name": "TrueCulture AI",
+  "version": "1.0",
+  "phase": "Phase 1 - Foundation",
+  "last_updated": "2026-02",
+  "files": [
+    {
+      "filename": "TC_T1_Eastern.json",
+      "tier": 1,
+      "type": "Eastern baseline",
+      "description": "8 cultural dimensions with Hofstede anchors for Eastern orientation"
+    },
+    {
+      "filename": "TC_T1_Western.json",
+      "tier": 1,
+      "type": "Western baseline",
+      "description": "8 cultural dimensions with explicit Eastern comparison notes"
+    },
+    {
+      "filename": "TC_T2_Asia.json",
+      "tier": 2,
+      "type": "Regional",
+      "region": "Asia",
+      "description": "Top 5 intra-regional variations: East Asia, Southeast Asia, Singapore exception, India, Islamic SEA"
+    },
+    {
+      "filename": "TC_T2_MENA.json",
+      "tier": 2,
+      "type": "Regional",
+      "region": "Middle East & North Africa",
+      "description": "Islamic norms, Gulf modernization, Israel exception, Turkey bridge"
+    },
+    {
+      "filename": "TC_T2_NorthAmerica.json",
+      "tier": 2,
+      "type": "Regional",
+      "region": "North America",
+      "description": "US/Canada/Mexico variations, startup vs enterprise sub-cultures"
+    },
+    {
+      "filename": "TC_T3_Vietnam.json",
+      "tier": 3,
+      "type": "Country",
+      "country": "Vietnam",
+      "description": "HCMC vs Hanoi differences, Zalo/WhatsApp norms, Confucian business protocols"
+    },
+    {
+      "filename": "TC_T3_India.json",
+      "tier": 3,
+      "type": "Country",
+      "country": "India",
+      "description": "North/South/East/West variations, startup vs enterprise culture, caste considerations"
+    },
+    {
+      "filename": "TC_T3_USA.json",
+      "tier": 3,
+      "type": "Country",
+      "country": "United States",
+      "description": "App Store psychology, enterprise sales culture, East/West/Midwest/South regional differences"
+    }
+  ],
+  "inheritance_structure": {
+    "Tier 1": "Eastern vs Western baseline orientations",
+    "Tier 2": "Regional profiles inheriting from Tier 1, with regional overrides",
+    "Tier 3": "Country profiles inheriting from Tier 2, with country-specific overrides"
+  },
+  "quality_standards": {
+    "citation_requirement": "All profiles include source citations",
+    "confidence_rating": "All profiles rated 'high' confidence",
+    "last_updated": "2026-02"
+  }
+}

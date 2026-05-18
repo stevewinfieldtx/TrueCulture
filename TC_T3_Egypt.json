@@ -1,0 +1,215 @@
+{
+  "tier": 3,
+  "country": "Egypt",
+  "inherits_from_region": "Middle East & North Africa (MENA)",
+  "inherits_from_tier1": "Eastern",
+  "tier3_overrides": [
+    {
+      "dimension": "communication_style",
+      "country_norm": "Indirect and relationship-focused. Meaning is often conveyed through context, tone, and non-verbal cues. Direct confrontation or criticism is avoided to maintain harmony and save face. Saving face is paramount .",
+      "business_implication": "Listen for what is not said. Pay attention to tone and body language. A direct 'no' is rare; phrases like 'Inshallah' (God willing) or 'It's difficult' may mean no. Do not push for direct answers.",
+      "wrong_example": "A US manager asks an Egyptian employee directly: 'Did you complete the report?' The employee, not having finished, smiles and says 'Inshallah it will be ready soon.' The manager interprets this as 'yes, soon' and is frustrated when the report does not arrive that day."
+    },
+    {
+      "dimension": "trust_architecture",
+      "country_norm": "Deeply relationship-based. Trust is built through personal connection, shared time, and demonstrated commitment to the relationship. Personal relationships are a prerequisite for business .",
+      "business_implication": "Invest heavily in relationship-building before business. Multiple meetings, shared meals, tea/coffee, and genuine personal interest are essential. Trust precedes the deal. Do not rush.",
+      "wrong_example": "A German firm sends a detailed proposal to an Egyptian company with a request for a quick decision. The Egyptian partner feels the approach is impersonal and transactional. The deal stalls because the relationship foundation was never built."
+    },
+    {
+      "dimension": "hierarchy_and_authority",
+      "country_norm": "Strongly hierarchical. Respect for age, title, and position is deeply ingrained. Decisions flow from the top. Subordinates defer to seniors and will not speak out of turn .",
+      "business_implication": "Always identify and address the most senior person. Show respect through titles and formal language. Do not expect junior staff to make decisions or voice contrary opinions. The ultimate decision-maker may not be in the room.",
+      "wrong_example": "A Canadian consultant presents to an Egyptian team and asks the junior members for their opinions. Silence. The consultant assumes disengagement, not realizing that speaking before the senior director would be disrespectful."
+    }
+  ],
+  "digital_communication": {
+    "email_tone": {
+      "norm": "Formal and polite, with elaborate greetings and pleasantries. Emails often begin with religious or respectful openings. Direct requests may feel abrupt. Relationship context is important .",
+      "business_implication": "Open emails with polite greetings and references to relationship. Use formal language. Allow for pleasantries before getting to business. Use titles appropriately.",
+      "example": "السيد المحترم / الدكتور محمد، تحية طيبة وبعد،،، آمل أن يكون سيادتك بخير. أتقدم إليكم بطلب..."
+    },
+    "preferred_channels": {
+      "norm": "Email for formal communication, WhatsApp for quick follow-ups and relationship maintenance. WhatsApp is extremely widely used in business and is expected for informal coordination. Phone calls are common .",
+      "business_implication": "After initial contact, ask if WhatsApp is acceptable. Many Egyptian professionals expect quick responses via WhatsApp. Do not use for first contact. Be responsive on the platform if agreed.",
+      "example": "After a meeting, a WhatsApp message: 'أستاذ محمد، كان من دواعي سروري لقائك اليوم. في انتظار تواصلك.'"
+    },
+    "response_time_expectations": {
+      "norm": "Variable. Email responses may take 2-3 days. WhatsApp responses are expected faster—within hours during work hours. During Ramadan, response times slow significantly, especially in the afternoon .",
+      "business_implication": "For urgent matters, use WhatsApp after email. Be patient during Ramadan—business hours are reduced and energy levels are lower in the afternoon. Plan around major holidays.",
+      "example": "A UK partner emails on Sunday and expects a response Monday. When none arrives, they follow up via WhatsApp Tuesday morning and get an immediate reply."
+    },
+    "formality_level": {
+      "norm": "Formal, with elaborate politeness. Titles (Dr., Eng., Mr./Ms.) are used consistently. Honorifics and religious phrases ('Inshallah,' 'Alhamdulillah') are common. First names are not used without permission .",
+      "business_implication": "Err on the side of formality. Use titles and polite openings. Do not use first names until invited. Use 'Inshallah' appropriately when discussing future plans—it is expected, not necessarily religious.",
+      "example": "Addressing a contact as 'Ahmed' in a first email when they have signed 'Dr. Ahmed Hassan' would be perceived as disrespectful."
+    },
+    "marketing_copy_style": {
+      "norm": "Relationship-focused, warm, and respectful. Family, community, and trust are powerful themes. Islamic values may be referenced appropriately. Direct, aggressive sales language is off-putting .",
+      "business_implication": "Frame benefits in terms of family and community. Use warm, respectful language. Avoid hard-sell tactics. Trust signals (partnerships, endorsements, longevity) matter. Be culturally sensitive.",
+      "example": "A real estate ad: 'استثمر في مستقبل أسرتك مع مجتمعنا الآمن والمتكامل.' (Invest in your family's future with our safe, integrated community.)"
+    },
+    "visual_preferences": {
+      "norm": "Warm, family-oriented, and respectful. Imagery of families, groups, and community resonates. Modesty in dress is appreciated. Green (associated with Islam) and gold are positive colors .",
+      "business_implication": "Use imagery showing people in relationship contexts. Avoid overly individualistic or revealing visuals. Green and gold are safe, positive colors. Respect religious sensibilities.",
+      "example": "A company website featuring team photos with modest dress and images of employees together at family-friendly events."
+    },
+    "call_to_action_style": {
+      "norm": "Softer, relationship-oriented CTAs perform better than aggressive direct commands. 'اتصل بنا,' 'اطلب المزيد من المعلومات,' 'احجز استشارة' are common .",
+      "business_implication": "Avoid aggressive 'اشتر الآن' (Buy Now) for high-consideration products. Frame next steps as invitations to dialogue. Educational content and consultations work well.",
+      "example": "Button: 'احجز استشارة مجانية' (Book a free consultation) rather than 'اشتر الآن' (Buy now)."
+    }
+  },
+  "offline_behavioral": {
+    "greetings_and_titles": {
+      "norm": "Warm and elaborate. Handshakes are common, often lingering. Men may kiss on the cheek after familiarity. Between men and women, wait for woman to extend hand first. Titles are essential .",
+      "business_implication": "Greet everyone individually. Use titles. Handshake with eye contact and smile. If greeting a woman, wait for her to extend her hand. After relationship develops, more elaborate greetings (cheek kisses among same gender) may occur.",
+      "specific_protocols": [
+        "Shake hands with everyone upon arrival and departure",
+        "Use titles (Dr., Eng., Mr./Ms.)",
+        "Greet the most senior person first",
+        "Inquiries about health and family are expected"
+      ],
+      "taboos": [
+        "Rushing greetings",
+        "Using left hand for handshake",
+        "Firm, pumping handshake (gentler is normal)",
+        "Men initiating handshake with women without waiting for her lead"
+      ]
+    },
+    "business_meetings": {
+      "norm": "Relationship-focused and flexible. Meetings begin with extensive social conversation—family, health, mutual acquaintances—before business. Punctuality is appreciated but flexibility is expected. Decisions are rarely made in first meetings .",
+      "business_implication": "Arrive on time, but expect your counterpart may be late. Be prepared for 15-30 minutes of social conversation. Accept tea/coffee—declining is impolite. Do not rush to agenda. Multiple meetings are normal.",
+      "specific_protocols": [
+        "Arrive on time (visitors held to standard)",
+        "Accept refreshments offered",
+        "Engage in social conversation first",
+        "Bring business cards (English/Arabic ideal)",
+        "Follow up with thank-you"
+      ],
+      "taboos": [
+        "Rushing to agenda without social preamble",
+        "Declining tea or coffee",
+        "Showing impatience if meetings start late",
+        "Using left hand to eat or pass items"
+      ]
+    },
+    "negotiations": {
+      "norm": "Relationship-dependent, patient, and flexible. Bargaining is expected in many contexts. Decisions involve top leadership and may take time. Saving face is critical—do not put counterpart in position to lose face .",
+      "business_implication": "Invest in relationship before negotiating. Be patient—decisions take time. Avoid high-pressure tactics. Frame proposals as mutually beneficial. Leave room for negotiation. Never back anyone into a corner.",
+      "specific_protocols": [
+        "Build relationship first",
+        "Be patient and avoid rushing",
+        "Leave room for bargaining",
+        "Engage senior leadership"
+      ],
+      "taboos": [
+        "Aggressive or confrontational tactics",
+        "Pushing for quick decisions",
+        "Publicly embarrassing the other party",
+        "Making ultimatums"
+      ]
+    },
+    "dining_and_entertainment": {
+      "norm": "Central to relationship-building. Hospitality is a cultural obligation. Long, generous meals are common. Food is shared. Host typically pays. Alcohol is generally not consumed in business settings (Islamic norms). Smoking (shisha) may be part of socializing .",
+      "business_implication": "Accept meal invitations—they are essential for trust. Compliment the food and hospitality. Eat with right hand only. Do not ask for alcohol. If you do not drink, it is respected. Participate in conversation.",
+      "specific_protocols": [
+        "Wait for host to indicate seating",
+        "Use right hand for eating",
+        "Compliment the food generously",
+        "Host pays; offer to pay if you invited"
+      ],
+      "taboos": [
+        "Refusing food or drink without gracious explanation",
+        "Using left hand to eat",
+        "Asking for alcohol",
+        "Showing the soles of feet"
+      ]
+    },
+    "gift_giving": {
+      "norm": "Common and appreciated. Hospitality should be reciprocated. Gifts from your home country are well-received. Quality items (pens, books, sweets) are safe. Gifts are often opened immediately .",
+      "business_implication": "A small gift strengthens relationships. For Ramadan or religious holidays, gifts are especially appreciated. Avoid alcohol or pork products. Give and receive with right hand or both hands.",
+      "specific_protocols": [
+        "Present gift with right hand or both hands",
+        "Recipient may open immediately",
+        "Small, quality items are safe",
+        "Reciprocate hospitality when appropriate"
+      ],
+      "taboos": [
+        "Alcohol or pork products",
+        "Items with dogs (considered unclean in some interpretations)",
+        "Gifts before a critical decision (appearance issues)",
+        "Using left hand to give"
+      ],
+      "color_and_number_symbolism": [
+        "Green: associated with Islam, positive",
+        "Blue: protection from evil eye",
+        "Red: not negative, but green is safer",
+        "Number 7: lucky",
+        "Number 13: unlucky in some contexts"
+      ]
+    },
+    "relationship_building": {
+      "norm": "The foundation of all business. Trust is built through personal connection, shared time, and genuine interest. Family, health, and mutual acquaintances are key conversation topics. Relationships are long-term commitments .",
+      "business_implication": "Show genuine interest in your counterpart as a person. Ask about family, health, and well-being. Share appropriate personal details. Remember key information for future conversations. Invest time in social settings.",
+      "specific_protocols": [
+        "Inquire about family and health",
+        "Share tea/coffee and meals",
+        "Remember personal details",
+        "Stay in touch between visits"
+      ],
+      "long_term_maintenance": "Regular check-ins via WhatsApp, holiday greetings (Eid, Ramadan), and occasional personal calls maintain relationships. Visits should include social time. Relationships are for life, not transactions."
+    }
+  },
+  "generational_variation": "Younger Egyptians (Millennials, Gen Z) in urban centers (Cairo, Alexandria) are more globally connected, digitally native, and somewhat less formal. They may use English more freely and adopt flatter hierarchies, especially in tech and startups. However, respect for elders and relationship-building remains important. The youth are highly educated and entrepreneurial .",
+  "urban_rural_variation": "Significant. Cairo is the bustling capital—fast-paced, crowded, and the center of business. Alexandria is more relaxed and Mediterranean in orientation. Rural Upper Egypt is more traditional, conservative, and relationship-dependent. Business practices in tourist areas (Red Sea, Luxor) are adapted to international visitors .",
+  "religion_impact_on_business": "High. Islam shapes daily life, including business. Friday prayers, Ramadan fasting, and Islamic holidays affect schedules. Alcohol is generally not present in business settings. Religious phrases ('Inshallah,' 'Alhamdulillah') are common. Respect for Islamic norms is essential. Coptic Christian minority also observes their own holidays .",
+  "common_western_mistakes": [
+    "Rushing to business without relationship-building",
+    "Declining tea or coffee repeatedly (seen as rude)",
+    "Being too direct or pushing for a firm 'no'",
+    "Showing impatience with flexible time orientation",
+    "Ignoring hierarchy and addressing the wrong person",
+    "Scheduling during Friday prayers, Ramadan without awareness",
+    "Gifting alcohol or pork products",
+    "Using left hand for eating or giving/receiving",
+    "Assuming all MENA countries are the same",
+    "Not understanding the significance of 'Inshallah'"
+  ],
+  "hofstede_scores": {
+    "power_distance": 70,
+    "individualism": 25,
+    "masculinity": 45,
+    "uncertainty_avoidance": 80,
+    "long_term_orientation": 7,
+    "indulgence": 4
+  },
+  "commercial_applications": [
+    "digital_marketing",
+    "enterprise_sales",
+    "negotiations",
+    "partnership_outreach",
+    "customer_communications",
+    "content_marketing",
+    "app_store_optimization",
+    "executive_presentations",
+    "in_person_meetings"
+  ],
+  "sources": [
+    "Rivermate - Cultural Considerations in Egypt",
+    "Hofstede Insights Country Comparison Tool",
+    "Cultural Atlas - Egyptian Culture",
+    "Commisceo Global - Egypt Guide"
+  ],
+  "confidence": "high",
+  "flags": [
+    "Ramadan significantly impacts business hours and energy levels—plan accordingly",
+    "Friday is holy day; businesses closed or reduced hours",
+    "Regional differences (Cairo vs. Upper Egypt) are significant",
+    "Economic conditions affect business confidence and payment timelines"
+  ],
+  "last_updated": "2026-02",
+  "consolidated_from": "deepseek_Egypt.json",
+  "consolidation_date": "2026-02-21",
+  "review_status": "pending_human_review"
+}

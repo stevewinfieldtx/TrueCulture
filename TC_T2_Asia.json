@@ -1,0 +1,97 @@
+{
+  "tier": 2,
+  "region": "Asia",
+  "inherits_from_tier1": "Eastern",
+  "regional_overrides": [
+    {
+      "dimension": "communication_style",
+      "override": "While all Asian cultures are high-context, East Asia (Japan, Korea, China) operates at the extreme end of indirectness where meaning is deeply embedded in hierarchy and situation. Southeast Asia (Thailand, Indonesia, Philippines) adds warmth and personal rapport to indirect communication, making it slightly more accessible to Westerners. South Asia (India) combines indirectness with intellectual debate—argumentation is acceptable within hierarchical bounds.",
+      "business_implication": "In East Asia, expect extreme subtlety and heavy reliance on non-verbal cues. In Southeast Asia, invest heavily in personal small-talk before business. In South Asia, prepare for vigorous discussion that may feel like argument but is actually engagement."
+    },
+    {
+      "dimension": "trust_architecture",
+      "override": "Guanxi (China), Kankei (Japan), and Inyeon (Korea) are distinct relationship systems. China emphasizes reciprocal obligation networks; Japan emphasizes loyalty to organization and harmony; Korea emphasizes personal connections and seniority. Southeast Asia prioritizes personal warmth and presence over formal relationship infrastructure.",
+      "business_implication": "In China, map the guanxi network and identify gatekeepers. In Japan, demonstrate organizational commitment and long-term presence. In Korea, leverage personal introductions and respect age-based hierarchy. In Southeast Asia, prioritize face-time and consistent presence over formal credentials."
+    },
+    {
+      "dimension": "hierarchy_and_authority",
+      "override": "East Asia exhibits rigid hierarchical protocols (Japan's bowing depth, Korea's age-based speech levels, China's rank-based seating). Southeast Asia maintains hierarchy but with more warmth and flexibility—Thai kreng jai (consideration) softens hierarchical distance. South Asia (India) has strong hierarchy but allows more upward challenge than East Asia.",
+      "business_implication": "In East Asia, follow strict protocol—present to most senior first, use titles, never bypass hierarchy. In Southeast Asia, respect hierarchy but invest in personal warmth with all levels. In India, engage hierarchy but expect and respond to challenging questions from mid-level managers."
+    },
+    {
+      "dimension": "decision_making_pace",
+      "override": "East Asia has the slowest decision-making with multi-layer consensus (Japan's nemawashi/ringi, Korea's hierarchical consultation, China's stakeholder alignment). Southeast Asia is faster but still relationship-driven—Indonesia and Thailand prioritize group comfort over speed. South Asia (India) can be faster when dealing with family-owned businesses where the founder decides quickly after relationship is established.",
+      "business_implication": "In East Asia, plan 3-6 month sales cycles with multiple touchpoints. In Southeast Asia, relationship-building is front-loaded but decisions may come faster once trust exists. In India, identify the actual decision-maker (often the founder/patriarch) and build relationship directly with them."
+    },
+    {
+      "dimension": "conflict_and_disagreement",
+      "override": "Face-saving is universal but manifests differently. China emphasizes public harmony with private negotiation. Japan uses silence and 'that may be difficult' as refusal. Korea allows more emotional expression within hierarchical bounds. Thailand uses extreme indirectness and 'jai yen' (cool heart). India permits more direct debate but still avoids public criticism of seniors.",
+      "business_implication": "In China, never contradict publicly—use private channels. In Japan, learn to read silence and vague language as disagreement. In Korea, expect passionate discussion but respect seniority. In Thailand, read non-verbal cues—smiles may mask discomfort. In India, engage in debate but never embarrass senior leaders publicly."
+    }
+  ],
+  "dominant_cultures_included": [
+    "China",
+    "Japan",
+    "South Korea",
+    "India",
+    "Vietnam",
+    "Indonesia",
+    "Singapore",
+    "Thailand",
+    "Philippines",
+    "Malaysia"
+  ],
+  "significant_intra_regional_variations": [
+    {
+      "subgroup": "East Asian Confucian Cultures (China, Japan, Korea)",
+      "variation": "Most formal, process-driven, and hierarchical. Face protocols are most rigid. Silence is sophisticated communication. Engineering/technical validation is central to B2B decisions. Punctuality is strict (Japan: early is on time).",
+      "business_relevance": "Bring technical depth and documentation. Respect extreme formality. Never bypass hierarchy. Plan for extended consensus-building. Silence is not discomfort—it's processing."
+    },
+    {
+      "subgroup": "Southeast Asian Relationship Cultures (Thailand, Indonesia, Philippines, Vietnam)",
+      "variation": "More relational and warm than East Asia. Personal rapport outweighs formal credentials. Flexibility on time and process. Group harmony (kreng jai in Thailand, gotong royong in Indonesia) is central. English proficiency varies widely.",
+      "business_relevance": "Invest heavily in face-time and personal connection. Be adaptable on schedules. Build consensus across teams before senior engagement. Remote sellers rarely succeed—presence is power."
+    },
+    {
+      "subgroup": "Singapore - The Hybrid Exception",
+      "variation": "Most Western-like in Asia—direct communication, punctuality, efficiency, English fluency. Chinese-majority culture with British institutional influence and explicit multicultural norms. Legal system is British-based and contract-oriented.",
+      "business_relevance": "Can use more direct communication and faster timelines. Contracts are taken seriously. Gateway to ASEAN but not representative of ASEAN culture. Use as regional hub but adapt approach for other markets."
+    },
+    {
+      "subgroup": "South Asia - India",
+      "variation": "High internal diversity (North/South/East/West differ significantly). Hierarchy exists but intellectual debate is valued. English-proficient in business. Family-owned businesses dominate with founder decision-making. More direct than East Asia but still indirect by Western standards.",
+      "business_relevance": "Identify regional cultural differences. Expect challenging questions and debate. Map family structures in target companies. English is business language but cultural adaptation still critical. Startup ecosystem in Bangalore/Hyderabad differs from traditional Mumbai/Delhi enterprise culture."
+    },
+    {
+      "subgroup": "Islamic-Influenced Southeast Asia (Indonesia, Malaysia, parts of Thailand)",
+      "variation": "Halal business considerations, Ramadan scheduling impacts, gender dynamics vary by region. Pancasila values (Indonesia) emphasize harmony and consensus. Multicultural dynamics in Malaysia (Malay, Chinese, Indian influences).",
+      "business_relevance": "Respect Islamic norms—no alcohol in business entertainment, schedule around prayers and Ramadan, understand halal certification requirements. In Malaysia, navigate three-culture dynamics simultaneously."
+    }
+  ],
+  "business_culture_summary": "Asia is not a monolithic market. East Asia rewards precision, hierarchy, and technical depth. Southeast Asia rewards relationships, presence, and adaptability. South Asia (India) combines hierarchy with intellectual debate. Singapore is the Western-friendly exception. Face-saving is universal but manifests differently: China's public harmony, Japan's silence, Korea's emotional hierarchy, Thailand's extreme indirectness, India's debate-within-bounds. Trust is built through consistency in East Asia, warmth in Southeast Asia, and intellectual engagement in India. Decision-making is slowest in Japan (consensus), fastest in India (founder-led), with Southeast Asia in between (relationship-driven).",
+  "common_western_mistakes_in_this_region": [
+    "Treating Asia as a single market with one playbook—East Asia requires precision, Southeast Asia requires presence, India requires debate readiness",
+    "Filling silence aggressively in meetings—silence is processing in East Asia, not discomfort",
+    "Bypassing hierarchy to 'get to the decision-maker'—hierarchy is the infrastructure, not an obstacle to circumvent",
+    "Expecting direct yes/no answers—indirect refusal is the norm across the region",
+    "Underestimating relationship timeline—cold outreach has extremely low conversion without warm introductions",
+    "Public criticism or contradiction—face loss can permanently damage relationships",
+    "Singapore exception error—using Singapore as proxy for all of ASEAN",
+    "Ignoring sub-regional variation—North/South India, East/West China, Malay/Chinese/Indian Malaysia require different approaches"
+  ],
+  "sources": [
+    "Meyer, Erin. 'The Culture Map' (2014) - East Asian communication patterns",
+    "Hofstede Insights - Country scores for Asian markets",
+    "AYP Group - 'Understanding Asia's Business Culture' (2025)",
+    "Globally Cool - 'Doing Business in Asia: 2025 Etiquette Guide'",
+    "LinkedIn/Marc Rijsdijk - 'East Asia vs. Southeast Asia: Cultural Context in B2B Sales' (2025)",
+    "Wikipedia - 'Face (sociological concept)' - Mianzi, Mentsu, Chemyeon distinctions",
+    "Research on Face Perception Differences - Chinese vs. Korean vs. Japanese concepts",
+    "VM.ee - 'Business Culture and Traditions in Southeast Asia' (2025)"
+  ],
+  "confidence": "high",
+  "last_updated": "2026-02",
+  "consolidated_from": "TC_T2_Asia.json",
+  "consolidation_date": "2026-02-21",
+  "review_status": "pending_human_review"
+}

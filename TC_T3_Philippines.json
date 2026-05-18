@@ -1,0 +1,210 @@
+{
+  "tier": 3,
+  "country": "Philippines",
+  "inherits_from_region": "Asia",
+  "inherits_from_tier1": "Eastern",
+  "tier3_overrides": [
+    {
+      "dimension": "communication_style",
+      "country_norm": "Indirect and polite, especially when conveying negative feedback or disagreement. Direct confrontation is avoided to maintain harmony and save face. Communication is often warm and friendly, with emphasis on maintaining smooth interpersonal relationships. English is widely used in business .",
+      "business_implication": "Be polite and avoid direct criticism. Deliver feedback privately and gently. Read between the lines for disagreement. Smiles and 'yes' may mean 'I hear you,' not necessarily agreement. Maintain a warm, friendly tone.",
+      "wrong_example": "A German manager gives direct, blunt feedback to a Filipino employee in a team meeting: 'This report is unacceptable. You need to redo it.' The employee feels publicly shamed and loses face, and the working relationship is damaged."
+    },
+    {
+      "dimension": "hierarchy_and_authority",
+      "country_norm": "Hierarchical. Respect for seniority, age, and position is deeply ingrained. Decisions flow from the top down. Subordinates defer to superiors and may be hesitant to voice contrary opinions. Respect for authority figures is expected .",
+      "business_implication": "Show respect to senior members. Use titles (Sir, Ma'am, Mr., Ms.) consistently. Identify the ultimate decision-maker. Do not expect junior staff to make commitments without approval. Use formal channels.",
+      "wrong_example": "A US consultant asks a junior Filipino analyst for their opinion on a strategic decision in a group meeting. The analyst is uncomfortable and gives a vague answer, not wanting to overstep. The consultant interprets this as lack of knowledge."
+    },
+    {
+      "dimension": "trust_architecture",
+      "country_norm": "Deeply relationship-based. Trust is built through personal connection, shared time, and demonstrated commitment to the relationship (pakikisama—getting along with others). Family connections are important. Business is personal .",
+      "business_implication": "Invest in relationship-building before business. Show genuine interest in family and personal life. Accept social invitations. Be reliable and demonstrate long-term commitment. Trust precedes the deal.",
+      "wrong_example": "A Singaporean firm sends a detailed contract to a potential Filipino partner with a request for a quick decision. The Filipino partner feels the approach is impersonal and transactional. The deal stalls because the relationship foundation was never built."
+    }
+  ],
+  "digital_communication": {
+    "email_tone": {
+      "norm": "Polite and courteous. Emails begin with greetings and end with formal closings like 'Best regards' or 'Respectfully yours.' Professionalism is expected. English is the primary business language .",
+      "business_implication": "Use polite openings and closings. Be courteous and professional. Avoid overly casual language in first contacts. Follow the lead of your counterpart on formality.",
+      "example": "Dear Mr. Santos, I hope this email finds you well. Thank you for your time on the call yesterday. As discussed, please find attached the proposal for your review. Respectfully yours, Maria Cruz"
+    },
+    "preferred_channels": {
+      "norm": "Email for formal communication. Viber and WhatsApp are widely used for quick business follow-ups and relationship maintenance. Facebook Messenger is also common, especially for informal communication. SMS/text is still used .",
+      "business_implication": "After initial contact, ask if Viber or WhatsApp is acceptable for quick follow-ups. Be responsive on these platforms. Filipinos are highly responsive on messaging apps.",
+      "example": "After a meeting, a Viber message: 'Hi John, thank you for the meeting today. I'll send the documents over email. Have a great day!'"
+    },
+    "response_time_expectations": {
+      "norm": "Email responses may take 1-2 days. Messaging app responses are expected faster—within hours during work hours. During major holidays (Christmas, Holy Week), response times slow significantly .",
+      "business_implication": "For urgent matters, use messaging apps after email. Be patient during Holy Week and Christmas season (December). Filipinos are generally responsive but value work-life balance.",
+      "example": "A US partner emails during Holy Week and receives no response for several days, assuming disinterest. In reality, it is a major holiday period."
+    },
+    "formality_level": {
+      "norm": "Formal in initial contact, with use of titles and honorifics (Sir, Ma'am, Mr., Ms., Dr.). First names may be used after relationship develops, but 'Sir' and 'Ma'am' are often retained as signs of respect even with first names .",
+      "business_implication": "Err on the side of formality initially. Use titles. Even after moving to first names, 'Sir' and 'Ma'am' may continue to be used—this is respect, not distance. Follow your counterpart's lead.",
+      "example": "Even after years of working together, a Filipino employee may address their manager as 'Sir John'—a blend of first name and honorific showing respect."
+    },
+    "marketing_copy_style": {
+      "norm": "Warm, family-oriented, and emotionally resonant. Family, community, and trust are powerful themes. English is widely used, but Taglish (Tagalog-English mix) is common in advertising. Direct, aggressive sales language is less effective .",
+      "business_implication": "Use warm, inclusive language. Frame benefits in terms of family and community. Feature Filipino families and values. Avoid hard-sell tactics. Humor and warmth work well.",
+      "example": "A brand ad: 'Para sa pamilyang Pilipino. Quality you can trust.' (For the Filipino family. Quality you can trust.)"
+    },
+    "visual_preferences": {
+      "norm": "Warm, family-oriented, and joyful. Imagery of smiling families, groups, and celebrations resonates. Bright, vibrant colors are common. Filipinos respond to warmth and authenticity .",
+      "business_implication": "Use warm, authentic imagery showing families and groups. Bright, positive colors work well. Avoid overly individualistic or isolating visuals. Smiling faces are essential.",
+      "example": "A company website featuring team photos with warm smiles and images of employees together at family-oriented company events."
+    },
+    "call_to_action_style": {
+      "norm": "Softer, relationship-oriented CTAs perform well. 'Makipag-ugnayan sa amin' (Contact us), 'Matuto pa' (Learn more), 'Magpa-consult' (Get a consultation) are common. Aggressive 'Bumili na' (Buy now) is less effective for high-consideration products .",
+      "business_implication": "Avoid aggressive direct commands. Frame next steps as invitations to dialogue. Educational content and consultations work well. Building trust before transaction is essential.",
+      "example": "Button: 'Magpa-consultation ng libre' (Get a free consultation) rather than 'Bumili na ngayon' (Buy now)."
+    }
+  },
+  "offline_behavioral": {
+    "greetings_and_titles": {
+      "norm": "Handshake with smile and eye contact. Close friends and family may cheek-kiss (beso-beso). 'Sir' and 'Ma'am' are used extensively, even with first names. Titles are important. Respect for age is shown through polite address .",
+      "business_implication": "Greet with a handshake and warm smile. Use 'Sir' or 'Ma'am' even with first names (e.g., 'Sir John'). Show respect to older individuals. Be warm and friendly.",
+      "specific_protocols": [
+        "Handshake with smile",
+        "Use 'Sir'/'Ma'am' extensively",
+        "Show respect to elders",
+        "Be warm and friendly"
+      ],
+      "taboos": [
+        "Rushing greetings",
+        "Being cold or distant",
+        "Not using 'Sir'/'Ma'am' with superiors",
+        "Public criticism"
+      ]
+    },
+    "business_meetings": {
+      "norm": "Relationship-focused. Meetings begin with small talk—family, weekend, health—before business. Punctuality is appreciated but flexibility is expected (Filipino time). Decisions may take time and involve senior approval. Harmony is valued .",
+      "business_implication": "Arrive on time, but do not be offended if locals are slightly late. Engage in social conversation first. Be patient—decisions may not be immediate. Show respect to senior members.",
+      "specific_protocols": [
+        "Arrive on time (visitors held to standard)",
+        "Engage in social conversation first",
+        "Be patient",
+        "Show respect to senior members"
+      ],
+      "taboos": [
+        "Rushing to agenda without social preamble",
+        "Showing impatience",
+        "Confrontational behavior",
+        "Public criticism"
+      ]
+    },
+    "negotiations": {
+      "norm": "Relationship-driven and patient. Trust must be established before serious negotiation. Bargaining may be expected. Decisions involve top leadership. Saving face is important—avoid public pressure .",
+      "business_implication": "Invest in relationship before negotiating. Be patient—decisions take time. Avoid high-pressure tactics. Frame proposals as mutually beneficial. Engage senior leadership. Maintain harmony.",
+      "specific_protocols": [
+        "Build relationship first",
+        "Be patient",
+        "Avoid pressure tactics",
+        "Engage senior leadership"
+      ],
+      "taboos": [
+        "Aggressive or confrontational tactics",
+        "Pushing for quick decisions",
+        "Publicly embarrassing the other party",
+        "Losing temper"
+      ]
+    },
+    "dining_and_entertainment": {
+      "norm": "Central to relationship-building. Shared meals are essential. Host typically pays. Kamayan (eating with hands) is traditional but not in formal business settings. Food is shared. Hospitality is generous .",
+      "business_implication": "Accept meal invitations—they are essential for trust. Compliment the food. If hosting, plan to pay. Be open to trying local dishes. Do not rush. Conversation is warm and social.",
+      "specific_protocols": [
+        "Accept meal invitations",
+        "Compliment the food",
+        "Host pays",
+        "Be warm and social"
+      ],
+      "taboos": [
+        "Refusing food without gracious explanation",
+        "Rushing through the meal",
+        "Dominating conversation with business only",
+        "Leaving immediately after eating"
+      ]
+    },
+    "gift_giving": {
+      "norm": "Common and appreciated. Small, thoughtful gifts from your home country are well-received. For Christmas, gifts are common among business associates. Avoid expensive gifts that could create obligation. Gifts are opened immediately .",
+      "business_implication": "A small gift strengthens relationships. Present warmly. For Christmas, gift-giving is expected among close business contacts. Avoid items that could cause offense.",
+      "specific_protocols": [
+        "Present gift warmly",
+        "Modest, thoughtful gifts are best",
+        "Recipient will likely open immediately",
+        "Christmas gifts are common"
+      ],
+      "taboos": [
+        "Expensive gifts (creates obligation)",
+        "Items associated with bad luck (check local beliefs)",
+        "Gifts before a critical decision (appearance issues)"
+      ],
+      "color_and_number_symbolism": [
+        "No strong taboos; red is festive, white for celebrations, black for mourning",
+        "Number 13 unlucky in some Christian contexts"
+      ]
+    },
+    "relationship_building": {
+      "norm": "The foundation of business. Trust is built through personal connection, shared time, and genuine interest in family and well-being. Pakikisama (getting along) and hiya (sense of shame/saving face) guide interactions. Relationships are long-term .",
+      "business_implication": "Show genuine interest in your counterpart as a person. Ask about family, health, weekend. Share personal details. Accept social invitations. Be warm and patient. Relationships are for life.",
+      "specific_protocols": [
+        "Show genuine personal interest",
+        "Ask about family",
+        "Accept social invitations",
+        "Be warm and patient"
+      ],
+      "long_term_maintenance": "Regular check-ins via messaging apps, holiday greetings (Christmas essential), and occasional personal messages maintain relationships. Visits should include social time."
+    }
+  },
+  "generational_variation": "Younger Filipinos (Millennials, Gen Z) in urban centers are more globally connected, digitally native, and somewhat less formal. They use English fluently and may adopt flatter hierarchies in BPOs, startups, and multinationals. However, respect for elders, 'po' and 'opo' (polite particles), and family orientation remain important. Work-life balance is valued .",
+  "urban_rural_variation": "Significant. Metro Manila is fast-paced, congested, and the center of business. Cebu is a major business hub with its own regional identity—Cebuanos are proud of their language and culture. Provincial areas are more traditional, relationship-dependent, and slower-paced. Regional languages (Cebuano, Ilocano, Hiligaynon) are important outside Manila .",
+  "religion_impact_on_business": "High. The Philippines is predominantly Catholic (about 80%). Religious holidays (Holy Week, Christmas, All Saints' Day) are major observances. Many businesses close or have reduced hours. Religious imagery and values (family, compassion, humility) influence business culture. Prayer before meetings may occur .",
+  "common_western_mistakes": [
+    "Being too direct with criticism or confrontation",
+    "Not using 'Sir' or 'Ma'am' with superiors",
+    "Rushing to business without relationship-building",
+    "Ignoring hierarchy and addressing the wrong person",
+    "Scheduling critical meetings during Holy Week or Christmas season",
+    "Declining social invitations or hospitality",
+    "Not showing interest in family",
+    "Losing temper or showing frustration",
+    "Assuming all Filipinos speak Tagalog (regional languages matter)",
+    "Not understanding the importance of saving face"
+  ],
+  "hofstede_scores": {
+    "power_distance": 94,
+    "individualism": 32,
+    "masculinity": 64,
+    "uncertainty_avoidance": 44,
+    "long_term_orientation": 27,
+    "indulgence": 42
+  },
+  "commercial_applications": [
+    "digital_marketing",
+    "enterprise_sales",
+    "negotiations",
+    "partnership_outreach",
+    "customer_communications",
+    "content_marketing",
+    "app_store_optimization",
+    "executive_presentations",
+    "in_person_meetings"
+  ],
+  "sources": [
+    "Safeguard Global - Philippines Culture & Holidays Guide",
+    "Hofstede Insights Country Comparison Tool",
+    "Cultural Atlas - Filipino Culture",
+    "Commisceo Global - Philippines Guide"
+  ],
+  "confidence": "high",
+  "flags": [
+    "Holy Week (Semana Santa) and Christmas season (December) are major business slowdowns",
+    "'Sir' and 'Ma'am' are used extensively even with first names",
+    "Regional linguistic diversity—Cebuano, Ilocano, etc. matter outside Manila",
+    "Family orientation is central to business relationships"
+  ],
+  "last_updated": "2026-02",
+  "consolidated_from": "deepseek_Philippines.json",
+  "consolidation_date": "2026-02-21",
+  "review_status": "pending_human_review"
+}

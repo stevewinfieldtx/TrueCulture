@@ -1,0 +1,60 @@
+{
+  "tier": 1,
+  "label": "Eastern",
+  "dimensions": {
+    "communication_style": {
+      "norm": "High-context: Communication is implicit, indirect, and highly reliant on shared history, nonverbal cues, and the surrounding context. Meaning is often 'read between the lines' rather than explicitly stated [citation:1][citation:2].",
+      "business_implication": "Do not expect a direct 'no'. Phrases like 'that will be difficult' or 'we will study it' are often polite ways of declining. Pay close attention to tone, silence, and what is *not* said to gauge true sentiment. Written communication should be framed with appropriate context and respect for the relationship before getting to the main point.",
+      "wrong_example": "A Western procurement manager, frustrated by a lack of progress, emails their Japanese supplier: 'We need a final decision by Friday. Please confirm yes or no.' This puts the supplier in an impossible position where a direct refusal would cause both parties to lose face, likely resulting in silence or a vague acknowledgment that is mistaken for agreement."
+    },
+    "persuasion_logic": {
+      "norm": "Applications-first (inductive): The argument is built by starting with concrete details, practical applications, and specific examples before connecting them to a broader principle or theory [citation:1].",
+      "business_implication": "When pitching an idea or product, start with the 'how'—the specific benefits, case studies, and practical applications relevant to the client's context. A theoretical or abstract opening can feel disconnected and unconvincing. Frame your proposal within the context of your established relationship and shared history.",
+      "wrong_example": "A French consultant (from a more deductive culture) opens a presentation to a Thai client with a complex theoretical framework for market disruption. The Thai audience, expecting a focus on practical application and relationship context, disengages, finding the presentation impersonal and irrelevant to their immediate needs."
+    },
+    "trust_architecture": {
+      "norm": "Relationship-based: Trust is built through personal connection, shared experiences, time invested, and understanding the individual. It is affective and emotional [citation:1][citation:6].",
+      "business_implication": "Invest significant time in relationship-building *before* discussing business. This may involve multiple meetings, shared meals, and conversations about family and personal interests. Deals are made between people, not companies. A signed contract is often seen as the beginning of a relationship, not the end of a negotiation.",
+      "wrong_example": "A US business developer flies to Vietnam for a two-day trip, schedules back-to-back meetings, and opens the first meeting with a PowerPoint deck about their product's ROI. Their Vietnamese counterpart is put off by the lack of personal connection and views the visitor as transactional and untrustworthy, unwilling to move forward."
+    },
+    "hierarchy_and_authority": {
+      "norm": "Hierarchical (High Power Distance): Inequality is accepted. Subordinates defer to superiors, and the ideal boss is a benevolent decision-maker who stands apart from the team. Age and title command respect [citation:1][citation:6].",
+      "business_implication": "Always address the most senior person first in meetings and correspondence. Show proper deference. Decisions are expected to come from the top. Junior team members are unlikely to speak up or disagree openly, even if asked. Direct challenges to a leader's idea are seen as insubordinate and disrespectful.",
+      "wrong_example": "During a joint venture meeting in South Korea, a junior member of the American team directly questions the logic presented by the Korean senior director. While the American thought they were showing engagement, the Korean director lost face, and the rest of the Korean team fell silent, unwilling to participate further."
+    },
+    "identity_frame": {
+      "norm": "Collectivist: Identity is derived from group membership (family, company, nation). Group harmony, loyalty, and saving face are paramount. The goal is to fit in and fulfill one's role [citation:2][citation:6].",
+      "business_implication": "Praise should be directed at the team, not an individual, to maintain harmony. Public criticism is devastating as it causes the individual and their group to lose face. Frame your product's value in terms of group benefit (e.g., 'This will help your team achieve its goals') rather than individual advancement.",
+      "wrong_example": "In a performance review in China, a manager singles out one employee for public praise in a team meeting, inadvertently creating jealousy and disrupting team harmony. Conversely, in a separate incident, the manager criticizes another employee in front of peers, causing that employee to feel deep shame and lose motivation."
+    },
+    "time_orientation": {
+      "norm": "Polychronic and Long-Term: Time is seen as fluid and cyclical. Punctuality is a guideline, not an absolute rule. Relationships and completion of the task at hand take precedence over a rigid schedule. Planning is long-term and values perseverance [citation:2][citation:6].",
+      "business_implication": "Expect meetings to start late or run over as personal connections are made. Do not show frustration if business discussions are delayed by social time. Build significant buffers into project timelines. Decision-making is slow because it considers long-term implications and requires consensus. Impatience is a sign of disrespect and short-term thinking.",
+      "wrong_example": "A German project manager is furious when a meeting in Saudi Arabia starts 30 minutes late because the local team was engaged in lengthy personal greetings. He sees it as unprofessional and wastes no time in pushing for the agenda, offending his hosts who see his behavior as rude and relationship-blind."
+    },
+    "conflict_and_disagreement": {
+      "norm": "Avoids Confrontation: Open conflict disrupts group harmony and causes loss of face. Disagreement is handled indirectly, through mediators, silence, or subtle cues [citation:1].",
+      "business_implication": "Learn to read indirect signals of disagreement, such as a change of topic, silence, or a vague 'we will consider it.' Never put someone on the spot in a group setting by demanding their opinion on a contentious issue. Address sensitive topics privately and with extreme diplomacy.",
+      "wrong_example": "In a multinational team meeting, a Dutch manager (from a confrontational culture) openly challenges a point made by an Indonesian colleague, asking 'Why do you think that? The data clearly shows otherwise.' The Indonesian colleague, feeling publicly shamed, remains silent for the rest of the meeting and the working relationship is permanently damaged."
+    },
+    "decision_making_pace": {
+      "norm": "Slow and Consensual: Decisions are made by building consensus across the group or hierarchy (e.g., the Japanese ringi system). This is a deliberate process designed to ensure alignment and commitment [citation:1].",
+      "business_implication": "Do not pressure for a quick decision. This signals desperation and disrespect. Build extra time into your sales pipeline for internal consultation. Provide materials that can be easily shared to help your contact build consensus within their organization. A 'maybe' or 'we are still considering' is not a stall tactic; it is the process.",
+      "wrong_example": "A US salesperson, accustomed to 'always be closing,' follows up daily with their Indian client for a decision, interpreting the lack of a firm 'yes' as a stall. They are unaware the client is building consensus among several family members and business partners and perceives the daily calls as aggressive, making a positive decision less likely."
+    }
+  },
+  "hofstede_anchors": {
+    "power_distance": "High (e.g., China 80, Russia 93) - Society accepts an unequal distribution of power; hierarchy is seen as inherent [citation:6].",
+    "individualism": "Low (e.g., Japan 46, Mexico 30) - Group interests generally outweigh individual interests; identity is based on social network [citation:2][citation:6]. Note: Recent scholarship suggests this dimension may be shifting for some East Asian economies, moving closer to the midpoint [citation:3][citation:7].",
+    "uncertainty_avoidance": "Variable (e.g., Japan 92, China 30) - Ranges from high (need for rules and structure) to low (more comfort with ambiguity), but discomfort with personal uncertainty in relationships is consistently high [citation:6].",
+    "long_term_orientation": "High (e.g., China 87, Japan 88) - Culture fosters virtues oriented towards future rewards; perseverance and thrift are valued [citation:6]."
+  },
+  "sources": [
+    "Hofstede Insights Country Comparison Tool",
+    "Meyer, E. (2014). The Culture Map: Breaking Through the Invisible Boundaries of Global Business.",
+    "Hall, E.T. & Hall, M.R. (1987). Hidden Differences: Doing Business with the Japanese.",
+    "Trompenaars, F. & Hampden-Turner, C. (1998). Riding the Waves of Culture."
+  ],
+  "confidence": "high",
+  "last_updated": "2026-02"
+}

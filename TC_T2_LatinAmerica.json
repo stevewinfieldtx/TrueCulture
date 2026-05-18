@@ -1,0 +1,95 @@
+{
+  "tier": 2,
+  "region": "Latin America",
+  "inherits_from_tier1": "Western with significant Eastern influence in relationship dynamics",
+  "regional_overrides": [
+    {
+      "dimension": "communication_style",
+      "override": "Warm, expressive, and relationship-focused. Communication is often indirect on sensitive topics to maintain harmony. Direct criticism is avoided. Physical proximity, touch, and eye contact are closer and more frequent than in North America or Northern Europe. Brazil stands out as especially warm and expressive even by regional standards [citation:3].",
+      "business_implication": "Invest in face-to-face meetings. Use warm greetings (handshakes, sometimes hugs or cheek kisses depending on country and gender). Read between the lines for refusals—direct 'no' is rare. Be prepared for animated discussions that may sound like arguments but are normal engagement. Do not back away from close physical proximity."
+    },
+    {
+      "dimension": "trust_architecture",
+      "override": "Deeply relationship-based (personalismo). Trust is built through personal connection, shared time, and understanding of family and background. Who you know and who introduces you matters enormously. Trust precedes business, not the other way around [citation:3][citation:7].",
+      "business_implication": "Invest significant time in relationship-building before discussing business. Multiple meetings, shared meals, and genuine interest in family and personal life are essential. Find a trusted local contact to vouch for you. Do not expect trust to transfer from credentials alone. A signed contract is the beginning, not the end."
+    },
+    {
+      "dimension": "hierarchy_and_authority",
+      "override": "Hierarchy is respected. Titles matter (Licenciado, Doctor, Ingeniero). Decision-making authority concentrates at the top. Subordinates defer to superiors and may not speak up in meetings. However, Brazil is somewhat less formal than Spanish-speaking Latin America [citation:3].",
+      "business_implication": "Address people by their titles and surnames until invited to use first names. Identify the ultimate decision-maker and direct your attention there. Do not expect junior staff to make commitments. Be aware that the person you are negotiating with may need to refer decisions upward."
+    },
+    {
+      "dimension": "time_orientation",
+      "override": "Polychronic and flexible (hora latina). Time is viewed as fluid; relationships and the present moment take precedence over schedules. Punctuality is a guideline, not a rigid rule. Deadlines are aspirational. Brazil, Argentina, and Colombia all share this flexibility, though Chile is somewhat more punctuality-conscious [citation:3][citation:7].",
+      "business_implication": "Build significant buffers into schedules. Do not show frustration at delays or schedule changes. Meetings may start late, run long, or be interrupted. This is not disrespect; it is a different relationship to time. Rushing signals disrespect. However, foreign visitors are still expected to arrive on time."
+    },
+    {
+      "dimension": "identity_frame",
+      "override": "Collectivist with strong family orientation. Identity is derived from family, social networks, and group membership. Loyalty to family and close friends outweighs impersonal institutional loyalty. Individual achievement is recognized but within the context of group belonging [citation:7].",
+      "business_implication": "Show genuine interest in family—asking about children, spouse, and parents is relationship-building, not intrusion. Frame business benefits in terms of family and community where appropriate. Recognize that business decisions may involve family considerations beyond the immediate transaction."
+    }
+  ],
+  "dominant_cultures_included": [
+    "Brazil",
+    "Mexico",
+    "Argentina",
+    "Colombia",
+    "Chile",
+    "Peru",
+    "Venezuela",
+    "Ecuador",
+    "Bolivia",
+    "Paraguay",
+    "Uruguay",
+    "Costa Rica",
+    "Panama",
+    "Dominican Republic"
+  ],
+  "significant_intra_regional_variations": [
+    {
+      "subgroup": "Brazil",
+      "variation": "Portuguese-speaking, exceptionally warm and expressive even by Latin standards. More fluid hierarchy than Spanish-speaking neighbors. 'Jeitinho' (finding a creative way around obstacles) is a cultural concept. Business culture is relationship-driven but also entrepreneurial and adaptable. Sao Paulo is more formal and business-focused; Rio is more relaxed [citation:3].",
+      "business_relevance": "Prepare for warmth, physical contact (cheek kisses among women and between men-women), and extended socializing. Understand that rules may be flexible—'jeitinho' is not corruption but creative problem-solving. Portuguese language efforts are highly appreciated."
+    },
+    {
+      "subgroup": "Southern Cone (Argentina, Uruguay, Chile)",
+      "variation": "European influence is strong. Buenos Aires feels more European than other Latin American capitals. Chile is the most formal, punctuality-conscious, and rule-oriented in the region. Argentina is expressive, opinionated, and values intellectual conversation. Uruguay is quieter and more consensus-oriented [citation:3][citation:7].",
+      "business_relevance": "In Argentina, be prepared for passionate debate and intellectual discussion—this is engagement, not conflict. In Chile, be more formal, punctual, and prepared with documentation. In Uruguay, expect a more measured, consensus-building approach."
+    },
+    {
+      "subgroup": "Andean Region (Colombia, Peru, Ecuador, Bolivia)",
+      "variation": "Colombia combines innovation with cultural warmth; business culture is relationship-driven but increasingly modern. Peru is entrepreneurial and adaptable, with strong regional differences between Lima and the highlands. Ecuador and Bolivia are more traditional and hierarchical, with significant indigenous cultural influences [citation:3].",
+      "business_relevance": "In Colombia, expect warmth combined with professionalism. In Peru, be aware of Lima's dominance in business and the cultural gap with other regions. In Ecuador and Bolivia, show respect for indigenous traditions and slower decision-making pace."
+    },
+    {
+      "subgroup": "Mexico and Central America",
+      "variation": "Mexico values personal connections, trust, and respect in negotiations. Hierarchy is strong, and family businesses dominate. Central American countries are smaller markets, often more traditional and relationship-dependent, with varying degrees of formality [citation:3].",
+      "business_relevance": "In Mexico, invest heavily in relationship-building. Use titles (Licenciado, Ingeniero). Be patient with decision-making. In Central America, personal connections are everything—find the right local partner."
+    }
+  ],
+  "business_culture_summary": "Latin American business culture is relationship-first, warm, and expressive. Success depends on building personal trust (personalismo), showing respect for hierarchy, and investing time in social connection. Communication is indirect on sensitive topics, and time is flexible. The region shares these core traits, but significant variations exist: Brazil is exceptionally warm and Portuguese-speaking; the Southern Cone has stronger European influence; the Andean region blends tradition with entrepreneurship; Mexico and Central America emphasize hierarchy and family. Patience, genuine personal interest, and respect for local norms are essential.",
+  "common_western_mistakes_in_this_region": [
+    "Rushing to business without relationship-building",
+    "Being too direct in communication, especially with criticism or refusals",
+    "Showing impatience with flexible time orientation",
+    "Ignoring hierarchy and addressing the wrong person",
+    "Not using titles appropriately",
+    "Assuming all Latin American countries are the same (Brazil vs. Spanish-speaking, Southern Cone vs. Andean)",
+    "Declining social invitations (meals, gatherings)—seen as rejection",
+    "Not learning basic Portuguese for Brazil or Spanish for the rest",
+    "Backing away from warm physical greetings",
+    "Treating 'jeitinho' in Brazil or similar flexibility elsewhere as corruption"
+  ],
+  "sources": [
+    "Hofstede Insights Country Comparison Tool",
+    "ConectNext - Navigating Business Culture in Latin America [citation:3]",
+    "Park University - GB 501: Business Strategies for Latin America [citation:7]",
+    "Meyer, E. (2014). The Culture Map: Breaking Through the Invisible Boundaries of Global Business.",
+    "Lewis, R.D. (2006). When Cultures Collide: Leading Across Cultures."
+  ],
+  "confidence": "high",
+  "last_updated": "2026-02",
+  "consolidated_from": "deepseek_LATAM.json",
+  "consolidation_date": "2026-02-21",
+  "review_status": "pending_human_review"
+}

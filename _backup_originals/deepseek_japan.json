@@ -1,0 +1,214 @@
+{
+  "tier": 3,
+  "country": "Japan",
+  "inherits_from_region": "Asia",
+  "inherits_from_tier1": "Eastern",
+  "tier3_overrides": [
+    {
+      "dimension": "communication_style",
+      "country_norm": "Extremely high-context and indirect. Meaning is often conveyed through implication, silence, and non-verbal cues. Direct 'no' is almost never used; phrases like 'it's difficult' or 'we will consider' signal refusal. Silence is a form of communication, not discomfort. Saving face (mentsu) is paramount .",
+      "business_implication": "Listen for what is not said. Pay attention to pauses, tone, and body language. Do not push for a direct answer. When silence occurs, wait—do not fill it. Direct refusals are avoided to preserve harmony. Decode indirect signals carefully.",
+      "wrong_example": "A US manager asks a Japanese team member directly in a meeting: 'Do you disagree with this proposal?' The team member hesitates, looks down, and says 'It might be difficult.' The manager interprets this as a minor concern and proceeds, not realizing it was a firm but polite refusal."
+    },
+    {
+      "dimension": "hierarchy_and_authority",
+      "country_norm": "Strongly hierarchical. Age, seniority, and position command deep respect. Decision-making follows nemawashi (consensus-building) where ideas are circulated informally before formal meetings (ringi system). Subordinates defer to seniors and rarely speak out of turn .",
+      "business_implication": "Always show respect to the most senior person. Address by title + last name (Sato-san). Understand that decisions take time due to consensus-building. The person you are negotiating with may need to seek approval from many levels. Do not pressure.",
+      "wrong_example": "A French manager presents a proposal to a Japanese team and asks for immediate feedback. The Japanese team members look to the most senior person, who says 'We will consider.' The manager pushes for a decision, not understanding that consensus must be built over time."
+    },
+    {
+      "dimension": "trust_architecture",
+      "country_norm": "Deeply relationship-based and built over time. Trust is earned through reliability, consistency, and demonstrated commitment to the relationship. A signed contract is a starting point, not the final word—the relationship governs behavior .",
+      "business_implication": "Invest heavily in long-term relationship-building. Be patient—trust takes years, not meetings. Demonstrate reliability through consistent follow-through. Do not assume a contract protects you if the relationship sours. Nurture the relationship continuously.",
+      "wrong_example": "A German firm signs a detailed contract with a Japanese partner and assumes the deal is done. When market conditions change, the Japanese partner expects to renegotiate based on the relationship, but the German insists on the contract terms. The relationship deteriorates."
+    }
+  ],
+  "digital_communication": {
+    "email_tone": {
+      "norm": "Formal, polite, and structured. Emails begin with seasonal greetings and reference to the relationship. Direct requests may feel abrupt. Politeness levels are high. Titles and honorifics are used consistently .",
+      "business_implication": "Use formal openings with seasonal greetings (e.g., 'The cherry blossoms are beautiful this season'). Be polite and indirect. Allow for pleasantries. Use -san honorific after name. Follow the lead of your counterpart.",
+      "example": "件名：先日の打ち合わせの件。佐藤様、いつもお世話になっております。先日はお忙しい中お時間をいただき、誠にありがとうございました。..."
+    },
+    "preferred_channels": {
+      "norm": "Email for formal communication. Telephone for urgent matters. LINE is dominant for personal and increasingly business communication, especially among younger generations. Face-to-face meetings are highly valued .",
+      "business_implication": "Use email for formal communication. For relationship maintenance, LINE may be used after trust is built. Face-to-face meetings are critical for building trust. Do not rely solely on digital channels.",
+      "example": "After several meetings, a Japanese contact may suggest connecting on LINE for easier communication. This is a sign of trust developing."
+    },
+    "response_time_expectations": {
+      "norm": "Within 24-48 hours for email is typical, though internal consultation may delay responses. During Golden Week (late April-early May), Obon (mid-August), and New Year, response times slow significantly .",
+      "business_implication": "Be patient—responses may take time due to consensus-building. Acknowledgment of receipt is appreciated. Plan around major holiday periods. Do not interpret delays as disinterest.",
+      "example": "A US partner emails in late April and receives no response for a week, assuming disinterest. In reality, it is Golden Week and the office is closed."
+    },
+    "formality_level": {
+      "norm": "Highly formal. Use of honorifics (-san, -sama) and titles is essential. First names are almost never used in business without long relationship and explicit invitation. Politeness is paramount .",
+      "business_implication": "Address people by last name + -san (Tanaka-san). Use formal language. Do not use first names. Err on the side of over-politeness. Follow your counterpart's lead on any reduction in formality.",
+      "example": "Addressing a contact as 'Yuki' when they have been introduced as 'Tanaka-san' would be perceived as deeply disrespectful."
+    },
+    "marketing_copy_style": {
+      "norm": "Subtle, trustworthy, and relationship-focused. Emotional resonance, quality, and reliability are key. Direct, aggressive sales language is off-putting. Trust signals (company heritage, awards, endorsements) are essential. Politeness and humility in tone .",
+      "business_implication": "Use warm, trustworthy language. Emphasize quality, tradition, and reliability. Avoid hype. Build trust before asking for action. Customer reviews and endorsements from respected figures matter.",
+      "example": "A car advertisement: '品質と信頼のトヨタ。あなたの家族のために。' (Toyota of quality and trust. For your family.)"
+    },
+    "visual_preferences": {
+      "norm": "Clean, elegant, and harmonious. Minimalist design is often appreciated. High-quality imagery. Attention to detail is paramount. Seasonal themes are common. Avoid loud or chaotic visuals .",
+      "business_implication": "Use clean, high-quality design. Attention to detail matters—amateurish design undermines credibility. Seasonal references (cherry blossoms, autumn leaves) can be effective if authentic.",
+      "example": "A corporate website featuring clean design, high-quality product photography, and subtle seasonal imagery in the background."
+    },
+    "call_to_action_style": {
+      "norm": "Subtle and indirect. 'お問い合わせ' (Contact us), '詳細を見る' (See details), '資料請求' (Request materials) are common. Aggressive '今すぐ買う' (Buy now) is less effective for high-consideration products .",
+      "business_implication": "Avoid aggressive direct commands. Frame next steps as invitations. Build trust before asking for the transaction. Educational content and consultations work well.",
+      "example": "Button: '無料カタログを請求する' (Request free catalog) rather than '今すぐ購入' (Buy now)."
+    }
+  },
+  "offline_behavioral": {
+    "greetings_and_titles": {
+      "norm": "Bowing (ojigi) is the traditional greeting—depth and duration indicate status and respect. Handshakes are common with foreigners, often combined with a slight bow. Use last name + -san. Business card (meishi) exchange is a formal ritual .",
+      "business_implication": "Learn to bow appropriately. When shaking hands, a slight bow shows respect. Use last name + -san. Treat meishi exchange with utmost seriousness—present and receive with both hands, study the card, and place it respectfully on the table.",
+      "specific_protocols": [
+        "Bow slightly when greeting",
+        "Use last name + -san",
+        "Exchange meishi with both hands, study it, place respectfully",
+        "Handshake acceptable with foreigners, but combine with slight bow"
+      ],
+      "taboos": [
+        "Not bowing or being casual",
+        "Putting meishi in pocket without looking",
+        "Writing on someone's business card",
+        "Using first names",
+        "Prolonged eye contact (can be seen as aggressive)"
+      ]
+    },
+    "business_meetings": {
+      "norm": "Highly structured and formal. Punctuality is mandatory—early is on time, on time is late. Seating arrangements reflect hierarchy (furthest from door is most senior). Meetings begin with small talk and tea. Silence is common—do not fill it .",
+      "business_implication": "Arrive early. Wait to be seated—the most senior person will be seated furthest from the door. Allow for tea and social preamble. Do not rush. When silence occurs, wait patiently. Decisions are rarely made in first meetings.",
+      "specific_protocols": [
+        "Arrive early",
+        "Wait to be seated",
+        "Accept tea",
+        "Do not fill silence",
+        "Address most senior person"
+      ],
+      "taboos": [
+        "Being late",
+        "Sitting without being directed",
+        "Rushing to agenda",
+        "Filling silence nervously",
+        "Confrontational or loud behavior"
+      ]
+    },
+    "negotiations": {
+      "norm": "Slow, patient, and consensus-driven. Nemawashi (behind-the-scenes consensus-building) means decisions are made before formal meetings. Direct pressure is counterproductive. Saving face for all parties is essential. Concessions are made carefully .",
+      "business_implication": "Be patient—negotiations take multiple meetings. Decisions are made by consensus, not individuals. Do not push. Read indirect signals. Maintain harmony at all times. Engage the right people through proper channels.",
+      "specific_protocols": [
+        "Be patient—multiple meetings expected",
+        "Build consensus, don't pressure individuals",
+        "Maintain harmony at all times",
+        "Engage through proper hierarchical channels"
+      ],
+      "taboos": [
+        "Losing temper or showing frustration",
+        "Pushing for quick decisions",
+        "Publicly embarrassing the other party",
+        "Making ultimatums"
+      ]
+    },
+    "dining_and_entertainment": {
+      "norm": "Central to relationship-building. Business dinners (enkai) are common and important. Host typically pays. Drinking (nomikai) is part of bonding—it's okay to drink, but don't embarrass yourself. 'Kanpai' before drinking. Slurping noodles is acceptable—it shows enjoyment .",
+      "business_implication": "Accept dinner invitations—they are essential for trust. If you don't drink, have a polite explanation. Participate in toasts. Do not pour your own drink—pour for others and they will pour for you. Slurping is fine.",
+      "specific_protocols": [
+        "Wait for 'kanpai' before drinking",
+        "Pour drinks for others, not yourself",
+        "Slurp noodles to show enjoyment",
+        "Host pays; offer to pay but expect host to insist"
+      ],
+      "taboos": [
+        "Pouring your own drink",
+        "Getting intoxicated",
+        "Refusing food without gracious explanation",
+        "Sticking chopsticks upright in rice (funeral association)",
+        "Passing food chopstick-to-chopstick (funeral association)"
+      ]
+    },
+    "gift_giving": {
+      "norm": "Essential and highly ritualized. Gifts are expected at first meeting, mid-year (ochūgen), and year-end (oseibo). Presentation is as important as the gift—beautiful wrapping is essential. Gifts are often refused once or twice before accepting, out of politeness .",
+      "business_implication": "Always bring a gift to first meeting—quality item from your home country. Wrap beautifully (or have it wrapped). Present with both hands and a slight bow. Recipient may initially refuse; insist politely. Do not expect gift to be opened immediately.",
+      "specific_protocols": [
+        "Bring gift to first meeting",
+        "Beautiful wrapping essential",
+        "Present with both hands and bow",
+        "Insist politely if initially refused",
+        "Gift will likely be opened later, not immediately"
+      ],
+      "taboos": [
+        "White flowers (funeral association)",
+        "Sets of four (sounds like death)",
+        "Clocks (symbolize running out of time)",
+        "Sharp objects (sever relationship)",
+        "Lilies, camellias, lotus (funeral associations)"
+      ],
+      "color_and_number_symbolism": [
+        "Red:喜庆 (festive), but not as strongly as China",
+        "White: mourning (avoid for celebrations)",
+        "Black: formal, acceptable",
+        "Gold/silver: celebratory",
+        "Number 4: death—avoid sets of four",
+        "Number 9: suffering—avoid in some contexts"
+      ]
+    },
+    "relationship_building": {
+      "norm": "Built over years through consistent, reliable behavior and shared experiences. Trust is deep but slow to develop. After-hours socializing (nomikai, golf, karaoke) is where real bonds form. Relationships are for life .",
+      "business_implication": "Be patient—trust takes time. Participate in after-hours socializing—it is where relationships deepen. Show consistent reliability. Remember personal details. Long-term commitment to the relationship is expected.",
+      "specific_protocols": [
+        "Attend after-hours social events",
+        "Be consistent and reliable",
+        "Show genuine interest",
+        "Stay in touch between visits"
+      ],
+      "long_term_maintenance": "Regular check-ins via email or LINE, seasonal greetings (New Year postcards—nengajō are essential), and occasional visits maintain relationships. Relationships require ongoing nurturing."
+    }
+  },
+  "generational_variation": "Younger Japanese (Millennials, Gen Z) are somewhat less formal, more globally connected, and more comfortable with digital communication. Startups in Tokyo may have flatter hierarchies. However, core values of respect, harmony, and indirect communication remain strong. Work-life balance is increasingly valued, and younger workers may be less willing to participate in extensive after-hours drinking .",
+  "urban_rural_variation": "Significant. Tokyo is fast-paced, international, and business-focused. Osaka is more direct and mercantile—'Osaka business culture' is known for being more pragmatic and less formal. Kyoto is more traditional and reserved. Rural areas are more traditional, hierarchical, and relationship-dependent .",
+  "religion_impact_on_business": "Moderate. Shinto and Buddhism influence values and holidays. Shinto shrines and Buddhist temples are common. New Year (Shōgatsu) is the most important holiday. Obon (ancestor-honoring) affects summer schedules. However, business is largely secular in practice, though religiously influenced values (harmony, respect) permeate .",
+  "common_western_mistakes": [
+    "Being too direct or confrontational",
+    "Using first names or ignoring honorifics",
+    "Rushing decisions without allowing consensus time",
+    "Filling silence in meetings",
+    "Not bowing or treating meishi casually",
+    "Pouring your own drink at nomikai",
+    "Refusing after-hours social invitations",
+    "Assuming a signed contract is the final word",
+    "Not bringing a gift to first meeting",
+    "Making someone lose face through public criticism"
+  ],
+  "hofstede_scores": {
+    "power_distance": 54,
+    "individualism": 46,
+    "masculinity": 95,
+    "uncertainty_avoidance": 92,
+    "long_term_orientation": 88,
+    "indulgence": 42
+  },
+  "priority_applications": [
+    "AppLaunch Pro",
+    "SalesStack AI",
+    "TrueConnect",
+    "NYN Golf",
+    "LifeStages AI"
+  ],
+  "sources": [
+    "The Japan News - Japan's Hierarchical Culture Can Embrace Open Talks ",
+    "University of Adelaide - Guest Lecture in Japanese Business Etiquette ",
+    "Hofstede Insights Country Comparison Tool",
+    "Cultural Atlas - Japanese Culture "
+  ],
+  "confidence": "high",
+  "flags": [
+    "Golden Week (late April-early May), Obon (mid-August), and New Year are major holidays—business effectively stops",
+    "Nemawashi (consensus-building) means decisions happen before formal meetings",
+    "Meishi exchange is a ritual—treat with utmost seriousness",
+    "After-hours socializing (nomikai) is where relationships deepen"
+  ],
+  "last_updated": "2026-02"
+}

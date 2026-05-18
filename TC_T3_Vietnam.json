@@ -1,0 +1,194 @@
+{
+  "tier": 3,
+  "country": "Vietnam",
+  "inherits_from_region": "Asia",
+  "inherits_from_tier1": "Eastern",
+  "tier3_overrides": [
+    {
+      "dimension": "communication_style",
+      "country_norm": "High-context and indirect like broader Asian pattern, but Vietnamese communication adds layers of humility (khiêm tốn) and self-deprecation. 'Xin phép' (asking permission) framing is essential—opinions are offered tentatively. Silence is respectful, not awkward. Disagreement is expressed through silence, changing subject, or 'tôi sẽ xem xét' (I will consider it).",
+      "business_implication": "Frame all suggestions with deference language: 'Nếu được phép, tôi xin góp ý...' (If permitted, may I offer a suggestion). Never interpret silence as agreement. Read non-verbal cues carefully. Avoid direct 'no'—learn to recognize indirect refusal signals.",
+      "wrong_example": "An American sales director tells a Vietnamese prospect 'Your current solution is inefficient and costing you money.' The Vietnamese team smiles politely and says 'we will consider your proposal.' The American interprets this as interest and continues aggressive follow-up. In reality, the direct criticism caused loss of face and the vague response was polite refusal. The prospect stops responding entirely rather than deliver explicit rejection."
+    },
+    {
+      "dimension": "hierarchy_and_authority",
+      "country_norm": "Confucian hierarchy is extremely strong. Age creates seniority—even one year matters. Titles are essential (Ông, Bà, Anh, Chị, Em based on age/gender, not just position). Decisions flow from top with limited delegation. However, behind-the-scenes consensus-building happens before formal meetings.",
+      "business_implication": "Always address most senior person first. Use proper honorifics (never first names without titles). Expect decisions to require senior approval—build time for escalation. Identify the actual decision-maker who may not attend meetings. Show visible deference to elders.",
+      "wrong_example": "A German project manager in a meeting with a Vietnamese construction firm directs technical questions to junior engineers to 'empower the team.' The junior engineers, deeply uncomfortable being put on the spot in front of their superiors, give vague non-answers. The senior Vietnamese director interprets the German's approach as either ignorance of hierarchy or deliberate disrespect. The partnership stalls."
+    },
+    {
+      "dimension": "regional_variation",
+      "country_norm": "Hanoi (North): More formal, traditional, stronger government influence, conservative pace, longer relationship-building, more hierarchical, Chinese-influenced. Ho Chi Minh City (South): Faster-paced, more entrepreneurial, slightly less formal (still hierarchical), more internationally influenced, Western influence from American war era, more direct communication than North.",
+      "business_implication": "In Hanoi: Expect longer courtship, more formal protocol, stronger government relationship requirements, traditional Confucian business culture. In HCMC: Faster decision-making possible, more startup/tech ecosystem, slightly more direct communication acceptable, more international business norms. Both require relationship-first approach but HCMC moves faster.",
+      "wrong_example": "A Singaporean company uses the same timeline and approach for Hanoi and HCMC prospects. The Hanoi prospect is offended by the rushed timeline and lack of formal relationship investment. The HCMC prospect finds the excessive formality old-fashioned. The company fails in both markets by not adapting to regional differences within Vietnam."
+    }
+  ],
+  "digital_communication": {
+    "email_tone": {
+      "norm": "Formal, respectful, with proper titles and honorifics. Opening with 'Kính gửi' (Respectfully sending to) and closing with 'Trân trọng' (Respectfully). Self-deprecating language common. Indirect phrasing for requests or disagreement.",
+      "business_implication": "Never use casual email tone. Always use titles (Ông, Bà, Anh, Chị) + family name. Frame requests as asking permission. Expect slower email response times than Western norms—patience signals respect.",
+      "example": "Proper: 'Kính gửi Ông Nguyen, Nếu được phép, tôi xin gửi đến Ông thông tin về...' (Respectfully to Mr. Nguyen, If permitted, I respectfully send you information about...)"
+    },
+    "preferred_channels": {
+      "norm": "Zalo is dominant business messaging platform (74% market penetration). Facebook Messenger used for lighter business communication. Email for formal documentation. WhatsApp less common. Phone calls for urgent matters only.",
+      "business_implication": "Establish Zalo presence for business communication. Zalo Official Account for company presence. Respond to Zalo messages promptly—seen as more urgent than email. Video calls acceptable but relationship should be established first.",
+      "example": "After initial meeting, exchange Zalo contacts for ongoing communication. Use Zalo for quick check-ins, relationship maintenance, and informal updates. Reserve email for formal proposals and documentation."
+    },
+    "response_time_expectations": {
+      "norm": "Zalo: Same day expected. Email: 24-48 hours acceptable. Decisions: Days to weeks depending on hierarchy. Relationship-building phase: Extended timeline normal, rushing is disrespectful.",
+      "business_implication": "Set patient follow-up cadence. Weekly follow-up maximum after initial contact. Monthly check-ins during evaluation phase. Pushing for faster decisions backfires. Silence usually means internal consultation, not disinterest.",
+      "example": "After sending proposal, wait one week before gentle Zalo follow-up: 'Kính chào Anh, Tôi xin phép hỏi Anh đã có thờigian xem qua đề xuất chưa ạ?' (Respectful greeting, May I ask if you've had time to review the proposal?)"
+    },
+    "formality_level": {
+      "norm": "High formality in all business communication. Titles essential. Never use first names without honorifics. Self-deprecating language shows humility. Age-based honorifics (Anh older male, Chị older female, Em younger) used even in business.",
+      "business_implication": "Learn proper Vietnamese honorifics system. When in doubt, use formal titles (Ông/Bà + family name). Avoid casual language even after relationship established. Formality signals respect, not distance.",
+      "example": "Address 45-year-old male director as 'Ông Nguyen' or 'Anh Nguyen' if you're younger. Never 'Nguyen' alone or 'Mr. Nguyen' in English (acceptable but less preferred)."
+    },
+    "marketing_copy_style": {
+      "norm": "Relationship and trust-focused over aggressive selling. Emphasis on company reputation, longevity, and reliability. Family-oriented messaging resonates. Humility in claims—overpromising damages credibility. Visual storytelling important.",
+      "business_implication": "Lead with company history and reputation, not product features. Use testimonials and case studies extensively. Avoid hyperbolic claims. Show how product benefits family or collective success. Visual content should reflect Vietnamese family values.",
+      "example": "Effective: 'Với 15 năm kinh nghiệm phục vụ hơn 500 doanh nghiệp Việt Nam...' (With 15 years experience serving over 500 Vietnamese businesses...) Ineffective: 'Sản phẩm tốt nhất thị trường!' (Best product on market!)"
+    },
+    "visual_preferences": {
+      "norm": "Bright, vibrant colors (red, gold lucky). Family imagery essential. Group harmony visuals over individual achievement. Respect for elders shown in imagery. Clean, professional design with cultural elements.",
+      "business_implication": "Use red and gold in branding. Show multi-generational families in marketing. Avoid imagery that emphasizes individual over group. Include traditional Vietnamese design elements respectfully.",
+      "example": "App Store screenshots showing family using app together, with elder family members included, in bright welcoming colors with subtle Vietnamese design motifs."
+    },
+    "call_to_action_style": {
+      "norm": "Soft CTAs that don't pressure. 'Tìm hiểu thêm' (Learn more) preferred over 'Mua ngay' (Buy now). Relationship-building CTAs perform better than transactional. Trial/demo offers work well.",
+      "business_implication": "Avoid aggressive urgency tactics. Use exploratory CTAs. Offer free trials or consultations as relationship entry point. 'Đăng ký tư vấn miễn phí' (Register for free consultation) outperforms 'Mua ngay với giá ưu đãi' (Buy now with discount).",
+      "example": "Effective CTA: 'Đăng ký để được tư vấn miễn phí từ chuyên gia' (Register for free consultation from our experts)"
+    }
+  },
+  "offline_behavioral": {
+    "greetings_and_titles": {
+      "norm": "Handshake with slight bow for business. Both hands for business card exchange. Look at card respectfully before putting away. Use honorifics based on age/gender (Ông, Bà, Anh, Chị, Em).",
+      "business_implication": "Always exchange business cards with both hands. Study card briefly before pocketing. Use proper honorifics consistently. Slight bow with handshake shows respect.",
+      "specific_protocols": [
+        "Handshake with slight bow",
+        "Business cards with both hands",
+        "Look at card before putting away",
+        "Use age-based honorifics (Anh/Chị/Em)",
+        "Greet most senior first"
+      ],
+      "taboos": [
+        "Writing on business card",
+        "Putting card in back pocket",
+        "Using first name without honorific",
+        "Firm Western-style handshake without bow",
+        "Greeting junior before senior"
+      ]
+    },
+    "business_meetings": {
+      "norm": "Structured format: introductions, pleasantries, presentation, discussion. Decisions rarely made in meeting—internal consultation follows. Punctuality appreciated but traffic allowances expected. Reconfirm day before and hours before.",
+      "business_implication": "Build in time for relationship conversation before agenda. Don't expect decisions in first meeting. Send follow-up summary email. Allow 30 minutes extra for traffic in HCMC/Hanoi.",
+      "specific_protocols": [
+        "Reconfirm meeting day before",
+        "Allow extra time for traffic",
+        "Start with relationship conversation",
+        "Present structured information",
+        "Send follow-up summary"
+      ],
+      "taboos": [
+        "Rushing to agenda immediately",
+        "Expecting decisions in meeting",
+        "Direct criticism of ideas",
+        "Interrupting senior speakers",
+        "Showing impatience"
+      ]
+    },
+    "negotiations": {
+      "norm": "Relationship-building precedes negotiation. Indirect disagreement—silence, changing subject, vague language signals 'no.' Patience essential—rushing signals desperation. Consensus-building behind scenes before formal negotiation.",
+      "business_implication": "Invest heavily in pre-negotiation relationship. Read indirect signals. Build consensus privately before formal sessions. Avoid aggressive tactics. Expect multiple rounds over extended timeline.",
+      "specific_protocols": [
+        "Relationship investment first",
+        "Read indirect refusal signals",
+        "Private consensus-building",
+        "Multiple negotiation rounds",
+        "Patience with timeline"
+      ],
+      "taboos": [
+        "Aggressive pressure tactics",
+        "Direct 'no' to proposals",
+        "Rushing timeline",
+        "Public criticism",
+        "Win-lose framing"
+      ]
+    },
+    "dining_and_entertainment": {
+      "norm": "Business dinners are relationship-building essential. Host orders multiple shared dishes. Toasting with beer common ('Một, hai, ba... dzô!'). Try all dishes offered. Conversation focuses on personal/family topics, not business.",
+      "business_implication": "Accept dinner invitations—declining damages relationship. Participate in toasts. Try all dishes even if small portion. Ask about family, hometown, travel—avoid politics. Business discussed only if host raises it.",
+      "specific_protocols": [
+        "Accept dinner invitations",
+        "Participate in toasts",
+        "Try all dishes offered",
+        "Ask about family/personal topics",
+        "Wait for host to raise business"
+      ],
+      "taboos": [
+        "Declining multiple invitations",
+        "Refusing to toast",
+        "Not trying dishes",
+        "Discussing business unprompted",
+        "Political discussions"
+      ]
+    },
+    "gift_giving": {
+      "norm": "Gifts from your home country valued (chocolates, wine, branded items). Avoid sharp objects, clocks (death symbolism), handkerchiefs. Present with both hands. Gifts not opened in front of giver.",
+      "business_implication": "Bring quality gifts from home country. Wrap nicely. Present with both hands and humble language. Don't expect immediate opening. Reciprocate gifts received.",
+      "specific_protocols": [
+        "Gifts from your country",
+        "Nice wrapping",
+        "Present with both hands",
+        "Humble presentation language",
+        "Reciprocate received gifts"
+      ],
+      "taboos": [
+        "Clocks (death symbolism)",
+        "Sharp objects",
+        "Handkerchiefs",
+        "Expecting immediate opening",
+        "Overly expensive gifts (obligation created)"
+      ],
+      "color_and_number_symbolism": [
+        "Red and gold are lucky",
+        "White associated with funerals",
+        "Avoid black in some contexts",
+        "Even numbers preferred",
+        "Avoid number 4 (tứ sounds like tử/death in Chinese influence)"
+      ]
+    },
+    "relationship_building": {
+      "norm": "Quan hệ (relationships/networks) are business infrastructure. Personal connection prerequisite for commercial discussion. Family topics appropriate. Long-term maintenance through regular check-ins, festival greetings.",
+      "business_implication": "Invest in personal relationship before business. Ask about family appropriately. Maintain relationship through Zalo check-ins, Tet greetings. Personal loyalty translates to business loyalty.",
+      "specific_protocols": [
+        "Personal conversation before business",
+        "Ask about family appropriately",
+        "Zalo maintenance messages",
+        "Tet (Lunar New Year) greetings essential",
+        "Demonstrate long-term commitment"
+      ],
+      "long_term_maintenance": "Relationship requires ongoing maintenance. Regular Zalo messages asking about family. Tet greetings mandatory. Occasional coffee meetings. Demonstrating continued interest beyond transaction."
+    }
+  },
+  "generational_variation": "Younger professionals (Gen Z, millennials) in tech/finance are adopting more direct communication and flatter hierarchies, especially in HCMC startup ecosystem. However, they still respect hierarchy with senior leaders and maintain face-consciousness. Multinational corporation employees more Western-influenced. Traditional family businesses remain strongly hierarchical regardless of generation. Tech startup culture in HCMC most rapidly evolving—directness, speed, and innovation valued, but still within Vietnamese cultural bounds.",
+  "urban_rural_variation": "HCMC and Hanoi are significantly more international and faster-paced. Secondary cities (Da Nang, Hai Phong, Can Tho) more traditional and relationship-dependent. Rural business extremely relationship-first with strong community ties. Government influence stronger in rural areas and state-connected enterprises.",
+  "religion_impact_on_business": "Buddhism influences concepts of karma, patience, and harmony. Ancestor veneration affects family business structures and decision-making. Confucianism (philosophical influence) shapes hierarchy and respect. Catholic minority (10%) in some regions may have slightly different norms. Religious holidays (Tet most important) significantly impact business schedules.",
+  "sources": [
+    "Kaiwa - 'Vietnamese Business Etiquette: Respect & Harmony' (2026)",
+    "Commisceo Global - '3 Aspects Of Vietnamese Business Culture' (2025)",
+    "Babel Group - 'Doing Business in Vietnam'",
+    "Vietnam Devs - 'Understanding Vietnam's Business Culture' (2025)",
+    "Source of Asia - 'Vietnam Business Culture Guide' (2024)",
+    "The Sentry - 'Navigating the Nuances of Vietnam Business Culture' (2023)",
+    "The Diplomat - 'Vietnam's Tale of Two Cities' (2014)",
+    "AHK Knowledge Hub - 'North vs. South Business Culture Differences' (2020)",
+    "IOR Global - Vietnam Cultural Profile",
+    "ADB - 'Viet Nam's Ecosystem for Technology Startups'"
+  ],
+  "confidence": "high",
+  "last_updated": "2026-02",
+  "consolidated_from": "TC_T3_Vietnam.json",
+  "consolidation_date": "2026-02-21",
+  "review_status": "pending_human_review"
+}

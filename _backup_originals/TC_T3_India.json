@@ -1,0 +1,201 @@
+{
+  "tier": 3,
+  "country": "India",
+  "inherits_from_region": "Asia",
+  "inherits_from_tier1": "Eastern",
+  "tier3_overrides": [
+    {
+      "dimension": "communication_style",
+      "country_norm": "High-context and indirect like broader Asian pattern, but with unique Indian characteristics. Intellectual debate is valued—questioning and argumentation are signs of engagement, not disrespect. However, this debate happens within hierarchical bounds; juniors don't challenge seniors publicly. Head wobble (side-to-side) indicates understanding/acknowledgment, not disagreement. English is business language but proficiency varies.",
+      "business_implication": "Expect challenging questions and vigorous discussion—this is positive engagement. But ensure hierarchy is respected in group settings. Don't misinterpret head wobble as 'no.' Clarify understanding verbally. Adapt English complexity to audience proficiency.",
+      "wrong_example": "A British consultant presents to an Indian engineering team and interprets the vigorous questioning and debate as hostility or lack of buy-in. He becomes defensive and tries to shut down discussion. In reality, the Indian team's engagement through debate signaled serious interest. The British consultant's reaction damaged credibility—Indians value intellectual engagement and his discomfort with challenge signaled insecurity or lack of expertise."
+    },
+    {
+      "dimension": "hierarchy_and_authority",
+      "country_norm": "Strong hierarchy (Hofstede PDI 77) with unique Indian characteristics. Age, education, caste (still relevant in traditional contexts), and profession determine status. Civil servants have higher prestige than private sector. Family patriarchs/matriarchs hold significant sway in family businesses. However, intellectual merit can override hierarchy in technical contexts.",
+      "business_implication": "Always address senior figures first. Show respect for educational credentials and titles. In family businesses, understand family dynamics and who holds real authority. In technical discussions, expertise can command respect regardless of age. Identify the actual decision-maker who may not be present in meetings.",
+      "wrong_example": "An American sales team directs technical questions to junior Indian engineers in a meeting, trying to 'empower the team.' The junior engineers defer to their senior manager, who answers all questions. The Americans interpret this as the juniors lacking knowledge. In reality, the juniors had expertise but cultural norms prevented them from speaking before seniors. The Americans should have directed questions to seniors who could then delegate to juniors."
+    },
+    {
+      "dimension": "regional_variation",
+      "country_norm": "North: Flashy, aggressive, status-conscious, relationship-oriented, Hindi-speaking, entrepreneurial drive. South: Modest, humble, disciplined, English-proficient, stability-focused, questioning but respectful. West: Strong merchant culture, professional, situation-handlers. East: Intellectual, lower task orientation, communist influence in some areas. Urban vs rural: Urban areas more liberal and English-proficient; rural areas more traditional, caste-conscious.",
+      "business_implication": "North India: Expect assertive negotiation, status displays, relationship investment. South India: Expect more modest approach, technical depth, stability emphasis. West India: Professional, business-focused. East India: Intellectual engagement, patience needed. Urban metros (Bangalore, Mumbai, Delhi) more Western-influenced; tier-2/3 cities more traditional.",
+      "wrong_example": "A European company uses identical marketing and sales approach across India. In North India, the modest messaging fails to impress status-conscious buyers. In South India, the aggressive sales tactics offend the more reserved culture. In both regions, the lack of regional adaptation leads to poor conversion. The company concludes 'India is difficult' rather than recognizing their failure to adapt to regional diversity."
+    },
+    {
+      "dimension": "startup_vs_enterprise",
+      "country_norm": "Startup ecosystem (Bangalore, Hyderabad, Pune, Delhi NCR) is rapidly evolving with flatter hierarchies, faster decision-making, more direct communication, innovation-focused. However, still more hierarchical than Western startups. Traditional enterprise (family businesses, PSUs, conglomerates) maintains strong hierarchy, relationship-first approach, slower decisions, risk-averse.",
+      "business_implication": "Selling to startups: Emphasize innovation, speed, competitive advantage, cultural fit. Faster sales cycles possible. Selling to enterprises: Emphasize security, proven ROI, risk mitigation, long-term partnership. Much longer sales cycles. Enterprise decisions require navigating complex hierarchy and relationship networks.",
+      "wrong_example": "A SaaS company uses the same aggressive, product-led sales approach for both Indian startups and a traditional family-owned conglomerate. The startup segment responds well. The conglomerate, offended by the lack of relationship investment and direct sales pressure, declines the partnership despite product fit. The company needed patient relationship-building and hierarchical navigation for the enterprise deal."
+    }
+  ],
+  "digital_communication": {
+    "email_tone": {
+      "norm": "Formal with proper titles (Mr., Ms., Dr., Professor). Educational/professional credentials often included in signature. Relationship-building opening and closing. Indirect phrasing for requests. English is business language but vary complexity by audience.",
+      "business_implication": "Always use titles. Include your credentials. Start with relationship check-in. Frame requests politely. Adapt English proficiency level to recipient—don't use complex jargon with non-native speakers.",
+      "example": "Proper: 'Dear Dr. Sharma, I hope this email finds you well. I am writing to respectfully request your guidance on...' Include: 'John Smith, MBA, PMP' in signature."
+    },
+    "preferred_channels": {
+      "norm": "WhatsApp dominant for business messaging. Email for formal communication. Phone calls for urgent matters. Video calls increasingly common. LinkedIn for professional networking.",
+      "business_implication": "Establish WhatsApp Business presence. Use WhatsApp for quick check-ins and relationship maintenance. Email for proposals and documentation. Video calls acceptable after initial relationship established.",
+      "example": "After meeting, connect on WhatsApp for ongoing communication: 'Dear Mr. Patel, it was a pleasure meeting you. I have shared my contact on WhatsApp for ease of communication.'"
+    },
+    "response_time_expectations": {
+      "norm": "WhatsApp: Same day expected. Email: 24-48 hours. Decisions: Days to weeks depending on hierarchy. First meeting to decision: Often months for enterprise. Startup decisions faster.",
+      "business_implication": "Patient follow-up cadence. Weekly maximum for follow-up. Monthly check-ins during evaluation. Don't interpret silence as disinterest—likely internal consultation.",
+      "example": "After proposal submission, wait one week then gentle follow-up: 'Dear Mr. Kumar, I hope you are well. I wanted to respectfully check if you need any additional information regarding our proposal.'"
+    },
+    "formality_level": {
+      "norm": "High formality in initial interactions. Titles essential. Educational credentials highly respected. First-name basis only after explicit invitation. Professional degrees (Dr., Professor, Engineer) used in business.",
+      "business_implication": "Always start formal. Use titles + family name. Show credentials on business card. Wait for Indian counterpart to suggest first names. Maintain formality with senior leaders regardless of relationship.",
+      "example": "Address as 'Dr. Sharma' or 'Professor Gupta' not just 'Mr. Sharma' or 'Ravi.' Use full credentials: 'Ravi Gupta, PhD, IIT Delhi' on business card."
+    },
+    "marketing_copy_style": {
+      "norm": "Value-conscious messaging (Indians are price-sensitive but quality-aware). Education and credentials emphasized. Family-oriented messaging resonates. Status symbols important for North India. Technical specifications valued.",
+      "business_implication": "Emphasize value proposition, not just price. Show educational credentials of team. Use family imagery. For North India, emphasize status/prestige. Provide detailed technical specs.",
+      "example": "Effective: 'Trusted by IIT alumni and 500+ Indian enterprises. Delivering 3x ROI within 12 months.' Include technical architecture details for B2B."
+    },
+    "visual_preferences": {
+      "norm": "Bright, vibrant colors. Family imagery essential. Educational achievement imagery. Status symbols for North India (premium positioning). Group harmony visuals over individual.",
+      "business_implication": "Use bright colors (saffron, green, blue). Show families and groups. Include educational imagery. For North India, show premium/status positioning. Avoid overly individualistic imagery.",
+      "example": "App Store screenshots showing Indian family using app, bright welcoming colors, testimonials from Indian customers, credentials prominently displayed."
+    },
+    "call_to_action_style": {
+      "norm": "Soft CTAs preferred. 'Learn more' and 'Request demo' outperform aggressive sales CTAs. Free trials and consultations work well. Value demonstration before purchase ask.",
+      "business_implication": "Use exploratory CTAs. Offer free trials, demos, consultations. Build value before asking for purchase. Avoid aggressive urgency tactics.",
+      "example": "Effective: 'Schedule a free consultation with our experts' or 'Start your 30-day free trial.' Ineffective: 'Buy now - limited time offer!'"
+    }
+  },
+  "offline_behavioral": {
+    "greetings_and_titles": {
+      "norm": "Namaste (palms together) traditional but handshake common in business. Right hand for giving/receiving. Business cards with both hands. Titles and credentials on cards important.",
+      "business_implication": "Handshake acceptable but follow lead on Namaste. Use right hand exclusively. Exchange cards with both hands, study briefly. Show credentials prominently on card.",
+      "specific_protocols": [
+        "Handshake or Namaste based on counterpart's lead",
+        "Right hand for all exchanges",
+        "Business cards with both hands",
+        "Study card before putting away",
+        "Greet senior first",
+        "Use titles + credentials"
+      ],
+      "taboos": [
+        "Left hand for giving",
+        "Writing on business card",
+        "Putting card in back pocket immediately",
+        "Ignoring credentials on card",
+        "Greeting junior before senior"
+      ]
+    },
+    "business_meetings": {
+      "norm": "Schedule 1-2 months in advance for senior leaders. Reconfirm twice. Start with relationship small talk. Interruptions common (phone calls, people entering). Decisions rarely in first meeting. Host provides written summary.",
+      "business_implication": "Schedule well in advance. Reconfirm multiple times. Allow time for relationship conversation. Don't be offended by interruptions. Don't expect immediate decisions. Send follow-up summary.",
+      "specific_protocols": [
+        "Schedule 1-2 months ahead for seniors",
+        "Reconfirm week before and morning of",
+        "Start with personal small talk",
+        "Provide detailed agenda in advance",
+        "Send written summary after",
+        "Be patient with interruptions"
+      ],
+      "taboos": [
+        "Rushing to agenda",
+        "Being offended by interruptions",
+        "Expecting decisions in first meeting",
+        "Skipping small talk",
+        "Aggressive time pressure"
+      ]
+    },
+    "negotiations": {
+      "norm": "Relationship-building precedes negotiation. Expect 40% price negotiation range. Patient, multiple rounds. Quid-pro-quo concessions. Hierarchical decision-making. Bargaining expected and respected.",
+      "business_implication": "Build relationship before negotiating. Build in negotiation margin. Expect multiple rounds. Prepare for quid-pro-quo. Identify actual decision-maker. Don't be offended by hard bargaining—it's expected.",
+      "specific_protocols": [
+        "Relationship investment first",
+        "Build in 30-40% negotiation margin",
+        "Expect multiple rounds",
+        "Prepare quid-pro-quo concessions",
+        "Identify decision-maker",
+        "Patient with timeline"
+      ],
+      "taboos": [
+        "Fixed-price positioning",
+        "Taking initial offer personally",
+        "Rushing to close",
+        "Win-lose framing",
+        "Showing irritation at bargaining"
+      ]
+    },
+    "dining_and_entertainment": {
+      "norm": "Business meals common for relationship-building. Vegetarian preferences common—confirm dietary restrictions. Right hand for eating. Host pays. Business discussed only if host raises it.",
+      "business_implication": "Accept meal invitations. Confirm vegetarian/non-vegetarian preferences. Eat with right hand if eating Indian food. Don't insist on splitting bill. Focus on personal topics, not business.",
+      "specific_protocols": [
+        "Accept meal invitations",
+        "Confirm dietary restrictions",
+        "Right hand for eating",
+        "Host pays—don't split",
+        "Personal conversation, not business",
+        "Try all dishes offered"
+      ],
+      "taboos": [
+        "Offering alcohol without confirming",
+        "Discussing business unprompted",
+        "Using left hand for eating",
+        "Insisting on splitting bill",
+        "Refusing to try dishes"
+      ]
+    },
+    "gift_giving": {
+      "norm": "Gifts not expected at first meeting. Quality items from your country appreciated later. Sweets common. Avoid leather (cow sacred). Wrap nicely. Present with right hand.",
+      "business_implication": "Bring quality gifts from home country for established relationships. Sweets (mithai) always welcome. No leather items. Nice wrapping. Present with right hand.",
+      "specific_protocols": [
+        "Gifts for established relationships, not first meeting",
+        "Items from your country",
+        "Sweets (mithai) appropriate",
+        "Nice wrapping",
+        "Right hand presentation"
+      ],
+      "taboos": [
+        "Leather products",
+        "Alcohol unless confirmed acceptable",
+        "Expensive gifts (obligation)",
+        "White flowers (funerals)",
+        "Left hand presentation"
+      ],
+      "color_and_number_symbolism": [
+        "Red, saffron auspicious",
+        "Green auspicious",
+        "White associated with funerals",
+        "Avoid all-white flower gifts"
+      ]
+    },
+    "relationship_building": {
+      "norm": "Personal relationships are business infrastructure. Family topics appropriate. Long-term view. Regular check-ins. Patience with timeline. Trust built through consistency.",
+      "business_implication": "Invest in personal relationship before business. Ask about family appropriately. Maintain relationship through regular contact. Demonstrate long-term commitment. Be patient.",
+      "specific_protocols": [
+        "Personal conversation before business",
+        "Ask about family",
+        "Regular WhatsApp check-ins",
+        "Diwali/New Year greetings",
+        "Demonstrate commitment"
+      ],
+      "long_term_maintenance": "Relationship requires ongoing investment. Regular WhatsApp messages. Festival greetings (Diwali most important). Occasional calls. Visiting when in country. Consistency over time builds trust."
+    }
+  },
+  "generational_variation": "Younger professionals (Gen Z, millennials) in tech hubs (Bangalore, Hyderabad) more direct, faster-paced, merit-focused. However, still respect hierarchy with seniors and maintain face-consciousness. Startup culture most progressive—flatter structures, faster decisions, more open communication. Traditional family businesses remain hierarchical regardless of generation. MNC employees most Western-influenced.",
+  "urban_rural_variation": "Metro cities (Mumbai, Delhi, Bangalore, Chennai, Hyderabad) significantly more international, English-proficient, faster-paced. Tier-2 cities (Pune, Jaipur, Kochi, Ahmedabad) emerging with strong business culture but more traditional. Rural areas highly traditional, relationship-dependent, caste-conscious, limited English.",
+  "religion_impact_on_business": "Hindu majority influences vegetarianism (many vegetarians, especially in South and among certain communities), cow sacred (no leather), Diwali major business holiday. Muslim minority (14%) requires halal considerations, Ramadan scheduling, no alcohol. Sikh, Christian, Jain minorities have specific considerations. Religious festivals significantly impact business schedules.",
+  "sources": [
+    "Mira Services - 'Understanding Indian Business Culture'",
+    "IndiaConnected - 'Differences in Doing Business Between Indian States' (2025)",
+    "HSBC Business Go - 'India Business Culture'",
+    "Global Business Culture - 'What You Need to Know about Business Culture in India' (2021)",
+    "David Livermore/CQ - 'What's Indian Culture? A dive into domestic diversity'",
+    "Aetna International - 'Business Etiquette India' (2026)",
+    "CIBT Visas - 'A Guide to Business Etiquette in India' (2023)",
+    "BusinessCulture.org - 'Indian Business Meeting Etiquette'",
+    "Global Negotiator - 'Business in India: Keys to Negotiate'",
+    "Santander Trade - 'Business Practices in India'",
+    "Hofstede Insights - India country scores (PDI 77, IDV 48)"
+  ],
+  "confidence": "high",
+  "last_updated": "2026-02"
+}

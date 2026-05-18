@@ -1,0 +1,75 @@
+{
+  "tier": 2,
+  "region": "North America",
+  "inherits_from_tier1": "Western",
+  "regional_overrides": [
+    {
+      "dimension": "communication_style",
+      "override": "While all three countries are lower-context than Asia, there is significant variation. The US is exceptionally direct, informal, and explicit. Canada is slightly more reserved, polite, and consensus-oriented. Mexico is more indirect, relationship-focused, and formal, especially in initial contacts .",
+      "business_implication": "In the US, get to the point quickly; informality is a sign of comfort. In Canada, be polite and somewhat more measured; avoid overly aggressive self-promotion. In Mexico, invest in relationship-building first and use more formal, respectful language until invited to be casual."
+    },
+    {
+      "dimension": "hierarchy_and_authority",
+      "override": "The US and Canada are low power distance—egalitarian, with informal hierarchies and open communication across levels. Mexico is higher power distance; hierarchy is respected, titles matter, and subordinates defer to superiors .",
+      "business_implication": "In the US/Canada, first names are universal; juniors can challenge ideas. In Mexico, use titles (Lic. for professionals, Ing. for engineers) and show respect to seniority. Decisions in Mexico flow from the top; in the US/Canada, decision authority may be more distributed."
+    },
+    {
+      "dimension": "trust_architecture",
+      "override": "US and Canada lean task-based—trust is built through demonstrated competence and reliability. Mexico is more relationship-based—trust requires personal connection, shared time, and understanding of family and background .",
+      "business_implication": "In the US/Canada, focus on delivering results and proving capability. In Mexico, invest in personal relationship-building before expecting deep trust. Meals and social time are essential in Mexico for building the trust needed for business."
+    },
+    {
+      "dimension": "time_orientation",
+      "override": "US and Canada are monochronic and short-term oriented—punctuality is mandatory, schedules are rigid, and speed is valued. Mexico is more polychronic and flexible—meetings may start late, relationships take precedence over schedules, and deadlines are more fluid .",
+      "business_implication": "In the US/Canada, be on time, stick to agendas, and move fast. In Mexico, build in buffers, do not show frustration at delays, and understand that relationship time is not wasted time. Punctuality expectations differ significantly."
+    }
+  ],
+  "dominant_cultures_included": [
+    "United States",
+    "Canada",
+    "Mexico"
+  ],
+  "significant_intra_regional_variations": [
+    {
+      "subgroup": "United States (general)",
+      "variation": "Extremely direct, informal, individualistic, and fast-paced. Diversity is high; regional differences exist (South vs. Northeast vs. West Coast). Startup culture (tech, Silicon Valley) is even more informal and fast-moving than traditional enterprise .",
+      "business_relevance": "Expect direct communication, quick decisions, and first names immediately. Adapt to regional norms if possible. Tech/startup contexts are hyper-informal and fast; traditional industries (finance, law) may retain some formality."
+    },
+    {
+      "subgroup": "Canada",
+      "variation": "More polite, consensus-oriented, and reserved than the US. Hierarchy is flat; communication is direct but softer. Multiculturalism is official policy; sensitivity to diversity is high. Bilingual in Quebec; French norms apply there .",
+      "business_relevance": "Be slightly more formal and polite than in the US. Consensus-building matters. In Quebec, acknowledge French language and cultural norms; greetings and business cards in French are appreciated. Do not assume Canadian business culture is identical to US."
+    },
+    {
+      "subgroup": "Mexico",
+      "variation": "Relationship-first, hierarchical, and more formal. Family businesses dominate. Communication is indirect on sensitive topics; saving face matters. Time is flexible. Personal connections and trust are prerequisites for business .",
+      "business_relevance": "Invest in relationship-building through meals and personal conversation. Use titles and show respect to seniority. Be patient with schedules and decision-making. Find trusted local contacts. Do not rush."
+    },
+    {
+      "subgroup": "US Tech/Startup Culture",
+      "variation": "Hyper-individualistic, ultra-informal, meritocratic, and extremely fast-paced. Hoodies and first names are universal. Failure is accepted; speed and disruption are valued. Flat hierarchies; anyone can challenge anyone. Remote work is normalized .",
+      "business_relevance": "Adapt to extreme informality and speed. Be prepared for direct feedback and constant change. Dress and communication should match the context. This sub-culture is not representative of all US business but is dominant in tech sectors."
+    }
+  ],
+  "business_culture_summary": "North America spans a spectrum from the ultra-direct, fast-paced, individualistic US to the relationship-first, hierarchical, and flexible Mexico, with Canada occupying a polite, consensus-oriented middle ground. Success requires adapting to the specific country context: in the US, speed and directness win; in Mexico, relationship and respect come first; in Canada, politeness and consensus matter. Treating the region as one culture is a significant mistake.",
+  "common_western_mistakes_in_this_region": [
+    "Treating all three countries as 'the same' (US norms do not apply in Mexico or Canada)",
+    "In Mexico: being too direct, rushing business, ignoring hierarchy, showing impatience with time",
+    "In Canada: being overly aggressive or self-promoting, ignoring Quebec's linguistic/cultural distinctiveness",
+    "In the US: being too formal or indirect, which is read as lack of confidence",
+    "Assuming US tech startup culture represents all US business",
+    "In Mexico: not using titles (Lic., Ing.) appropriately",
+    "In the US/Canada: not following up promptly after meetings (speed is expected)",
+    "In Mexico: declining hospitality or invitations to meals (damages relationship)",
+    "Not understanding the role of family in Mexican business"
+  ],
+  "sources": [
+    "Hofstede Insights Country Comparison Tool ",
+    "Meyer, E. (2014). The Culture Map: Breaking Through the Invisible Boundaries of Global Business.",
+    "Commisceo Global - North American Business Culture Guides ",
+    "Lewis, R.D. (2006). When Cultures Collide: Leading Across Cultures.",
+    "World Business Culture - USA, Canada, Mexico Guides "
+  ],
+  "confidence": "high",
+  "last_updated": "2026-02"
+}

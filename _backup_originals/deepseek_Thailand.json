@@ -1,0 +1,209 @@
+{
+  "tier": 3,
+  "country": "Thailand",
+  "inherits_from_region": "Asia",
+  "inherits_from_tier1": "Eastern",
+  "tier3_overrides": [
+    {
+      "dimension": "communication_style",
+      "country_norm": "Very indirect and harmony-focused. Open confrontation or criticism is avoided. Direct 'no' is almost never used; alternatives like 'maybe,' 'it's difficult,' or silence may signal refusal. Saving face (kreng jai) is paramount—being considerate of others' feelings and avoiding embarrassment .",
+      "business_implication": "Listen for what is not said. Pay attention to tone, body language, and silence. A smile can mean many things—agreement, disagreement, embarrassment, or simply politeness. Never put anyone on the spot publicly. Decode indirect refusals carefully.",
+      "wrong_example": "A US manager asks a Thai team member directly in a meeting: 'Do you disagree with this plan?' The team member smiles and says 'It's an interesting idea,' meaning they have concerns but cannot say so. The manager proceeds, assuming agreement, and is later surprised by lack of follow-through."
+    },
+    {
+      "dimension": "hierarchy_and_authority",
+      "country_norm": "Strongly hierarchical. Age, position, and social status command deep respect. Decisions flow from the top down. Subordinates defer to seniors and will not question or challenge openly. Kreng jai makes subordinates reluctant to add to boss's burden or report problems directly .",
+      "business_implication": "Always show respect to the most senior person. Address them appropriately. Do not expect junior staff to voice opinions or report problems directly. Create private, indirect channels if you genuinely want feedback. Decisions require senior approval.",
+      "wrong_example": "A European consultant asks a junior Thai team member for their honest opinion about a senior's idea in a group setting. The team member is deeply uncomfortable, smiles, and says nothing. The consultant assumes they have no opinion, not realizing they cannot speak."
+    },
+    {
+      "dimension": "trust_architecture",
+      "country_norm": "Deeply relationship-based. Trust is built through personal connection, shared time, and demonstrated commitment to the relationship. Business is personal. Trust precedes the transaction .",
+      "business_implication": "Invest heavily in relationship-building before business. Multiple meetings, shared meals, and genuine personal interest are essential. Find trusted local contacts. Do not expect trust to transfer from credentials alone. Be patient.",
+      "wrong_example": "A Singaporean firm sends a detailed contract to a potential Thai partner with a request for a quick decision. The Thai partner feels the approach is impersonal and transactional. The deal stalls because the relationship foundation was never built."
+    }
+  ],
+  "digital_communication": {
+    "email_tone": {
+      "norm": "Polite and somewhat formal. Emails include greetings and respectful language. Direct requests may feel abrupt. Saving face influences communication—criticism is never direct .",
+      "business_implication": "Use polite openings and closings. Include pleasantries. Avoid direct criticism or confrontation in writing. If issues arise, address them privately and gently.",
+      "example": "เรียน คุณสมชาย, สวัสดีครับ หวังว่าคุณสบายดี ดิฉันเขียนมาเพื่อ..."
+    },
+    "preferred_channels": {
+      "norm": "LINE is dominant for business communication—essential for any business in Thailand. Email is used for formal communication, but quick responses happen on LINE. Facebook Messenger is also common .",
+      "business_implication": "Install LINE. It is the primary channel for day-to-day business communication. Do not expect quick email replies; follow up via LINE for urgent matters. After initial contact, ask to connect on LINE.",
+      "example": "A foreign manager emails requesting an update and waits two days. A local colleague advises sending a LINE message; the reply comes within 30 minutes."
+    },
+    "response_time_expectations": {
+      "norm": "Email responses may be slow (2-3 days). LINE responses are expected much faster—within hours during work hours. After-hours messaging is common. During major holidays (Songkran, Buddhist holidays), response times slow significantly .",
+      "business_implication": "For urgent matters, use LINE after email. Be patient during Songkran (Thai New Year, April) and major Buddhist holidays. Understand that saving face may mean problems are not reported immediately.",
+      "example": "A US partner emails on Friday and expects a response Monday. When none arrives by Tuesday, they follow up via LINE and get an immediate reply, learning the contact had seen the email but was waiting to gather information."
+    },
+    "formality_level": {
+      "norm": "Formal and respectful. Use of honorifics (Khun) is standard. First names are used with 'Khun' (Khun Somchai). Family names are rarely used alone. Titles and age are respected. Thai language has elaborate politeness levels .",
+      "business_implication": "Address people as 'Khun' + first name. Use polite language. Do not use first names alone without honorific. Be respectful at all times. Avoid informality until relationship is close.",
+      "example": "Addressing a contact as 'Somchai' without 'Khun' in a first email would be perceived as disrespectful."
+    },
+    "marketing_copy_style": {
+      "norm": "Warm, respectful, and relationship-focused. Family, harmony, and trust are powerful themes. Buddhism-influenced values (merit, kindness) may resonate. Direct, aggressive sales language is off-putting .",
+      "business_implication": "Use warm, respectful language. Frame benefits in terms of family and community. Avoid hard-sell tactics. Trust signals (partnerships, endorsements, longevity) matter. Be culturally sensitive.",
+      "example": "A skincare ad: 'ดูแลผิวคุณด้วยความรักจากธรรมชาติ' (Caring for your skin with love from nature.)"
+    },
+    "visual_preferences": {
+      "norm": "Warm, harmonious, and respectful. Imagery of groups, families, and smiling people in relationship contexts resonates. The monarchy and Buddhism are deeply revered—imagery must be respectful. Bright colors are common .",
+      "business_implication": "Use warm, authentic imagery showing people together. Avoid anything that could be seen as disrespectful to the monarchy or Buddhism. Yellow (Monday, King's color) and other bright colors are positive.",
+      "example": "A company website featuring team photos with warm smiles and images of employees together at company events."
+    },
+    "call_to_action_style": {
+      "norm": "Softer, relationship-oriented CTAs perform best. 'ติดต่อเรา,' 'สอบถามข้อมูลเพิ่มเติม,' 'ปรึกษาฟรี' are common. Aggressive 'ซื้อเลย' (Buy now) is less effective for high-consideration products .",
+      "business_implication": "Avoid aggressive direct commands. Frame next steps as invitations to dialogue. Educational content and free consultations work well. Build trust before asking for the transaction.",
+      "example": "Button: 'ปรึกษาฟรี' (Free consultation) rather than 'ซื้อเลย' (Buy now)."
+    }
+  },
+  "offline_behavioral": {
+    "greetings_and_titles": {
+      "norm": "The wai is the traditional greeting—palms pressed together at chest level with a slight bow. The higher the hands, the more respect shown. Foreigners are not expected to wai perfectly, but a respectful attempt is appreciated. Handshakes are common with foreigners .",
+      "business_implication": "Learn to wai. If someone wais to you, return it. For business with foreigners, a handshake with a slight bow and smile is acceptable. Use 'Khun' + first name. Be warm and respectful.",
+      "specific_protocols": [
+        "Return a wai with a wai",
+        "Handshake with slight bow and smile is acceptable",
+        "Address as 'Khun' + first name",
+        "Maintain respectful demeanor"
+      ],
+      "taboos": [
+        "Touching anyone's head (most sacred part)",
+        "Pointing feet at people or佛像",
+        "Using feet to move objects",
+        "Loud or aggressive behavior"
+      ]
+    },
+    "business_meetings": {
+      "norm": "Relationship-focused and patient. Meetings begin with social conversation and smiling. Decisions are rarely made in first meetings. Hierarchy determines who speaks and when. Saving face means avoiding confrontation .",
+      "business_implication": "Arrive on time. Be prepared for social chat before business. Do not rush. Address the most senior person. Do not expect decisions quickly. Smile and remain calm at all times. Follow up with thank-you.",
+      "specific_protocols": [
+        "Arrive on time",
+        "Smile and engage in social conversation",
+        "Address most senior person",
+        "Bring business cards (English/Thai ideal)",
+        "Remain calm and pleasant at all times"
+      ],
+      "taboos": [
+        "Losing temper or showing frustration",
+        "Rushing to agenda without social preamble",
+        "Publicly disagreeing or criticizing",
+        "Interrupting senior members"
+      ]
+    },
+    "negotiations": {
+      "norm": "Relationship-driven and patient. Direct pressure or aggressive tactics are ineffective and damage relationships. Bargaining may be expected. Saving face is critical—do not put counterpart in position to lose face. Decisions require senior approval .",
+      "business_implication": "Invest in relationship before negotiating. Be patient—decisions take time. Avoid high-pressure tactics. Frame proposals as mutually beneficial. Never back anyone into a corner. Engage senior leadership.",
+      "specific_protocols": [
+        "Build relationship first",
+        "Be patient and avoid rushing",
+        "Maintain calm, pleasant demeanor",
+        "Engage senior leadership"
+      ],
+      "taboos": [
+        "Aggressive or confrontational tactics",
+        "Losing temper or showing frustration",
+        "Pushing for quick decisions",
+        "Publicly embarrassing the other party"
+      ]
+    },
+    "dining_and_entertainment": {
+      "norm": "Central to relationship-building. Shared meals are essential. Food is shared family-style. Host typically pays. Alcohol may be present but not excessive. Toasts are common. Smiling and harmony prevail .",
+      "business_implication": "Accept meal invitations—they are essential for trust. Compliment the food. Use spoon and fork (fork pushes food onto spoon, spoon to mouth). Do not stick chopsticks upright in rice. Participate in conversation and smiling.",
+      "specific_protocols": [
+        "Wait for host to indicate seating",
+        "Use serving spoons for shared dishes",
+        "Spoon is main eating utensil, fork pushes",
+        "Compliment the food",
+        "Host pays"
+      ],
+      "taboos": [
+        "Sticking chopsticks upright in rice (funeral association)",
+        "Using fork to eat directly (use spoon)",
+        "Refusing food without gracious explanation",
+        "Losing temper or showing frustration"
+      ]
+    },
+    "gift_giving": {
+      "norm": "Common and appreciated. Small, thoughtful gifts from your home country are well-received. Gifts are presented with both hands. Recipient may not open immediately (avoiding greediness). Avoid expensive gifts .",
+      "business_implication": "A small gift strengthens relationships. For Songkran (Thai New Year) or after a successful deal, gifts are appropriate. Present with both hands. Do not expect immediate opening.",
+      "specific_protocols": [
+        "Present gift with both hands",
+        "Modest, thoughtful gifts are best",
+        "Recipient may set aside to open later",
+        "Reciprocate hospitality when appropriate"
+      ],
+      "taboos": [
+        "Expensive gifts (creates obligation)",
+        "Knives or sharp objects",
+        "Handkerchiefs (associated with tears/sadness)",
+        "Clocks (symbolize running out of time, funeral association)"
+      ],
+      "color_and_number_symbolism": [
+        "Yellow: Monday, associated with King—auspicious",
+        "Pink: Tuesday, also positive",
+        "Black/White: mourning—avoid for celebrations",
+        "Gold: wealth and status, positive",
+        "Number 9: lucky (pronounced 'kao' meaning progress)"
+      ]
+    },
+    "relationship_building": {
+      "norm": "The foundation of all business. Trust is built through personal connection, shared time, meals, and genuine interest. Kreng jai (consideration for others) guides interactions. Relationships are long-term commitments .",
+      "business_implication": "Show genuine interest in your counterpart. Be warm, smiling, and patient. Remember personal details. Accept social invitations. Never rush. Relationships are for life, not transactions.",
+      "specific_protocols": [
+        "Show genuine personal interest",
+        "Be warm and smiling",
+        "Accept social invitations",
+        "Stay in touch between visits via LINE"
+      ],
+      "long_term_maintenance": "Regular check-ins via LINE, holiday greetings (Songkran, New Year), and occasional personal messages maintain relationships. Visits should include social time. Never let silence stretch too long."
+    }
+  },
+  "generational_variation": "Younger Thais (Millennials, Gen Z) in urban centers (Bangkok) are more globally connected, digitally native, and somewhat less formal. They may use English more freely and adopt flatter hierarchies in international companies and startups. However, respect for elders, kreng jai, and saving face remain important. The youth are highly educated and entrepreneurial .",
+  "urban_rural_variation": "Significant. Bangkok is the cosmopolitan capital—fast-paced, crowded, and the center of international business. Chiang Mai is more relaxed, culturally rich, and has a growing digital nomad/startup scene. Rural areas (Isan, north, south) are more traditional, relationship-dependent, and slower-paced. Regional differences in dialect and customs exist .",
+  "religion_impact_on_business": "High. Buddhism (Theravada) shapes values—harmony, compassion, non-confrontation, and merit-making. Buddhist holidays are observed; alcohol sales may be restricted on major holy days. Monks and temples are deeply revered. Respect for religious imagery and practices is essential .",
+  "common_western_mistakes": [
+    "Rushing to business without relationship-building",
+    "Losing temper or showing frustration (extreme loss of face)",
+    "Being too direct or confrontational",
+    "Public criticism or putting someone on the spot",
+    "Ignoring hierarchy and addressing the wrong person",
+    "Not understanding the importance of LINE",
+    "Touching someone's head or pointing feet",
+    "Sticking chopsticks upright in rice",
+    "Assuming a smile always means agreement",
+    "Scheduling critical meetings during Songkran (April)"
+  ],
+  "hofstede_scores": {
+    "power_distance": 64,
+    "individualism": 20,
+    "masculinity": 34,
+    "uncertainty_avoidance": 64,
+    "long_term_orientation": 32,
+    "indulgence": 45
+  },
+  "priority_applications": [
+    "AppLaunch Pro",
+    "SalesStack AI",
+    "TrueConnect",
+    "NYN Golf",
+    "LifeStages AI"
+  ],
+  "sources": [
+    "Rivermate - Cultural Considerations in Thailand ",
+    "Hofstede Insights Country Comparison Tool",
+    "Cultural Atlas - Thai Culture ",
+    "Commisceo Global - Thailand Guide "
+  ],
+  "confidence": "high",
+  "flags": [
+    "LINE is essential—business cannot be conducted effectively without it",
+    "Songkran (Thai New Year, April) is a major holiday with significant business disruption",
+    "Buddhist holidays affect alcohol sales and business schedules",
+    "Saving face (kreng jai) governs almost all interactions"
+  ],
+  "last_updated": "2026-02"
+}

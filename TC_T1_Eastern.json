@@ -1,0 +1,65 @@
+{
+  "tier": 1,
+  "label": "Eastern",
+  "dimensions": {
+    "communication_style": {
+      "norm": "High-context, indirect, and implicit communication where meaning is embedded in the relationship, situation, and non-verbal cues rather than explicit verbal statements. Silence carries meaning. 'Yes' often indicates acknowledgment rather than agreement. Messages are layered and require interpretation of what is NOT said.",
+      "business_implication": "Sales and marketing copy must be nuanced and relationship-aware rather than feature-list heavy. Email communication requires reading between the lines. Direct 'no' responses are rare; vague or delayed responses typically signal disagreement. Western sales teams must train reps to decode indirect signals and avoid filling silence aggressively. Marketing should emphasize trust signals, testimonials, and relationship narratives over aggressive claims.",
+      "wrong_example": "An American sales manager emails a Korean prospect asking for a direct yes/no decision on a proposal. After receiving no response for a week, he sends a follow-up saying 'I need an answer by Friday or I'm assuming you're not interested.' The Korean prospect, who was actually interested but needed internal consensus, now loses face and terminates the relationship. The Western directness is interpreted as disrespect and impatience."
+    },
+    "persuasion_logic": {
+      "norm": "Relationship-first persuasion. Who you are and who vouches for you matters more than what you say. Credibility is established through personal connection, shared networks, and demonstrated loyalty before business merits are discussed. Emotional resonance and trust precede logical argumentation.",
+      "business_implication": "Cold outreach has extremely low conversion rates without warm introductions. Sales cycles must begin with relationship-building investment—meals, social interaction, multiple non-business touchpoints. Marketing should emphasize company reputation, leadership credentials, existing client relationships, and partnership networks. Case studies must highlight long-term relationships, not just ROI metrics.",
+      "wrong_example": "A German software company sends a detailed technical specification and ROI analysis to a Chinese manufacturer as their first contact, expecting the data to speak for itself. The Chinese executives never respond because the company has not established guanxi (relationship/trust network). The technical merits are irrelevant without the relationship foundation. The Germans interpret the silence as lack of interest rather than a cultural prerequisite gap."
+    },
+    "trust_architecture": {
+      "norm": "Trust is relational, not transactional. Built through time, shared experiences, personal vulnerability, and reciprocal obligation (renqing). Contracts are starting points for relationship governance, not binding endpoints. Personal trust (xinren) supersedes institutional trust. Trust networks (guanxi) are the actual business infrastructure.",
+      "business_implication": "Enterprise sales require significant upfront investment in relationship cultivation before any commercial discussion. Partnership agreements must include relationship maintenance clauses, not just deliverables. Due diligence processes must assess the strength of personal relationships between counterparties. Legal teams must understand that contract enforcement depends on relationship preservation, not just clause precision.",
+      "wrong_example": "A US private equity firm completes due diligence on a Vietnamese manufacturing target and presents a term sheet with standard Western protective provisions. The Vietnamese founder, who expected months of relationship-building dinners and personal connection development before any formal terms, interprets the immediate term sheet as transactional exploitation. He declines the deal despite favorable financial terms because the Americans skipped the trust-building phase entirely."
+    },
+    "hierarchy_and_authority": {
+      "norm": "Explicit hierarchy with clear status differentiation. Authority is respected, not questioned publicly. Seniority determines speaking order, seating, decision authority, and communication protocols. Subordinates defer to superiors; challenging authority directly causes face loss. Paternalistic leadership model where leaders protect subordinates and subordinates demonstrate absolute loyalty.",
+      "business_implication": "Sales teams must identify the actual decision-maker (often not present in meetings) and understand the hierarchical path to reach them. Presentations must acknowledge and defer to senior attendees appropriately. Negotiation strategies must account for centralized decision-making with limited delegation. Marketing imagery and messaging should reflect respect for tradition, wisdom, and established authority.",
+      "wrong_example": "An Australian consultant in a meeting with a Japanese client directs questions to junior team members to 'empower them and get diverse perspectives.' The junior members, deeply uncomfortable with being put on the spot in front of their superiors, give vague non-answers. The senior Japanese executives interpret the consultant's approach as either ignorance of hierarchy or deliberate disrespect. The consultant loses credibility and the engagement."
+    },
+    "identity_frame": {
+      "norm": "Collectivistic orientation where group harmony, family obligation, and social role take precedence over individual achievement. Identity is defined by group membership (family, company, nation) and one's role within that group. Individual recognition can cause discomfort; success is shared, failure is absorbed by the group. Face (mianzi/menmitsu/chemyeon) is social currency.",
+      "business_implication": "Marketing must emphasize collective benefit, family value, and social contribution rather than individual empowerment. Sales approaches that highlight personal career advancement may backfire. Team-based incentives work better than individual commissions. Public criticism or individual praise in group settings must be carefully managed to preserve face for all parties.",
+      "wrong_example": "A US sales manager publicly praises a Chinese team member in a group meeting for 'outstanding individual performance that saved the deal.' The praised employee is mortified because the attention singles him out from his team and implies his colleagues underperformed. His manager loses face for failing to ensure collective recognition. The employee subsequently downplays his contributions in future interactions to restore group harmony."
+    },
+    "time_orientation": {
+      "norm": "Polychronic time perception where relationships take precedence over schedules. Time is fluid, flexible, and relationship-driven. Multiple activities occur simultaneously. Punctuality is situational—being present for relationship needs matters more than clock time. Long-term orientation with patience for delayed rewards and comfort with extended timelines.",
+      "business_implication": "Meeting schedules are flexible; starting late or extending for relationship reasons is normal. Sales cycles are significantly longer with more touchpoints required. Project timelines must build in relationship maintenance time, not just deliverables. Marketing messaging should emphasize long-term value, legacy, and sustained partnership rather than quick wins or immediate ROI.",
+      "wrong_example": "A British project manager insists on starting a meeting with Indonesian partners exactly at 9:00 AM despite the partners still engaged in relationship-building tea conversation. He cuts off the social interaction to 'respect everyone's time' and moves immediately to agenda items. The Indonesian partners interpret this as valuing process over people. The meeting proceeds with formal compliance but minimal genuine engagement, and the partnership never develops depth."
+    },
+    "conflict_and_disagreement": {
+      "norm": "Indirect conflict management with emphasis on harmony preservation and face-saving. Disagreement is rarely stated explicitly. 'That may be difficult,' 'we will study this,' or prolonged silence typically signal 'no.' Third-party intermediaries often mediate conflicts. Direct confrontation damages relationships permanently. Emotional restraint is valued.",
+      "business_implication": "Negotiation training must teach Western teams to decode indirect refusal signals. Feedback and criticism must be delivered privately, indirectly, and with positive framing. Dispute resolution should prioritize relationship preservation over winning. Sales teams need patience to read between the lines rather than pushing for explicit commitment. Marketing should avoid comparative or confrontational messaging.",
+      "wrong_example": "During a negotiation with Thai partners, an American executive directly states 'your pricing is unacceptable and your delivery timeline is unrealistic.' The Thai team smiles, says 'we understand your concerns,' and the meeting ends pleasantly. The Americans interpret the response as agreement to renegotiate terms. In reality, the Thai partners have decided not to work with this company due to the public criticism and loss of face, but communicate this through silence rather than explicit rejection."
+    },
+    "decision_making_pace": {
+      "norm": "Deliberate, consensus-oriented decision-making with extended timelines. Decisions require internal alignment and group consultation (nemawashi/ringi in Japan, similar patterns across Asia). Rushing signals disrespect or desperation. Implementation is fast once decision is made because consensus already exists. Patience demonstrates respect and seriousness.",
+      "business_implication": "Sales cycles must account for multi-stage internal alignment processes. Attempting to accelerate decisions through urgency tactics backfires. Proposal timelines should build in extended review periods. Marketing nurture sequences must be longer with more educational/relationship content. Partnership discussions require patience; pushing for quick decisions signals untrustworthiness.",
+      "wrong_example": "A Canadian SaaS company offers a Japanese prospect a 'limited-time 30% discount that expires Friday' to accelerate the decision. The Japanese company, which was genuinely evaluating the solution but needed three months for internal consensus-building, interprets the pressure tactic as disrespect for their process and desperation on the vendor's part. They decline the offer and share their experience with industry peers, damaging the vendor's reputation in the market."
+    }
+  },
+  "hofstede_anchors": {
+    "power_distance": "Average 64-80 across major Eastern markets (China 80, India 77, Japan 54, South Korea 60). High acceptance of hierarchical inequality. Subordinates expect direction from above; challenging authority is culturally discouraged.",
+    "individualism": "Average 20-46 across major Eastern markets (China 20, Japan 46, South Korea 18, India 48). Collectivistic orientation with group loyalty superseding individual achievement. 'We' identity dominates 'I' identity.",
+    "uncertainty_avoidance": "Mixed scores: Japan 92 (very high), China 30 (low), South Korea 85 (high), India 40 (low). High UAI cultures prefer structured processes and detailed planning; low UAI cultures are more adaptable and open to ambiguity.",
+    "long_term_orientation": "Average 87-100 across major Eastern markets (South Korea 100, Japan 88, China 87). Extreme long-term orientation with patience for delayed rewards, emphasis on persistence, and comfort with extended timelines."
+  },
+  "sources": [
+    "Hofstede Insights (hofstede-insights.com) - Country comparison data",
+    "Meyer, Erin. 'The Culture Map: Breaking Through the Invisible Boundaries of Global Business' (2014)",
+    "Harvard Business Review - 'Navigating the Cultural Minefield' (2015)",
+    "ScienceDirect Topics - 'Guanxi and Business Relationships in Chinese Context'",
+    "McKinsey Global Institute - Cross-cultural business relationship research",
+    "Success Across Cultures - 'High Context vs. Low Context Communication' (2024)"
+  ],
+  "confidence": "high",
+  "last_updated": "2026-02",
+  "consolidated_from": "TC_T1_Eastern.json",
+  "consolidation_date": "2026-02-21",
+  "review_status": "pending_human_review"
+}

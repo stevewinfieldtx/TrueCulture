@@ -1,0 +1,74 @@
+{
+  "tier": 2,
+  "region": "New Zealand",
+  "inherits_from_tier1": "Western",
+  "regional_overrides": [
+    {
+      "dimension": "communication_style",
+      "override": "Direct but polite and somewhat more reserved than Australia. Kiwis value honesty and transparency but deliver it with consideration. Humor, including self-deprecating humor, is common for rapport-building. Communication is less confrontational than Australia; evasive language is not appreciated, but directness is softened with politeness [citation:3][citation:8].",
+      "business_implication": "Be direct but polite. Use clear, concise language without unnecessary jargon. Engage in light humor to build connection, but be sensitive to context. Listen actively and allow others to finish speaking. Do not mistake politeness for lack of directness."
+    },
+    {
+      "dimension": "hierarchy_and_authority",
+      "override": "Flat hierarchy and egalitarian, similar to Australia but with a slightly more formal respect for roles. Managers are approachable with 'open door' policies. Decisions are often made collaboratively, though senior leadership has final authority. Respect is earned through competence, not title alone [citation:3][citation:6].",
+      "business_implication": "Use first names, but show appropriate respect for experience and leadership. Contribute ideas regardless of level—input is valued. Create inclusive, collaborative decision-making processes. Do not expect rigid deference to titles."
+    },
+    {
+      "dimension": "trust_architecture",
+      "override": "Relationship-based trust built on integrity and reliability. Kiwis value authenticity and keeping promises. While less relationship-intensive than Asian cultures, personal connection and trust are essential for long-term partnerships. Business relationships extend to social connection over time [citation:3][citation:6].",
+      "business_implication": "Focus on building trust through consistent, ethical behavior. Be reliable and deliver on commitments. Engage in casual social interaction (coffee, informal chats) to strengthen bonds. Demonstrate genuine interest in people, not just transactions."
+    },
+    {
+      "dimension": "time_orientation",
+      "override": "Monochronic with strong work-life balance values. Punctuality is expected and signals respect. Meetings are generally focused and efficient, with agendas common. However, the culture strongly prioritizes family and personal time—excessive overwork is not seen positively [citation:3][citation:6].",
+      "business_implication": "Be on time for meetings. Keep meetings focused and productive. Respect personal boundaries—avoid after-hours communication unless urgent. Demonstrate that you value work-life balance as Kiwis do. Longer workdays are not necessarily seen as more productive."
+    },
+    {
+      "dimension": "cultural_influences",
+      "override": "Unique blend of Māori (indigenous) and Pākehā (European) traditions. Māori concepts like mana (prestige/authority), kaitiakitanga (guardianship/stewardship), and whanaungatanga (relationships/belonging) influence business culture, especially in organizations engaging with Māori communities or emphasizing sustainability [citation:3][citation:6].",
+      "business_implication": "Learn about Māori cultural concepts if doing business in NZ. Show respect for te ao Māori (Māori worldview). Acknowledge the Treaty of Waitangi as foundational to NZ identity. Sustainability and community responsibility (kaitiakitanga) are increasingly important business values."
+    }
+  ],
+  "dominant_cultures_included": [
+    "New Zealand"
+  ],
+  "significant_intra_regional_variations": [
+    {
+      "subgroup": "Māori Business Culture",
+      "variation": "Māori business contexts emphasize collectivism, relationship-building (whanaungatanga), and respect for elders and tradition. Decision-making may involve community consultation. Mana (prestige/authority) is important and must be respected. Cultural protocols (pōwhiri—formal welcome, mihi—greetings) may be part of business engagement [citation:3][citation:6].",
+      "business_relevance": "When engaging with Māori organizations, expect formal cultural protocols. Show respect for elders and tradition. Invest in relationship-building with the community, not just individuals. Understand that decisions may involve collective input."
+    },
+    {
+      "subgroup": "Auckland vs. Regional NZ",
+      "variation": "Auckland is the commercial capital—more diverse, fast-paced, and internationally connected. Regional areas (South Island, provinces) are more relationship-dependent, slower-paced, and traditional. Work-life balance emphasis may be even stronger outside major centers [citation:3][citation:4].",
+      "business_relevance": "In Auckland, expect a faster, more diverse business environment. In regional areas, invest more in personal relationship-building and be patient with a slower pace. 25% of Kiwis live outside major metro areas—distribution strategies must account for this."
+    },
+    {
+      "subgroup": "Australia Comparison",
+      "variation": "Research shows NZ workplaces rate higher than Australian ones on fairness, inclusivity, and management honesty. NZ organizations are seen as 'a little bit ahead of the curve' in treating employees as central to company success. Kiwis are 5% more likely to say management is honest and ethical [citation:1][citation:9].",
+      "business_relevance": "Do not assume NZ business culture is identical to Australia. NZ workplaces may have higher expectations of fairness and inclusivity. Employee treatment and psychological safety are particularly valued. Be aware that Kiwis notice and resent being treated as 'Australia-lite' [citation:4]."
+    }
+  ],
+  "business_culture_summary": "New Zealand business culture blends Western directness with Māori cultural values and a strong emphasis on work-life balance. Communication is direct but polite, hierarchy is flat, and trust is built through integrity and reliability. The culture values fairness, inclusivity, and community responsibility (kaitiakitanga). Māori concepts like mana and whanaungatanga influence business, especially in organizations engaging with indigenous communities. NZ workplaces rate higher on fairness and employee treatment than Australian counterparts. Success requires authenticity, respect for cultural protocols, and genuine commitment to work-life balance. Never treat NZ as simply an extension of Australia.",
+  "common_western_mistakes_in_this_region": [
+    "Treating New Zealand as 'Australia-lite'—Kiwis strongly resent this",
+    "Ignoring Māori cultural protocols and concepts",
+    "Being too aggressive or self-promotional (humility is valued)",
+    "Not respecting work-life balance—expecting after-hours responses",
+    "Assuming directness means the same as Australian bluntness (NZ is more polite)",
+    "Overlooking the importance of sustainability and community responsibility",
+    "Not understanding the Treaty of Waitangi and its contemporary significance",
+    "Pushing for decisions without building relationship trust",
+    "Being late or unprepared for meetings",
+    "Assuming all NZ businesses operate the same way (Māori vs. Pākehā, urban vs. regional)"
+  ],
+  "sources": [
+    "Rivermate - Cultural Considerations in New Zealand ",
+    "Scoop - Great Place To Work Study Australia/NZ Comparison ",
+    "1News - Australia vs NZ Workplace Culture Comparison ",
+    "Inside Retail - NZ Market Nuances for Australian Retailers ",
+    "Texas A&M Study Abroad - Business Culture Reflections on NZ "
+  ],
+  "confidence": "high",
+  "last_updated": "2026-02"
+}

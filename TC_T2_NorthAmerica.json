@@ -1,0 +1,90 @@
+{
+  "tier": 2,
+  "region": "North America",
+  "inherits_from_tier1": "Western",
+  "regional_overrides": [
+    {
+      "dimension": "communication_style",
+      "override": "All three countries are low-context and direct, but with variations. US is most direct and informal—first names immediately, casual dress codes common. Canada is similarly direct but more diplomatic and reserved—indirect criticism, consensus-seeking language. Mexico is direct by Latin American standards but more indirect than US/Canada—politeness and harmony preservation matter.",
+      "business_implication": "In US, get to the point quickly in meetings and emails. In Canada, frame direct messages with diplomatic language. In Mexico, invest in personal conversation before business and read between the lines for disagreement signals."
+    },
+    {
+      "dimension": "hierarchy_and_authority",
+      "override": "US has low power distance (40) with flat structures but clear decision authority. Canada is even more egalitarian with consensus-driven decision-making. Mexico has high power distance (81) with centralized decision-making at senior levels—hierarchy is explicit and respected.",
+      "business_implication": "In US, engage multiple levels but know who decides. In Canada, build consensus across team before senior presentation. In Mexico, identify the actual decision-maker (often not in the room) and respect formal titles and authority structures."
+    },
+    {
+      "dimension": "identity_frame",
+      "override": "US is most individualistic (91)—personal achievement, self-promotion, individual recognition expected. Canada is individualistic (80) but with stronger collective responsibility ethos. Mexico is collectivist (30)—family and group loyalty supersede individual achievement, personalismo is central.",
+      "business_implication": "In US, emphasize individual career advancement and personal achievement in sales. In Canada, balance individual and team recognition. In Mexico, emphasize collective benefit, family value, and build personal relationships before discussing business merits."
+    },
+    {
+      "dimension": "time_orientation",
+      "override": "US and Canada are monochronic—punctuality is respect, schedules are firm, 'time is money.' Mexico is more polychronic—relationships take precedence over schedules, flexibility is valued, 'mañana' reflects cultural time perception.",
+      "business_implication": "In US/Canada, start meetings on time, end on time, respect schedules strictly. In Mexico, build buffer time into schedules, relationship conversations may extend meetings, patience with timelines is essential."
+    },
+    {
+      "dimension": "trust_architecture",
+      "override": "US and Canada are transactional—contracts are binding, credentials and track record open doors, institutional trust is high. Mexico is relational—personal connections (personalismo) and family networks are prerequisite for business trust, contracts are starting points for relationship.",
+      "business_implication": "In US/Canada, strong proposals and credentials can advance deals quickly. In Mexico, expect extended relationship-building phase, personal introductions are essential, family connections matter significantly."
+    }
+  ],
+  "dominant_cultures_included": [
+    "United States",
+    "Canada",
+    "Mexico"
+  ],
+  "significant_intra_regional_variations": [
+    {
+      "subgroup": "United States - Speed and Individualism",
+      "variation": "Most individualistic (91), direct, informal, and fast-paced. 'Time is money' mentality. Low power distance (40) with flat structures but clear decision-makers. Startup culture (Silicon Valley) vs. enterprise culture (Fortune 500) creates significant sub-cultural variation. Regional differences: East Coast more formal and direct, West Coast more casual and innovation-focused, Midwest more relationship-oriented.",
+      "business_relevance": "Adapt pitch to startup vs. enterprise context—startups value speed, innovation, cultural fit; enterprises value security, compliance, proven ROI. Regional adaptation: East Coast—formal, efficiency-focused; West Coast—casual, mission-driven; South—relationship and hospitality-oriented."
+    },
+    {
+      "subgroup": "Canada - Consensus and Diplomacy",
+      "variation": "Individualistic (80) like US but more reserved and consensus-oriented. Lower power distance than US, more egalitarian. Communication is direct but diplomatic—criticism is softened, disagreement is framed carefully. Strong work-life balance culture. Multiculturalism is official policy and business reality.",
+      "business_relevance": "Build consensus before pushing for decisions. Frame direct messages diplomatically. Respect work-life boundaries. Multicultural teams require inclusive approaches—Toronto/Vancouver are highly diverse markets."
+    },
+    {
+      "subgroup": "Mexico - Relationship and Hierarchy",
+      "variation": "Collectivist (30), high power distance (81), relationship-first (personalismo). Family is central to business—many family-owned enterprises. Hierarchy is explicit with centralized decision-making. Communication is more indirect than US/Canada—'yes' may mean acknowledgment not agreement. Time is flexible, relationships take precedence over schedules.",
+      "business_relevance": "Invest heavily in relationship-building before commercial discussions. Identify actual decision-makers (often family patriarch/matriarch). Respect titles and formal address. Build buffer time into schedules. Personal introductions through trusted networks are essential."
+    },
+    {
+      "subgroup": "US Sub-culture: Startup vs. Enterprise",
+      "variation": "Startup culture: Flat, fast, informal, mission-driven, 'move fast and break things,' equity compensation, cultural fit paramount, failure is learning. Enterprise culture: Structured, process-driven, risk-averse, compliance-focused, job security valued, formal titles matter, proven track record required.",
+      "business_relevance": "Selling to startups: Emphasize speed, innovation, competitive advantage, cultural alignment. Selling to enterprises: Emphasize security, compliance, proven ROI, risk mitigation, reference customers. Marketing, sales approach, and product messaging must adapt to target segment."
+    }
+  ],
+  "business_culture_summary": "North America shares Western low-context, direct communication foundation but with significant variation. US is fastest, most individualistic, and informal with startup/enterprise sub-cultures. Canada is most consensus-oriented and diplomatic. Mexico is relationship-first with high hierarchy—more similar to Latin America than to US/Canada in key dimensions. USMCA trade integration masks significant cultural differences that affect business approach. US: credentials open doors quickly. Canada: consensus-building precedes decisions. Mexico: personal relationships are prerequisite for any commercial discussion.",
+  "common_western_mistakes_in_this_region": [
+    "Treating US, Canada, and Mexico as culturally similar—Mexico requires fundamentally different approach (relationship-first, high hierarchy)",
+    "Applying US speed expectations to Mexico—rushing relationship-building signals disrespect",
+    "Applying Canadian consensus-seeking to US decisions—Americans expect faster, more decisive action",
+    "Ignoring US startup vs. enterprise sub-culture differences—same pitch fails across both segments",
+    "Bypassing Mexican hierarchy—centralized decision-making requires identifying actual authority",
+    "Misreading Mexican 'yes' as agreement—may be politeness/harmony preservation",
+    "Assuming Canadian politeness means agreement—Canadians may soften criticism that Americans would state directly",
+    "Underestimating regional US differences—East Coast formality vs. West Coast casualness vs. South relationship-focus"
+  ],
+  "hofstede_anchors": {
+    "usa": "PDI: 40 (low), IDV: 91 (very high), MAS: 62 (high), UAI: 46 (medium-low), LTO: 29 (short-term)",
+    "canada": "PDI: 39 (low), IDV: 80 (high), MAS: 52 (medium), UAI: 48 (medium-low), LTO: 36 (short-term)",
+    "mexico": "PDI: 81 (very high), IDV: 30 (collectivist), MAS: 69 (high), UAI: 82 (high), LTO: 24 (very short-term)"
+  },
+  "sources": [
+    "Hofstede Insights - Country comparison data for USA, Canada, Mexico",
+    "LinkedIn/Paul Heller - 'Navigating Business Culture: Comparing US, Canadian, and Mexican Workplaces' (2023)",
+    "Global Business Culture - 'What You Need to Know about Business Culture in Mexico'",
+    "Commisceo Global - 'Mexico Management Culture Guide'",
+    "MentorCruise - 'Corporate vs. Startup: Work Cultures'",
+    "Ramotion - 'Startup Culture vs. Corporate Culture'",
+    "Michael Page - 'Startup vs. Corporate: Which is Right for You?'",
+    "Cyborlink - Geert Hofstede Analysis for Mexico"
+  ],
+  "confidence": "high",
+  "last_updated": "2026-02",
+  "consolidated_from": "TC_T2_NorthAmerica.json",
+  "consolidation_date": "2026-02-21",
+  "review_status": "pending_human_review"
+}

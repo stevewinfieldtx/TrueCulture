@@ -1,0 +1,235 @@
+{
+  "tier": 3,
+  "country": "United States",
+  "inherits_from_region": "North America",
+  "inherits_from_tier1": "Western",
+  "tier3_overrides": [
+    {
+      "dimension": "communication_style",
+      "country_norm": "Direct, explicit, and efficient. 'Say what you mean, mean what you say.' Low-context communication where meaning is in the words. Brief pleasantries then to the point. Email subject lines must be specific and actionable. Interruptions in meetings common and not rude. Disagreement expressed directly but professionally.",
+      "business_implication": "Get to the point quickly in emails and meetings. State the ask clearly in first paragraph. Use specific, actionable subject lines. Expect and engage in direct disagreement. Don't read too much into brevity—it's efficiency, not rudeness.",
+      "wrong_example": "A Japanese executive sends a carefully crafted email with indirect phrasing and context-building opening to a US prospect. The American recipient, accustomed to direct communication, interprets the email as evasive or unclear and doesn't respond. The Japanese executive's high-context approach, appropriate in Asia, fails in the US low-context environment where clarity and brevity are valued."
+    },
+    {
+      "dimension": "hierarchy_and_authority",
+      "country_norm": "Low power distance (Hofstede 40) with flat structures in practice, though clear decision authority exists. First names common from first meeting. Titles matter less than expertise and results. Junior employees expected to contribute ideas. 'Best idea wins' culture in most companies.",
+      "business_implication": "Engage all levels simultaneously—don't wait for senior-only meetings. Expect junior team members to speak up. Merit and expertise command respect regardless of age. Decision-makers may be accessible without extensive protocol.",
+      "wrong_example": "A Korean sales director insists on meeting only with C-level executives, refusing to engage with mid-level managers. The American company, operating on meritocratic norms, is offended by the hierarchical approach and perceives the Korean director as elitist. The deal stalls because the Korean approach bypassed the actual decision-makers who were mid-level managers with budget authority."
+    },
+    {
+      "dimension": "regional_variation",
+      "country_norm": "East Coast (NYC, Boston): Fast, direct, efficiency-driven, formal, time-is-money mentality. West Coast (SF, LA): Casual, mission-driven, innovation-focused, relationship-building before business. Midwest: Relationship-driven, community-focused, personal trust, modest. South: Polite, hospitable, 'sir/ma'am,' relationship-important but can decide quickly once trust established.",
+      "business_implication": "East Coast: Fast pitches, efficiency focus, minimal small talk. West Coast: Mission alignment, cultural fit, innovation story. Midwest: Relationship investment, community involvement, personal trust-building. South: Politeness, hospitality, relationship before business but faster decisions than international norms.",
+      "wrong_example": "A European company uses the same casual, mission-driven pitch developed for Silicon Valley when meeting with NYC financial services firms. The East Coast executives, accustomed to fast, efficiency-focused meetings, are frustrated by the extended relationship conversation and lack of direct ROI discussion. The pitch fails because it wasn't adapted to East Coast directness and speed expectations."
+    },
+    {
+      "dimension": "startup_vs_enterprise",
+      "country_norm": "Startup culture: Flat, fast, informal, mission-driven, 'move fast and break things,' equity compensation, cultural fit paramount, failure is learning, speed over process. Enterprise culture: Structured, process-driven, risk-averse, compliance-focused, security paramount, proven ROI required, longer sales cycles, multiple stakeholders.",
+      "business_implication": "Selling to startups: Emphasize speed, innovation, competitive advantage, cultural alignment, founder-to-founder connection. Selling to enterprises: Emphasize security, compliance, proven ROI, risk mitigation, reference customers, detailed case studies, stakeholder alignment.",
+      "wrong_example": "A B2B SaaS company uses the same product-led, self-serve approach for both startups and Fortune 500 enterprises. The startup segment converts well. The enterprise segment, requiring security reviews, procurement processes, and stakeholder alignment, never converts. The company concludes 'enterprises don't want our product' rather than recognizing their failure to adapt to enterprise buying process."
+    }
+  ],
+  "digital_communication": {
+    "email_tone": {
+      "norm": "Direct but friendly. Brief pleasantries then to the point. Clear ask in first paragraph. Specific, actionable subject lines. Professional but not overly formal. First names common.",
+      "business_implication": "Get to the point quickly. State the ask clearly. Use specific subject lines with dates/actions. Friendly but efficient tone. First name acceptable unless very senior.",
+      "example": "Proper: 'Hi Sarah, Thanks for connecting. I'm reaching out about the Q3 partnership opportunity we discussed. Could we schedule 30 minutes next week to review the proposal? Best, John'"
+    },
+    "preferred_channels": {
+      "norm": "Email primary for business. Slack/Teams for internal. LinkedIn for professional networking. Phone for urgent matters. Video calls (Zoom) standard for remote meetings. Text only for established relationships.",
+      "business_implication": "Email for formal proposals and documentation. LinkedIn for initial outreach. Video calls for meetings—camera on expected. Phone only when time-sensitive. Don't text for business unless relationship established.",
+      "example": "Initial contact via LinkedIn: 'Hi [Name], I came across your profile and noticed your work in [field]. I'd love to connect and learn more about your approach to [topic].' Follow up via email for detailed discussion."
+    },
+    "response_time_expectations": {
+      "norm": "Email: 24 hours business standard. Urgent: Same day. Slack: Hours. Text: Immediate for established relationships. Decision-making: Varies by company size—startups fast (days), enterprise slower (weeks-months).",
+      "business_implication": "Respond to emails within 24 hours. Use out-of-office when unavailable. For enterprise sales, expect longer cycles with multiple touchpoints. Follow up weekly maximum unless urgent.",
+      "example": "Follow-up cadence: Day 3: 'Hi, wanted to follow up on my email below.' Day 7: 'Hi, checking in on the proposal.' Day 14: 'Hi, wanted to see if you have any questions.'"
+    },
+    "formality_level": {
+      "norm": "Low to medium formality. First names common from first meeting. Titles used in very formal contexts or with very senior executives. Casual dress in tech, more formal in finance/law.",
+      "business_implication": "First name is default. Use Mr./Ms. only if explicitly preferred or very senior/traditional industry. Match dress code to industry—tech casual, finance formal.",
+      "example": "Email: 'Hi Jennifer,' (not 'Dear Ms. Smith' unless very formal context). Meeting: 'Hi, I'm John' (handshake)."
+    },
+    "marketing_copy_style": {
+      "norm": "Benefit-focused, clear value proposition, social proof (reviews, testimonials), urgency/scarcity tactics work (FOMO), competitive comparisons acceptable, data-driven claims, individual empowerment messaging.",
+      "business_implication": "Lead with benefits, not features. Use customer testimonials and ratings. Create urgency with limited-time offers. Compare to competitors directly. Quantify results with data. Speak to individual achievement.",
+      "example": "Effective: 'Join 50,000+ professionals who've increased productivity by 40%. Limited time: 30% off your first year.'"
+    },
+    "visual_preferences": {
+      "norm": "Clean, modern design. Individual achievement imagery. Diversity representation important. Bright, optimistic colors. Minimal text on visuals. Product-focused screenshots.",
+      "business_implication": "Use clean, modern UI in screenshots. Show diverse individuals. Bright, positive color palette. Limit text on images. Focus on product experience.",
+      "example": "App Store screenshots showing diverse professionals using app, clean UI, bright colors, minimal text overlays, clear value demonstration."
+    },
+    "call_to_action_style": {
+      "norm": "Direct CTAs work well. 'Get Started,' 'Try Free,' 'Buy Now' all effective. Urgency tactics (limited time, countdown timers) effective. Free trials and freemium models standard.",
+      "business_implication": "Use clear, action-oriented CTAs. Create urgency with time-limited offers. Offer free trials to reduce friction. Freemium models effective for user acquisition.",
+      "example": "Effective CTA: 'Start Your Free 14-Day Trial' or 'Get Started in 2 Minutes' with countdown timer for limited offer."
+    }
+  },
+  "offline_behavioral": {
+    "greetings_and_titles": {
+      "norm": "Firm handshake, eye contact, smile. First names from first meeting. Business card exchange casual—may not even exchange cards in tech. Titles on cards but not emphasized in conversation.",
+      "business_implication": "Firm handshake, eye contact. Introduce with first name. Business cards optional in tech, still common in traditional industries. Don't obsess over card etiquette.",
+      "specific_protocols": [
+        "Firm handshake",
+        "Eye contact",
+        "Smile",
+        "First name basis",
+        "Business card optional (tech)"
+      ],
+      "taboos": [
+        "Weak handshake",
+        "Avoiding eye contact",
+        "Overly formal titles",
+        "Bowing or excessive deference",
+        "Two-handed card exchange (unnecessary)"
+      ]
+    },
+    "business_meetings": {
+      "norm": "Start on time, end on time. Brief small talk (5-10 min) then to agenda. Interruptions common and acceptable. Multi-tasking (checking phone) common. Decisions can happen in meeting if decision-maker present.",
+      "business_implication": "Be punctual. Have clear agenda. Get to business quickly. Don't be offended by interruptions or multi-tasking. Push for decision if decision-maker in room.",
+      "specific_protocols": [
+        "Start on time",
+        "Brief small talk",
+        "Clear agenda",
+        "Get to point quickly",
+        "Expect interruptions"
+      ],
+      "taboos": [
+        "Being late without notice",
+        "Extended small talk",
+        "No agenda",
+        "Taking offense at interruptions",
+        "Expecting consensus-building time"
+      ]
+    },
+    "negotiations": {
+      "norm": "Direct and efficient. Positions stated clearly. Expect some back-and-forth but generally faster than international norms. Win-win framing works. Legal review standard for significant deals.",
+      "business_implication": "State your position clearly. Expect direct counter-offers. Negotiate efficiently—don't drag out. Frame as win-win. Build in time for legal review.",
+      "specific_protocols": [
+        "State position clearly",
+        "Expect direct counter-offers",
+        "Efficient timeline",
+        "Win-win framing",
+        "Legal review buffer"
+      ],
+      "taboos": [
+        "Vague positioning",
+        "Excessive back-and-forth",
+        "Relationship delay tactics",
+        "Win-lose framing",
+        "Skipping legal review"
+      ]
+    },
+    "dining_and_entertainment": {
+      "norm": "Business meals common but efficient. Lunch meetings popular. Splitting bill (Dutch) common unless host explicitly paying. Business can be discussed during meal. Alcohol acceptable but not required.",
+      "business_implication": "Accept meal invitations. Lunch efficient for business. Expect to split unless senior/host. Business discussion acceptable. Alcohol optional.",
+      "specific_protocols": [
+        "Accept meal invitations",
+        "Lunch is efficient",
+        "Split bill unless host",
+        "Business discussion acceptable",
+        "Alcohol optional"
+      ],
+      "taboos": [
+        "Expecting host to always pay",
+        "Extended purely social meals",
+        "Drinking excessively",
+        "Discussing politics/religion"
+      ]
+    },
+    "gift_giving": {
+      "norm": "Not common in business. May be seen as inappropriate or bribery concern. Company swag acceptable. Holiday cards acceptable. No strong gift-giving culture in business.",
+      "business_implication": "Avoid significant gifts. Company-branded items acceptable. Holiday cards fine. Focus on relationship, not gift exchange. Be aware of company gift policies.",
+      "specific_protocols": [
+        "Company swag acceptable",
+        "Holiday cards fine",
+        "Avoid significant gifts",
+        "Check company policies"
+      ],
+      "taboos": [
+        "Expensive gifts",
+        "Personal gifts",
+        "Gifts that could appear as bribery",
+        "Expecting gift exchange"
+      ],
+      "color_and_number_symbolism": "Minimal cultural significance in US business. General preferences: Blue (trust), Green (money/growth), but no strong taboos."
+    },
+    "relationship_building": {
+      "norm": "Professional relationships built through shared work and mutual value. 'Grab coffee' culture for networking. LinkedIn connections standard. Relationships develop through demonstrated competence and reliability.",
+      "business_implication": "Build relationships through professional interaction. Offer value first. 'Coffee meetings' for networking. Maintain LinkedIn connections. Demonstrate competence to build trust.",
+      "specific_protocols": [
+        "Professional relationship focus",
+        "Offer value first",
+        "Coffee meetings for networking",
+        "LinkedIn connections",
+        "Demonstrate competence"
+      ],
+      "long_term_maintenance": "Relationships maintained through periodic check-ins, sharing relevant content, occasional coffee catch-ups, and mutual professional support. Less intensive than Asian relationship maintenance."
+    }
+  },
+  "generational_variation": "Gen Z and millennials more casual, digital-native, value-driven (ESG matters), work-life balance focused. Gen X and boomers more traditional, face-to-face preference, loyalty-focused. Tech industry most generationally progressive—flatter, faster, more casual. Traditional industries (finance, law, manufacturing) maintain more traditional norms across generations.",
+  "urban_rural_variation": "Major metros (NYC, SF, Chicago, LA) most international, diverse, fast-paced. Tech hubs (SF, Seattle, Austin) most progressive. Secondary cities more traditional but still American business norms. Rural areas more relationship-focused, slower pace, traditional values.",
+  "app_store_psychology": {
+    "consumer_behavior": "Americans respond to social proof (ratings, reviews), FOMO (limited-time offers), and clear value propositions. Free trials and freemium models reduce friction. Subscription fatigue growing but still effective. Privacy concerns increasingly important.",
+    "conversion_factors": [
+      "High ratings and review count",
+      "Clear benefit in first screenshot",
+      "Free trial or freemium option",
+      "Social proof (user count, testimonials)",
+      "Clear pricing",
+      "Privacy transparency"
+    ],
+    "effective_ctas": [
+      "Start Free Trial",
+      "Get Started",
+      "Download Free",
+      "Try for Free",
+      "Join [Number] Users"
+    ],
+    "screenshot_best_practices": [
+      "Clean, modern UI",
+      "Diverse users shown",
+      "Clear value proposition",
+      "Minimal text",
+      "Bright, optimistic colors",
+      "Social proof elements"
+    ]
+  },
+  "enterprise_sales_culture": {
+    "decision_making_unit": "Multiple stakeholders: End Users, Champions, Economic Buyers, Technical Buyers, Financial Approvers. Average 6-10 people for enterprise deals. Champion critical for internal navigation.",
+    "sales_cycle": "SMB: 30-90 days. Mid-market: 3-6 months. Enterprise: 6-18 months. Complex deals can extend longer.",
+    "key_success_factors": [
+      "Identify and cultivate champion",
+      "Map all stakeholders early",
+      "Demonstrate clear ROI",
+      "Provide security/compliance documentation",
+      "Reference customers in similar industry",
+      "Pilot programs for proof of value"
+    ],
+    "common_mistakes": [
+      "Selling to single stakeholder",
+      "Underestimating legal/security review time",
+      "Lack of ROI quantification",
+      "No reference customers",
+      "Ignoring technical buyer concerns"
+    ]
+  },
+  "sources": [
+    "Hofstede Insights - USA scores (PDI 40, IDV 91, MAS 62, UAI 46, LTO 29)",
+    "Berlitz - 'American Work Culture and Business Etiquette' (2023)",
+    "USA Accelerator - 'Regional Differences in U.S. Business Communication' (2026)",
+    "Foothold America - 'American Business Etiquette Guide' (2025)",
+    "UnboundB2B - 'Enterprise vs SMB Sales' (2025)",
+    "Outreach.io - 'How to Find Decision Makers in Complex Sales'",
+    "Traction Complete - 'Mapping the B2B Buying Committee' (2025)",
+    "Studio Mosaic - 'Psychology of In-App Purchases' (2023)",
+    "Purdue OWL - Email Etiquette",
+    "Speakeasy Inc - Business Communication Standards"
+  ],
+  "confidence": "high",
+  "last_updated": "2026-02",
+  "consolidated_from": "TC_T3_USA.json",
+  "consolidation_date": "2026-02-21",
+  "review_status": "pending_human_review"
+}

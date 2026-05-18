@@ -1,0 +1,189 @@
+{
+  "tier": 3,
+  "country": "United States",
+  "inherits_from_region": "North America",
+  "inherits_from_tier1": "Western",
+  "tier3_overrides": [
+    {
+      "dimension": "communication_style",
+      "country_norm": "Even within the direct Western frame, the US is exceptionally direct and informal. Clarity and conciseness are prioritized over politeness or preamble. 'Getting to the point' is a sign of respect for the other person's time [citation:1][citation:6].",
+      "business_implication": "In emails and meetings, state your purpose in the first two sentences. Lengthy context-building or indirect language will be interpreted as uncertainty or lack of preparation. Do not be offended by blunt feedback or questions.",
+      "wrong_example": "A German executive writes a detailed, structured email outlining the background before making a request. The American recipient skims the first paragraph, misses the point, and asks 'So what do you want?' The German feels unheard and frustrated."
+    },
+    {
+      "dimension": "hierarchy_and_authority",
+      "country_norm": "The US is more egalitarian than many Western cultures. Hierarchy is often invisible, and 'open door' policies are common. Respect is earned through performance, not title or age [citation:1][citation:6].",
+      "business_implication": "Use first names immediately, even with senior leaders. Do not be surprised if a junior employee challenges your idea in a meeting—this is seen as engagement, not insubordination. Your authority must be demonstrated through competence, not claimed by position.",
+      "wrong_example": "A Brazilian manager, accustomed to formal hierarchy, expects deference from their American team. When a team member offers a dissenting opinion in a meeting, the manager perceives it as a challenge to their authority, while the American saw it as contributing to a better outcome."
+    },
+    {
+      "dimension": "time_orientation",
+      "country_norm": "Extreme short-term orientation combined with a 'time is money' mindset. Speed is a competitive advantage. Decisions are expected quickly; protracted deliberation signals indecisiveness or lack of authority [citation:1][citation:6].",
+      "business_implication": "Be prepared to make decisions in meetings. If you need to consult others, specify exactly when you will revert. Delays without communication are interpreted as disinterest. In negotiations, moving fast builds momentum and trust.",
+      "wrong_example": "A Japanese firm, following its consensus-building process, takes three weeks to respond to a proposal from a US partner. The Americans assume the deal is dead and move on to a competitor, frustrating the Japanese team who saw the timeline as perfectly reasonable."
+    }
+  ],
+  "digital_communication": {
+    "email_tone": {
+      "norm": "Concise, direct, and action-oriented. Salutations are brief ('Hi John'), and the purpose is stated immediately. Long, formal emails are often skimmed or ignored [citation:1].",
+      "business_implication": "Structure emails for scanning: short paragraphs, bullet points, and clear calls to action. Put the most important information in the subject line and first sentence.",
+      "example": "Subject: Proposal feedback needed by Friday. Hi team, attached is the draft proposal. Please review Sections 3 and 4 and add your comments by EOD Friday. Thanks, Mark"
+    },
+    "preferred_channels": {
+      "norm": "Email remains primary for formal communication, but Slack/Teams has replaced internal email in many companies. Text messaging is common for urgent or informal business communication [citation:6].",
+      "business_implication": "Ask new contacts their preferred channel. For quick questions, a text or Slack message is often faster and welcomed. Do not assume everyone checks email after hours.",
+      "example": "Following up a sent email with a brief LinkedIn message or text to ensure it was received is acceptable and common."
+    },
+    "response_time_expectations": {
+      "norm": "Fast. Within 24 hours for email is standard; sooner is better. For Slack/Teams, responses within a few hours (or minutes during work hours) are expected [citation:6].",
+      "business_implication": "Acknowledge receipt even if you cannot respond fully. Silence is interpreted as ignoring the sender. Set up automated out-of-office replies for any absence longer than a day.",
+      "example": "If you receive an email on Friday afternoon and cannot respond until Monday, a brief 'Got this, will respond Monday' is appreciated and prevents follow-up emails."
+    },
+    "formality_level": {
+      "norm": "Low. First names are universal. 'Please' and 'thank you' are used but in a casual, unceremonious way.",
+      "business_implication": "Err on the side of informality unless you are in a highly traditional industry (law, finance). Overly formal language ('Dear Sir,' 'I hereby request') feels stiff and outdated.",
+      "example": "Opening an email to a new contact with 'Dear Mr. Smith' is fine, but switching to 'Hi John' after the first reply is expected."
+    },
+    "marketing_copy_style": {
+      "norm": "Direct, benefit-oriented, and urgent. Use active voice and clear calls to action. Emotional appeals focus on individual success, fear of missing out (FOMO), and immediate gratification [citation:6].",
+      "business_implication": "Test headlines that promise a specific benefit or solve a pain point. 'You' language is powerful. Avoid vague or overly clever copy that does not clearly state the value proposition.",
+      "example": "Headline A (weak): 'Innovative Solutions for Modern Enterprises.' Headline B (strong): 'Double Your Sales Pipeline in 30 Days.'"
+    },
+    "visual_preferences": {
+      "norm": "Clean, modern, and professional. Photos of diverse, smiling people are common. Text should be legible and not overly dense. White space is valued [citation:6].",
+      "business_implication": "Avoid cluttered designs. Use high-quality photography showing people in authentic work or lifestyle settings. Bright, bold colors can be effective but should align with brand identity.",
+      "example": "A landing page with a hero image of a diverse team collaborating, a clear headline, and a bright orange 'Get Started' button."
+    },
+    "call_to_action_style": {
+      "norm": "Direct and urgent. Use imperative verbs: 'Buy Now,' 'Get Started,' 'Download the Guide,' 'Schedule a Demo.' Time-limited offers ('Today only') are common and effective [citation:6].",
+      "business_implication": "Do not bury the CTA. Make it visually prominent. Test different action-oriented verbs. Give the user a clear reason to act now, not later.",
+      "example": "A/B testing 'Start Free Trial' vs. 'Try It Free'—the more direct, active version typically converts better."
+    }
+  },
+  "offline_behavioral": {
+    "greetings_and_titles": {
+      "norm": "Handshake is standard, firm and brief. Eye contact is direct and held. First names are used immediately, even with senior people. Titles like 'Mr.' or 'Ms.' are dropped quickly [citation:1].",
+      "business_implication": "Offer a firm handshake and make eye contact. Introduce yourself by first name. If someone says 'Call me [first name],' they mean it. Do not continue using titles after being invited to do otherwise.",
+      "specific_protocols": [
+        "Handshake with eye contact",
+        "Introduce yourself with first and last name",
+        "Expect to be called by your first name immediately"
+      ],
+      "taboos": [
+        "Standing too close during conversation (maintain arm's length)",
+        "Weak or 'limp' handshake (seen as lack of confidence)",
+        "Avoiding eye contact (seen as dishonest or uninterested)"
+      ]
+    },
+    "business_meetings": {
+      "norm": "Punctuality is mandatory. Small talk is brief (weather, sports, weekend) before moving to agenda. Meetings have clear objectives and expected outcomes. Action items are assigned [citation:1].",
+      "business_implication": "Arrive on time or early. Be prepared to state your purpose. If you are running late, notify immediately. Do not let meetings run over without agreement. End with clear next steps and owners.",
+      "specific_protocols": [
+        "Arrive on time",
+        "Bring a printed or digital agenda if you are leading",
+        "Speak up; participation is expected",
+        "Summarize action items at the end"
+      ],
+      "taboos": [
+        "Being late without notice",
+        "Dominating the conversation without letting others speak",
+        "Checking phone constantly during meeting"
+      ]
+    },
+    "negotiations": {
+      "norm": "Direct, fast-paced, and solution-oriented. Win-win is the ideal, but parties advocate strongly for their position. Verbal agreements are common but always followed by written contracts [citation:1].",
+      "business_implication": "Be prepared to make concessions and counter-offers in real time. Silence or hesitation can be interpreted as weakness or indecision. Get key terms agreed verbally, then move quickly to documentation.",
+      "specific_protocols": [
+        "State your position clearly",
+        "Expect direct questions",
+        "Be ready to decide in the room",
+        "Follow up with written summary immediately"
+      ],
+      "taboos": [
+        "Refusing to budge on any point (seen as unreasonable)",
+        "Bringing up unrelated issues",
+        "Threatening to walk away without clear rationale"
+      ]
+    },
+    "dining_and_entertainment": {
+      "norm": "Business meals are common but often still business-focused. Alcohol is optional; not drinking is accepted. Splitting the bill or alternating who pays is common. Invitations to homes are rare for new business relationships [citation:1].",
+      "business_implication": "Offer to pay if you invited. A simple 'Thank you, I'd be happy to' if someone offers to pay. Business discussion may continue through the meal. Do not drink excessively.",
+      "specific_protocols": [
+        "Wait to be seated or follow host's lead",
+        "Ordering is individual, not shared family-style (usually)",
+        "Tipping 15-20% is expected for good service"
+      ],
+      "taboos": [
+        "Getting intoxicated",
+        "Dominating the conversation with business only",
+        "Not tipping appropriately"
+      ]
+    },
+    "gift_giving": {
+      "norm": "Less common than in many cultures. Small tokens of appreciation are fine, but expensive gifts can make recipients uncomfortable or raise compliance concerns. Company policies on gift limits are common [citation:1].",
+      "business_implication": "When in doubt, skip the gift. A handwritten thank-you note after a meeting is often more appreciated. If you bring a gift from your home country, present it modestly with no expectation.",
+      "specific_protocols": [
+        "Small, thoughtful gifts are best",
+        "Present casually, no elaborate ceremony",
+        "Recipient may open it immediately"
+      ],
+      "taboos": [
+        "Cash or cash equivalents (gift cards over $25 may be problematic)",
+        "Gifts before a decision (could look like bribery)",
+        "Extravagant gifts to government officials (FCPA implications)"
+      ],
+      "color_and_number_symbolism": [
+        "Generally not highly symbolic; red is energetic, green is money/environment, blue is corporate/trust"
+      ]
+    },
+    "relationship_building": {
+      "norm": "Built through successful collaboration, not extensive socializing. Trust is earned by delivering on promises. Networking is valued, but relationships are often pragmatic and goal-oriented [citation:6].",
+      "business_implication": "Focus on delivering results. Follow up after meetings with what you said you would do. Stay in touch via LinkedIn and occasional check-ins, but frequent social calls are not expected.",
+      "specific_protocols": [
+        "Deliver on commitments",
+        "Connect on LinkedIn after meeting",
+        "Occasional email to share relevant article or check in"
+      ],
+      "long_term_maintenance": "Periodic check-ins via email or LinkedIn, especially when roles change or companies announce news. Annual holiday cards are nice but optional."
+    }
+  },
+  "generational_variation": "Younger generations (Millennials, Gen Z) prioritize flexibility, purpose, and work-life balance more than previous generations. They are comfortable with remote work and digital communication. They expect regular feedback and career development opportunities. They are more likely to challenge authority and expect to be heard regardless of tenure [citation:6].",
+  "urban_rural_variation": "Significant. Coastal urban centers (NYC, SF, Boston) are faster-paced, more informal, and more diverse. The South and Midwest may value politeness and relationship-building slightly more, though directness remains. Rural areas may be more traditional and formal in some contexts. Silicon Valley tech culture (hoodies, ping pong tables) is not representative of the whole country [citation:1].",
+  "religion_impact_on_business": "Minimal in most contexts. Religion is generally considered private. Workplaces are secular. Scheduling around religious holidays is accommodated individually, but business continues. The 'Sunday Scaries' (anxiety about Monday) is a cultural phenomenon reflecting the strong work orientation [citation:1].",
+  "common_western_mistakes": [
+    "Assuming all Americans are the same (regional, urban/rural differences matter)",
+    "Over-apologizing or being too deferential, which is perceived as lack of confidence",
+    "Taking informal language as a sign of weak commitment",
+    "Not speaking up in meetings, which is interpreted as having nothing to contribute",
+    "Being too indirect in requests or feedback, leading to confusion",
+    "Assuming relationships are deeper than they are after one good meeting",
+    "Not following up promptly after decisions"
+  ],
+  "hofstede_scores": {
+    "power_distance": 40,
+    "individualism": 91,
+    "masculinity": 62,
+    "uncertainty_avoidance": 46,
+    "long_term_orientation": 26,
+    "indulgence": 68
+  },
+  "priority_applications": [
+    "AppLaunch Pro",
+    "SalesStack AI",
+    "TrueConnect",
+    "NYN Golf",
+    "LifeStages AI"
+  ],
+  "sources": [
+    "Hofstede Insights Country Comparison Tool [citation:8]",
+    "Rivermate - Cultural Considerations in United States of America [citation:1]",
+    "Zolve - A Practical Guide to Navigating American Workplace Culture [citation:6]",
+    "Cultural Atlas - American Business Culture"
+  ],
+  "confidence": "high",
+  "flags": [
+    "Generational shift toward remote work is rapidly changing expectations around communication and hierarchy; this is an evolving area",
+    "Political polarization is increasingly affecting workplace dynamics, especially around diversity and inclusion topics"
+  ],
+  "last_updated": "2026-02"
+}

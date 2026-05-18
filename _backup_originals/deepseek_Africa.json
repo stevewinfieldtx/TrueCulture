@@ -1,0 +1,97 @@
+{
+  "tier": 2,
+  "region": "Africa",
+  "inherits_from_tier1": "Eastern (sub-Saharan) / Western (North Africa - see MENA profile)",
+  "regional_overrides": [
+    {
+      "dimension": "communication_style",
+      "override": "High-context and relationship-dependent. Communication is often indirect, especially around disagreement or refusal, to preserve harmony and save face. Non-verbal cues matter. However, there is significant regional variation: West Africa is more expressive and bold; East Africa is more reserved and subtle. South Africa blends directness (English/Afrikaans influence) with indirectness in Black business contexts [citation:4][citation:8].",
+      "business_implication": "Listen for what is not said. Do not push for direct 'no.' Observe body language and group dynamics. In West Africa, expect more expressive, emotionally engaged communication. In East Africa, be more patient and read subtle cues. In South Africa, adapt to the specific cultural context."
+    },
+    {
+      "dimension": "trust_architecture",
+      "override": "Deeply relationship-based. Trust is built through personal connection, shared time, and community networks. Ubuntu philosophy (collective identity and community interdependence) underlies much of sub-Saharan business culture—individual gain that harms community relationships is culturally suspect. Who you know and who vouches for you is essential [citation:4][citation:8].",
+      "business_implication": "Invest heavily in relationship-building before business. Find trusted local intermediaries. Show genuine interest in community and family. Understand that business decisions may involve community considerations. Demonstrate long-term commitment, not transactional intent."
+    },
+    {
+      "dimension": "hierarchy_and_authority",
+      "override": "Hierarchical across most of the continent. Age, title, and position command respect. Subordinates defer to seniors and may not speak up. Decision-making authority concentrates at the top. However, Ethiopia stands out as more self-confident and participatory, while Kenya/Uganda are more hierarchical with close leadership required [citation:4][citation:8].",
+      "business_implication": "Identify and respect the senior decision-maker. Address people by titles. Do not expect junior staff to voice opinions or make commitments. Create private channels if you genuinely want feedback from all levels. In Ethiopia, be prepared for more confident, participatory discussion."
+    },
+    {
+      "dimension": "time_orientation",
+      "override": "Polychronic and flexible ('Africa time' is a real phenomenon in many markets). Time is viewed as fluid; relationships and the present moment take precedence over rigid schedules. Punctuality is a guideline, not a firm rule. However, foreigners are often held to a higher standard of punctuality [citation:4][citation:8].",
+      "business_implication": "Build significant buffers into schedules. Do not show frustration at delays or schedule changes—this damages relationships. Be patient. However, you as the foreign visitor should still arrive on time. Understand that relationship time is not wasted time."
+    },
+    {
+      "dimension": "identity_frame",
+      "override": "Collectivist. Identity is derived from family, tribe, ethnic group, and community. Ubuntu philosophy ('I am because we are') frames individual success within community context. Loyalty to group outweighs impersonal institutional loyalty. However, urban professionals in major cities are increasingly individualistic [citation:4][citation:8].",
+      "business_implication": "Show respect for community and family ties. Frame business benefits in terms of community impact where appropriate. Recognize that individuals may have multiple loyalties. In urban centers like Lagos, Nairobi, Johannesburg, younger professionals may blend collectivist values with individual ambition."
+    }
+  ],
+  "dominant_cultures_included": [
+    "Nigeria",
+    "South Africa",
+    "Kenya",
+    "Ghana",
+    "Ethiopia",
+    "Tanzania",
+    "Uganda",
+    "Rwanda",
+    "Côte d'Ivoire",
+    "Senegal",
+    "Cameroon",
+    "Angola",
+    "Mozambique",
+    "Zambia",
+    "Zimbabwe",
+    "Botswana",
+    "Namibia",
+    "Mauritius"
+  ],
+  "significant_intra_regional_variations": [
+    {
+      "subgroup": "West Africa (Nigeria, Ghana, Côte d'Ivoire, Senegal)",
+      "variation": "Expressive, bold, and emotionally engaged. Communication is often high-impact, and relationships are built through warmth and social connection. Nigeria is entrepreneurial, fast-moving, and assertive—the continent's largest economy and most dynamic business culture. Ghana is slightly more reserved but still warm and relationship-driven. Status and image matter; luxury and aspirational branding resonate. Decision-making is top-down but influenced by visibility and bold value statements. French-speaking West Africa (Côte d'Ivoire, Senegal) blends French formality with African warmth [citation:8].",
+      "business_relevance": "Lead with bold branding and aspirational messaging. Be prepared for fast-paced, entrepreneurial energy in Nigeria. Invest in personal relationships and social connection. Status signals matter. In French-speaking countries, acknowledge French language and cultural norms."
+    },
+    {
+      "subgroup": "East Africa (Kenya, Tanzania, Uganda, Rwanda, Ethiopia)",
+      "variation": "More reserved, subtle, and relationship-focused. Trust is built through reliability and long-term commitment, not flash. Kenya is the business hub—hierarchical, requiring close leadership, but modernizing rapidly. Tanzania is more relaxed and relationship-driven. Uganda is hierarchical with a 'wait and see' approach. Rwanda is reform-minded, efficient, and increasingly business-friendly. Ethiopia stands out as more self-confident, proud, and participatory [citation:4][citation:8].",
+      "business_relevance": "Emphasize quality, ethics, and local relevance in marketing. Build trust through reliability and consistency. Be patient—relationships take time. In Ethiopia, expect more confident, participatory discussion. Swahili and English both matter; local language efforts (Swahili in Kenya/Tanzania, Amharic in Ethiopia) build trust."
+    },
+    {
+      "subgroup": "Southern Africa (South Africa, Botswana, Namibia, Zimbabwe, Zambia)",
+      "variation": "South Africa is the most complex—a blend of Anglo-European directness, African Ubuntu, and Afrikaner formality, layered over deep racial and economic divisions from apartheid. Business culture in Johannesburg is fast-paced and somewhat Western; in Cape Town, more relaxed. Black business contexts often emphasize Ubuntu and community. Botswana and Namibia are more reserved, stable, and relationship-focused. Zimbabwe is entrepreneurial under difficult conditions but relationship-dependent [citation:4][citation:8].",
+      "business_relevance": "In South Africa, be aware of who you are speaking to and adapt. In white-led corporate contexts, expect directness similar to UK/US. In Black business contexts, Ubuntu and relationship-building matter. Be sensitive to racial dynamics and historical context. In Botswana/Namibia, invest in patient relationship-building."
+    },
+    {
+      "subgroup": "Francophone Africa (Senegal, Côte d'Ivoire, Cameroon, DRC, etc.)",
+      "variation": "French colonial legacy shapes business language and some formal structures, but local cultures dominate relationship norms. Formality in initial contacts is higher; titles and hierarchy matter. Relationship-building is still essential, but French communication styles (more formal, intellectual) blend with African warmth [citation:4][citation:8].",
+      "business_relevance": "Use French for initial correspondence and formal settings. Respect titles and hierarchy. Build relationships through personal connection and social time. Be aware of the diversity within Francophone Africa—West vs. Central vs. Great Lakes."
+    }
+  ],
+  "business_culture_summary": "Africa is the most internally diverse continent, spanning 54 countries with distinct histories, languages, and cultures. However, common threads include relationship-based trust, respect for hierarchy, collectivist identity (Ubuntu), and flexible time orientation. Major sub-regional differences: West Africa is expressive, bold, and entrepreneurial; East Africa is more reserved, trust-driven, and value-focused; Southern Africa blends European and African norms, with South Africa as the complex regional hub; Francophone Africa adds French formality to African warmth. Success requires treating Africa as 54 distinct markets, investing in local relationships, finding trusted partners, and adapting to sub-regional and country-specific norms [citation:4][citation:8].",
+  "common_western_mistakes_in_this_region": [
+    "Treating Africa as one country or one market",
+    "Rushing to business without relationship-building",
+    "Ignoring hierarchy and addressing the wrong person",
+    "Showing impatience with flexible time orientation",
+    "Not understanding Ubuntu and community values",
+    "Assuming English fluency means cultural sameness",
+    "Neglecting local languages (Swahili, Hausa, Yoruba, Amharic, etc.) where they build trust",
+    "Applying West African norms in East Africa or vice versa",
+    "Not investing in local partnerships or intermediaries",
+    "Being unaware of post-colonial sensitivities and historical context",
+    "In South Africa: being insensitive to racial dynamics and apartheid legacy"
+  ],
+  "sources": [
+    "Hofstede Insights Country Comparison Tool",
+    "Weitnauer Group - East Africa vs West Africa: Business Culture Decoded [citation:8]",
+    "Verband Deutscher Hidden Champions - Doing Business in Africa (Professor Philipp von Carlowitz) [citation:4]",
+    "Meyer, E. (2014). The Culture Map: Breaking Through the Invisible Boundaries of Global Business.",
+    "Lewis, R.D. (2006). When Cultures Collide: Leading Across Cultures."
+  ],
+  "confidence": "high",
+  "last_updated": "2026-02"
+}

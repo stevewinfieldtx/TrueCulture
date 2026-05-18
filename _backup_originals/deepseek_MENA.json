@@ -1,0 +1,90 @@
+{
+  "tier": 2,
+  "region": "Middle East & North Africa (MENA)",
+  "inherits_from_tier1": "Eastern",
+  "regional_overrides": [
+    {
+      "dimension": "communication_style",
+      "override": "High-context and relationship-dependent, but more expressive and emotive than East Asia. Communication is often elaborate, poetic, and indirect on sensitive topics. Repetition and emphasis are common. Saving face is critical, and direct refusals are avoided .",
+      "business_implication": "Listen for meaning beneath the words. Praise and elaborate greetings are expected. Do not take expressive communication as lack of professionalism. Indirect refusals ('Inshallah'—'God willing'—often signals 'no' or 'not now') must be decoded. Respond with equal warmth and elaboration."
+    },
+    {
+      "dimension": "trust_architecture",
+      "override": "Deeply relationship-based. Trust is built through personal connection, shared meals, and demonstrated commitment to the relationship over time. Family and tribal connections matter enormously. Who you know and who vouches for you is often more important than your company's credentials .",
+      "business_implication": "Invest heavily in face-to-face relationship-building before discussing business. Multiple meetings, shared meals, and genuine personal interest are essential. Find a trusted local partner or intermediary to vouch for you. Do not expect trust to transfer from credentials alone."
+    },
+    {
+      "dimension": "hierarchy_and_authority",
+      "override": "Strongly hierarchical. Age, title, family name, and position command respect. Decision-making authority is concentrated at the top. Subordinates defer to seniors and will not speak out of turn. The most senior person may not be in the room .",
+      "business_implication": "Always identify and address the most senior decision-maker. Show respect for age and title through language and behavior. Be aware that your day-to-day contact may need to refer decisions upward. Do not pressure junior staff for decisions they cannot make."
+    },
+    {
+      "dimension": "time_orientation",
+      "override": "Polychronic and flexible. Time is viewed as fluid; relationships and the present moment take precedence over schedules. Punctuality is a guideline, not a rigid rule. Deadlines are aspirational. Patience is essential .",
+      "business_implication": "Build significant buffers into schedules. Do not show frustration at delays or schedule changes. Meetings may start late, run long, or be interrupted. This is not disrespect; it is a different relationship to time. Rushing signals disrespect."
+    },
+    {
+      "dimension": "religion_impact",
+      "override": "Islamic norms shape business life significantly across most of the region. Friday prayers, Ramadan timing, halal requirements, and gender dynamics are practical considerations. However, the degree of observance varies widely between Gulf States, Levant, and North Africa .",
+      "business_implication": "Schedule around Friday (holy day) and Ramadan (daytime fasting affects energy and meeting availability). Be aware of halal requirements in dining and product specifications. Understand local gender norms; in Gulf States, mixed-gender meetings may follow specific protocols. In more secular parts (Lebanon, Tunisia), norms are closer to Southern Europe."
+    }
+  ],
+  "dominant_cultures_included": [
+    "UAE",
+    "Saudi Arabia",
+    "Qatar",
+    "Kuwait",
+    "Egypt",
+    "Jordan",
+    "Lebanon",
+    "Morocco",
+    "Tunisia",
+    "Algeria",
+    "Israel (significant exception)"
+  ],
+  "significant_intra_regional_variations": [
+    {
+      "subgroup": "Gulf States (UAE, Saudi Arabia, Qatar, Kuwait)",
+      "variation": "Most traditional in Islamic observance and tribal family structure. Wealth from oil has created rapid modernization alongside deep conservatism. Business culture blends global corporate norms with local hospitality, hierarchy, and relationship requirements. Gender segregation may be observed in some contexts .",
+      "business_relevance": "Expect high hospitality (coffee, dates, lengthy greetings). Decision-making is top-down and may involve royal family or major merchant families. Dress conservatively. Ramadan observances are strict. Women in business are common but may face different protocols. Modernization (Saudi Vision 2030) is real but gradual."
+    },
+    {
+      "subgroup": "Levant (Lebanon, Jordan, Syria, Palestine)",
+      "variation": "More commercially oriented, historically diverse, and somewhat less formal than the Gulf. Education levels are high, and English is widely spoken. Business culture is relationship-based but can be more direct. Family businesses dominate. Political instability affects business in some areas .",
+      "business_relevance": "Relationships still come first, but negotiations can be more direct. Personal connections and family networks are critical. Be aware of regional political sensitivities. Lebanese business culture is particularly entrepreneurial and globally connected."
+    },
+    {
+      "subgroup": "North Africa (Egypt, Morocco, Tunisia, Algeria)",
+      "variation": "Mediterranean and Arab influences blend with African and Berber cultures. Business culture is relationship-based, hierarchical, and often more relaxed about time. French is widely spoken alongside Arabic in Morocco, Tunisia, Algeria. Bureaucracy can be significant .",
+      "business_relevance": "Patience is essential with bureaucracy and decision-making. Relationships are built through extended socializing, often over meals and tea. In Morocco and Tunisia, the European influence makes for a somewhat more familiar business environment, but hierarchy and relationships still govern."
+    },
+    {
+      "subgroup": "Israel",
+      "variation": "Significant exception. Business culture is direct, informal, fast-paced, and low-context—much closer to the Western Tier 1. Hierarchy is flat, debate is encouraged, and communication is blunt. Startup culture dominates. Jewish religious holidays affect scheduling .",
+      "business_relevance": "Do not apply MENA regional norms to Israel. Treat as a distinct country profile. Expect direct feedback, informal interactions, and fast decision-making. Sabbath (Friday sunset to Saturday sunset) affects scheduling. Security and geopolitical context are ever-present in business considerations."
+    }
+  ],
+  "business_culture_summary": "MENA business culture is relationship-first, hierarchical, and deeply influenced by Islamic values and hospitality. Trust is built through personal connection, shared meals, and demonstrated commitment to the relationship. Communication is high-context and often indirect, especially around refusals. However, the region is not monolithic: Gulf States are more traditional and formal, the Levant is more commercially direct, North Africa blends Arab and Mediterranean influences, and Israel stands as a complete outlier with its direct, informal Western-style culture.",
+  "common_western_mistakes_in_this_region": [
+    "Rushing to business without relationship-building",
+    "Declining hospitality (tea, coffee, meals) repeatedly—seen as rude",
+    "Being too direct in communication or pushing for a firm 'no'",
+    "Showing impatience with flexible time orientation",
+    "Ignoring hierarchy and addressing the wrong person",
+    "Scheduling during prayer times, Friday, or Ramadan without awareness",
+    "Assuming all MENA countries are the same (Gulf vs. Levant vs. Israel)",
+    "Not understanding gender dynamics, especially in Gulf States",
+    "Gifting alcohol in Muslim contexts",
+    "Using left hand for eating or giving/receiving items",
+    "Misinterpreting 'Inshallah' as a commitment rather than a polite maybe/no"
+  ],
+  "sources": [
+    "Hofstede Insights Country Comparison Tool ",
+    "Meyer, E. (2014). The Culture Map: Breaking Through the Invisible Boundaries of Global Business.",
+    "Commisceo Global - Middle East Business Culture Guides ",
+    "Lewis, R.D. (2006). When Cultures Collide: Leading Across Cultures.",
+    "World Business Culture - Middle East Business Culture "
+  ],
+  "confidence": "high",
+  "last_updated": "2026-02"
+}

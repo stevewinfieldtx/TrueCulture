@@ -1,0 +1,86 @@
+{
+  "tier": 2,
+  "region": "Asia",
+  "inherits_from_tier1": "Eastern",
+  "regional_overrides": [
+    {
+      "dimension": "communication_style",
+      "override": "While all Asian cultures are high-context, there is a spectrum. Japan and Korea are extremely high-context, where silence and non-verbal cues carry significant meaning. China is high-context but more direct in business negotiations than Japan. Southeast Asia (Vietnam, Thailand, Indonesia) is high-context but often warmer and more openly expressive than Northeast Asia .",
+      "business_implication": "Do not apply a uniform 'Asian' communication style. In Japan, prepare for silence and read non-verbal cues carefully. In China, expect more verbal engagement but still indirect refusals. In Thailand, the smile often masks disagreement or discomfort. Adapt your sensitivity accordingly."
+    },
+    {
+      "dimension": "hierarchy_and_authority",
+      "override": "Hierarchy is universal across Asia, but its expression varies. In Japan and Korea, hierarchy is rigidly tied to age and tenure; language and behavior shift based on relative rank. In China, hierarchy is strong but can be navigated through guanxi (relationship networks). In India, hierarchy is present but coexists with a tradition of vigorous debate and questioning .",
+      "business_implication": "In Japan/Korea, defer to the most senior person and use appropriate honorific language. In China, identify the decision-maker but also map the relationship network. In India, expect juniors to speak up in technical discussions but still defer on final decisions. Know which dynamic applies."
+    },
+    {
+      "dimension": "trust_architecture",
+      "override": "Relationship-based trust is universal, but the mechanisms differ. In China, trust is built through guanxi—reciprocal exchanges and network introduction. In Japan, trust is built through long-term consistency and demonstrated reliability within established relationships. In India, trust is built through family and community connections and personal chemistry .",
+      "business_implication": "In China, invest in building guanxi through favors and introductions. In Japan, demonstrate reliability over time without rushing. In India, find a trusted local intermediary to vouch for you. The path to trust varies even though the destination is the same."
+    },
+    {
+      "dimension": "time_orientation",
+      "override": "Long-term orientation is high across Asia, but operational tempo varies dramatically. Japan and Korea value thoroughness and process, which can make them appear slow. China values speed in execution once relationships are established. Vietnam and Southeast Asia are more flexible and polychronic, with less rigid scheduling .",
+      "business_implication": "In Japan, build in time for consensus (nemawashi). In China, move quickly once trust is established but be patient during relationship-building. In Vietnam, expect schedule flexibility and build buffers. Adjust your timeline expectations to the sub-region."
+    }
+  ],
+  "dominant_cultures_included": [
+    "China",
+    "Japan",
+    "South Korea",
+    "India",
+    "Vietnam",
+    "Indonesia",
+    "Singapore",
+    "Thailand",
+    "Philippines",
+    "Malaysia"
+  ],
+  "significant_intra_regional_variations": [
+    {
+      "subgroup": "Northeast Asia (China, Japan, Korea)",
+      "variation": "Highest context communication, most formal hierarchy, most process-driven. Confucian values strongest. Business culture is structured, and 'face' is paramount. Group harmony often outweighs individual expression .",
+      "business_relevance": "Expect formal protocols, indirect communication, and slow, consensus-based decisions. Relationship-building requires patience and attention to hierarchy. Do not rush."
+    },
+    {
+      "subgroup": "South Asia (India, Pakistan, Sri Lanka)",
+      "variation": "Hierarchical but argumentative. Debate and questioning are common in business settings, especially among educated professionals. Relationship-based, but communication can be more direct than Northeast Asia. Family businesses dominate .",
+      "business_relevance": "Be prepared for vigorous discussion and questioning—this is engagement, not disrespect. Find the family or community network that matters. Decisions may involve extended family."
+    },
+    {
+      "subgroup": "Southeast Asia (Vietnam, Thailand, Indonesia, Philippines)",
+      "variation": "Warmer, more outwardly expressive, and somewhat more flexible than Northeast Asia. Hierarchy is still respected, but relationships are built through socializing and shared meals. 'Saving face' is critical, often managed through smiles and indirection .",
+      "business_relevance": "Invest heavily in social time—meals, karaoke, informal gatherings. Read smiles carefully; they often mask disagreement. Be flexible with schedules and plans. Personal warmth matters enormously."
+    },
+    {
+      "subgroup": "Singapore",
+      "variation": "Unique hybrid: Chinese-majority population with British institutional heritage and explicit multicultural policies. Business culture is efficient, rule-based, and somewhat more direct, while still retaining Eastern relationship values and face consciousness .",
+      "business_relevance": "Can operate with greater efficiency and directness than neighboring countries, but still values relationship and face. Contracts matter, but who you know still opens doors. A bridge culture."
+    }
+  ],
+  "business_culture_summary": "Asia is relationship-first, hierarchical, and high-context. Business success depends on building trust through personal connection, respecting seniority, and reading indirect communication. However, the region is not monolithic: Northeast Asia is formal and process-driven, South Asia is hierarchical but argumentative, and Southeast Asia is warm and flexible. Patience, face-consciousness, and long-term orientation are universal, but the expression of these values varies significantly.",
+  "common_western_mistakes_in_this_region": [
+    "Assuming all Asian cultures are the same and applying a one-size-fits-all approach",
+    "Pushing for quick decisions without allowing time for consensus-building",
+    "Being too direct in communication, causing loss of face",
+    "Ignoring hierarchy and addressing junior staff as if they have decision authority",
+    "Skipping relationship-building and trying to get straight to business",
+    "Misinterpreting silence or indirect refusals as agreement or indecision",
+    "Showing frustration publicly or losing temper",
+    "Neglecting to use local channels (WeChat in China, Zalo in Vietnam, Line in Thailand)",
+    "Assuming a signed contract is the final word (relationship continues to govern)",
+    "Failing to reciprocate hospitality or gifts appropriately"
+  ],
+  "sources": [
+    "Hofstede Insights Country Comparison Tool",
+    "Meyer, E. (2014). The Culture Map: Breaking Through the Invisible Boundaries of Global Business.",
+    "Commisceo Global - Asian Business Culture Guides",
+    "Lewis, R.D. (2006). When Cultures Collide: Leading Across Cultures.",
+    "World Business Culture - Asian Business Culture"
+  ],
+  "confidence": "high",
+  "last_updated": "2026-02",
+  "consolidated_from": "deepseek_Asia.json",
+  "consolidation_date": "2026-02-21",
+  "review_status": "pending_human_review"
+}
