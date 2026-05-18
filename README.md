@@ -182,3 +182,4 @@ This database is proprietary to TrueCulture AI. For licensing inquiries, contact
 
 *Built with rigorous research methodology and cross-cultural expertise.*
 # TrueCulture
+# TrueCulture
